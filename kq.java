@@ -966,167 +966,98 @@ public final class kq implements mx {
    }
 
    static {
-      String[] var13 = new String[40];
-      int var11 = 0;
-      String var10 = "LO$a-\u0016p0E&+'\u000fu\u0002Nd!*\u0003MO$\b\u0017R+ 7\u000fv\u0001\u0005\u0011O?  \u0005\u0000H/-/\u0003\u0002Rx\u0004\u0001U97\u0007LC+< Tt\u0002\u0017B\u000bL\u0011x\u001e(\u000edMP$)\u000bLC+< TpMP$)\u0002\u0010\u0012\u0010LO$a0\tv\rG>&%\u00129\fN\u0003\u0002R\u001d\fLO$a6\u0014b\rDd!*\u0004\nC% \u000eLO$a-\u0016p!A$|j\u0014y\u000eLO$a-\u0016p'O%<j\u0014y\u0003\u0000M.\fLC+< Tt\u0001\u000e: #\u000bLO$a)\bpS\u000e% \u000eLO$a-\u0016p!A${j\u0014y\rLB+<\t\u0014y\u0006Yd>*\u001c\u0003\u0001A8\u000eLO$a-\u0016p!A$zj\u0014y\nLE,(!\u0018cMA<\u0003\u0002R\f\u0004MP$)\fLO$a-\u0016p3O:;4\u0007\u0002R8!3\u000eg\u0005\u0011O?  \t\u0007A?&+\u001ac\u000bI\u000bLC+< TqMP$)\rLC+< Tt\u0001\u0012d>*\u001c\u0002\u0010\u0011\u000bLO$a7\u000fv\u0017\u000e% \tLO$a&\u001c9\fN\rLC+< Tt\u0001\u0011d>*\u001c";
-      int var12 = "LO$a-\u0016p0E&+'\u000fu\u0002Nd!*\u0003MO$\b\u0017R+ 7\u000fv\u0001\u0005\u0011O?  \u0005\u0000H/-/\u0003\u0002Rx\u0004\u0001U97\u0007LC+< Tt\u0002\u0017B\u000bL\u0011x\u001e(\u000edMP$)\u000bLC+< TpMP$)\u0002\u0010\u0012\u0010LO$a0\tv\rG>&%\u00129\fN\u0003\u0002R\u001d\fLO$a6\u0014b\rDd!*\u0004\nC% \u000eLO$a-\u0016p!A$|j\u0014y\u000eLO$a-\u0016p'O%<j\u0014y\u0003\u0000M.\fLC+< Tt\u0001\u000e: #\u000bLO$a)\bpS\u000e% \u000eLO$a-\u0016p!A${j\u0014y\rLB+<\t\u0014y\u0006Yd>*\u001c\u0003\u0001A8\u000eLO$a-\u0016p!A$zj\u0014y\nLE,(!\u0018cMA<\u0003\u0002R\f\u0004MP$)\fLO$a-\u0016p3O:;4\u0007\u0002R8!3\u000eg\u0005\u0011O?  \t\u0007A?&+\u001ac\u000bI\u000bLC+< TqMP$)\rLC+< Tt\u0001\u0012d>*\u001c\u0002\u0010\u0011\u000bLO$a7\u000fv\u0017\u000e% \tLO$a&\u001c9\fN\rLC+< Tt\u0001\u0011d>*\u001c".length();
-      char var9 = 19;
-      int var17 = -1;
+      String[] var13 = new String[]{
+         "/on/imgSelectban.on", // [0]
+         ".on", // [1]
+         "transtab", // [2]
+         "round", // [3]
+         "check", // [4]
+         "ar2", // [5]
+         "busy", // [6]
+         "/card/c", // [7]
+         "tb", // [8]
+         "/12Plus.png", // [9]
+         "/card/g.png", // [10]
+         "s2", // [11]
+         "/on/trangthai.on", // [12]
+         "arW", // [13]
+         "/on/round.on", // [14]
+         "icon", // [15]
+         "/on/imgBan2.on", // [16]
+         "/on/imgDoor.on", // [17]
+         "cmd", // [18]
+         "/card/cb.png", // [19]
+         "/on/msg0.on", // [20]
+         "/on/imgBan5.on", // [21]
+         "/barMoney.png", // [22]
+         "bar", // [23]
+         "/on/imgBan4.on", // [24]
+         "/effect.av", // [25]
+         "arF", // [26]
+         ".png", // [27]
+         "/on/imgPopup", // [28]
+         "arrowup", // [29]
+         "round", // [30]
+         "dauhoathi", // [31]
+         "/card/f.png", // [32]
+         "/card/cb2.png", // [33]
+         "s1", // [34]
+         "/on/stat.on", // [35]
+         "/on/bg.on", // [36]
+         "/card/cb1.png", // [37]
+         "/effect.av", // [38]
+         "cl" // [39]
+      };
+      b = var13;
+      long var0 = 6765484377836800852L;
+      long[] var6 = new long[47];
+      int var3 = 0;
+      String var4 = "RÅp£m\u00ad³© £(o2aô}Å\u001e²°\u0006»W\u008eNt¢U¶8(r\\\u0002\u0084ËiR¶÷\u008a«Ò7B\u0095£_h<¢\u0000ct§\u000b\u0006[îþ²RôO]\u0083'[\u0012\u0088ÿÈò\u00819(ýÂj\u0015(»Dw0c°Zà¦þf½S-\u008c#8á¹4«´p\u0097K\u0093ßù¥'õ\u0003í\u0087\u0012\u001d\u008dD\u0007j<\u001c4_X\u0091\u0098\u008eH\u0005Q+ÆÑ\u0087×\u0010\u0007PI4\btíò\b\u0092ôøÏ¾\u0099¯ö\f\u008fÒéó´²·/Ú~\f¦2¯\u008f½8¢¾,WÎÈ\fÂ¿L\u0015×*EÒ«æ¤Úª%ÿªY¶£[û\u0000\u008b\u0087Ky¼S©v^Ä$Cn\u0004Å\u0084Y_\u00adëí\u0001¸ÐÁjdkL·Ç]Åó\u0018ht\u0000×rÂ:näþ\u0093\næHè\u0091%\u008d\u0097\\çz±Ï®IñÜ×Ó9ðÉý\u0093.,y'Ä§Jó~ÐRjÈÈî\u0001¿\\¶\u0012Ã\u0019M\\óÆÁI\u0012\u0099]¨p ü¢kó\u000eä^!C\u0083ç\u0001&ì\u0092ð³C\u00819\u0086\u0015a&>ö¾¾`úðQá\u008eò\n£\u0083\u001fÕAÃÝ(\u0005\u0013\u0082\u001d¼7ã}\u008b°";
+      int var5 = "RÅp£m\u00ad³© £(o2aô}Å\u001e²°\u0006»W\u008eNt¢U¶8(r\\\u0002\u0084ËiR¶÷\u008a«Ò7B\u0095£_h<¢\u0000ct§\u000b\u0006[îþ²RôO]\u0083'[\u0012\u0088ÿÈò\u00819(ýÂj\u0015(»Dw0c°Zà¦þf½S-\u008c#8á¹4«´p\u0097K\u0093ßù¥'õ\u0003í\u0087\u0012\u001d\u008dD\u0007j<\u001c4_X\u0091\u0098\u008eH\u0005Q+ÆÑ\u0087×\u0010\u0007PI4\btíò\b\u0092ôøÏ¾\u0099¯ö\f\u008fÒéó´²·/Ú~\f¦2¯\u008f½8¢¾,WÎÈ\fÂ¿L\u0015×*EÒ«æ¤Úª%ÿªY¶£[û\u0000\u008b\u0087Ky¼S©v^Ä$Cn\u0004Å\u0084Y_\u00adëí\u0001¸ÐÁjdkL·Ç]Åó\u0018ht\u0000×rÂ:näþ\u0093\næHè\u0091%\u008d\u0097\\çz±Ï®IñÜ×Ó9ðÉý\u0093.,y'Ä§Jó~ÐRjÈÈî\u0001¿\\¶\u0012Ã\u0019M\\óÆÁI\u0012\u0099]¨p ü¢kó\u000eä^!C\u0083ç\u0001&ì\u0092ð³C\u00819\u0086\u0015a&>ö¾¾`úðQá\u008eò\n£\u0083\u001fÕAÃÝ(\u0005\u0013\u0082\u001d¼7ã}\u008b°".length();
+      int var2 = 0;
 
-      label73:
+      label44:
       while(true) {
-         byte var10000 = 49;
-         ++var17;
-         String var10001 = var10.substring(var17, var17 + var9);
-         byte var10002 = -1;
+         int var26 = var2;
+         var2 += 8;
+         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         long[] var19 = var6;
+         var26 = var3++;
+         long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
+         byte var44 = -1;
 
          while(true) {
-            label68: {
-               char[] var39 = var10001.toCharArray();
-               int var10004 = var39.length;
-               int var14 = 0;
-               byte var42 = var10000;
-               var33 = var39;
-               int var24 = var10004;
-               char[] var55;
-               int var10006;
-               if (var10004 <= 1) {
-                  var55 = var39;
-                  var10004 = var10000;
-                  var10006 = var14;
-               } else {
-                  var42 = var10000;
-                  var24 = var10004;
-                  if (var10004 <= var14) {
-                     break label68;
-                  }
-
-                  var55 = var39;
-                  var10004 = var10000;
-                  var10006 = var14;
-               }
-
-               while(true) {
-                  int var64 = var55[var10006];
-                  switch (var14 % 7) {
-                     case 0:
-                        var64 = 82;
-                        break;
-                     case 1:
-                        var64 = 17;
-                        break;
-                     case 2:
-                        var64 = 123;
-                        break;
-                     case 3:
-                        var64 = 127;
-                        break;
-                     case 4:
-                        var64 = 117;
-                        break;
-                     case 5:
-                        var64 = 74;
-                        break;
-                     default:
-                        var64 = 38;
-                  }
-
-                  var55[var10006] = (char)(var64 ^ var10004 ^ var64);
-                  ++var14;
-                  if (var42 == 0) {
-                     var10006 = var42;
-                     var55 = var33;
-                     var10004 = var42;
-                  } else {
-                     if (var24 <= var14) {
-                        break;
-                     }
-
-                     var55 = var33;
-                     var10004 = var42;
-                     var10006 = var14;
-                  }
-               }
-            }
-
-            String var52 = new String(var33);
-            switch (var10002) {
+            long var54 = var36 ^ var0;
+            switch (var44) {
                case 0:
-                  var13[var11++] = var52;
-                  if ((var17 += var9) >= var12) {
-                     b = var13;
-                     long var0 = 6765484377836800852L;
-                     long[] var6 = new long[47];
-                     int var3 = 0;
-                     String var4 = "RÅp£m\u00ad³© £(o2aô}Å\u001e²°\u0006»W\u008eNt¢U¶8(r\\\u0002\u0084ËiR¶÷\u008a«Ò7B\u0095£_h<¢\u0000ct§\u000b\u0006[îþ²RôO]\u0083'[\u0012\u0088ÿÈò\u00819(ýÂj\u0015(»Dw0c°Zà¦þf½S-\u008c#8á¹4«´p\u0097K\u0093ßù¥'õ\u0003í\u0087\u0012\u001d\u008dD\u0007j<\u001c4_X\u0091\u0098\u008eH\u0005Q+ÆÑ\u0087×\u0010\u0007PI4\btíò\b\u0092ôøÏ¾\u0099¯ö\f\u008fÒéó´²·/Ú~\f¦2¯\u008f½8¢¾,WÎÈ\fÂ¿L\u0015×*EÒ«æ¤Úª%ÿªY¶£[û\u0000\u008b\u0087Ky¼S©v^Ä$Cn\u0004Å\u0084Y_\u00adëí\u0001¸ÐÁjdkL·Ç]Åó\u0018ht\u0000×rÂ:näþ\u0093\næHè\u0091%\u008d\u0097\\çz±Ï®IñÜ×Ó9ðÉý\u0093.,y'Ä§Jó~ÐRjÈÈî\u0001¿\\¶\u0012Ã\u0019M\\óÆÁI\u0012\u0099]¨p ü¢kó\u000eä^!C\u0083ç\u0001&ì\u0092ð³C\u00819\u0086\u0015a&>ö¾¾`úðQá\u008eò\n£\u0083\u001fÕAÃÝ(\u0005\u0013\u0082\u001d¼7ã}\u008b°";
-                     int var5 = "RÅp£m\u00ad³© £(o2aô}Å\u001e²°\u0006»W\u008eNt¢U¶8(r\\\u0002\u0084ËiR¶÷\u008a«Ò7B\u0095£_h<¢\u0000ct§\u000b\u0006[îþ²RôO]\u0083'[\u0012\u0088ÿÈò\u00819(ýÂj\u0015(»Dw0c°Zà¦þf½S-\u008c#8á¹4«´p\u0097K\u0093ßù¥'õ\u0003í\u0087\u0012\u001d\u008dD\u0007j<\u001c4_X\u0091\u0098\u008eH\u0005Q+ÆÑ\u0087×\u0010\u0007PI4\btíò\b\u0092ôøÏ¾\u0099¯ö\f\u008fÒéó´²·/Ú~\f¦2¯\u008f½8¢¾,WÎÈ\fÂ¿L\u0015×*EÒ«æ¤Úª%ÿªY¶£[û\u0000\u008b\u0087Ky¼S©v^Ä$Cn\u0004Å\u0084Y_\u00adëí\u0001¸ÐÁjdkL·Ç]Åó\u0018ht\u0000×rÂ:näþ\u0093\næHè\u0091%\u008d\u0097\\çz±Ï®IñÜ×Ó9ðÉý\u0093.,y'Ä§Jó~ÐRjÈÈî\u0001¿\\¶\u0012Ã\u0019M\\óÆÁI\u0012\u0099]¨p ü¢kó\u000eä^!C\u0083ç\u0001&ì\u0092ð³C\u00819\u0086\u0015a&>ö¾¾`úðQá\u008eò\n£\u0083\u001fÕAÃÝ(\u0005\u0013\u0082\u001d¼7ã}\u008b°".length();
-                     int var2 = 0;
-
-                     label44:
-                     while(true) {
-                        int var26 = var2;
-                        var2 += 8;
-                        byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
-                        long[] var19 = var6;
-                        var26 = var3++;
-                        long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-                        byte var44 = -1;
-
-                        while(true) {
-                           long var54 = var36 ^ var0;
-                           switch (var44) {
-                              case 0:
-                                 var19[var26] = var54;
-                                 if (var2 >= var5) {
-                                    d = var6;
-                                    e = new Integer[47];
-                                    Q = new byte[][]{{4, 6, 17, 0, 27, 14, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 36, 0, 37, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 36, 0, 37, 36, 0, 27, 30}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28, 0, 27, 20}, {4, 6, 17, 8, 27, 36}, {4, 6, 17, 9, 27, 36}, {4, 6, 17, 10, 27, 36}, {4, 6, 17, 0, 27, 36}, {4, 6, 17, 0, 27, 14}};
-                                    P = 0;
-                                    w1.H = new int[]{a(4254, 3394567187501993156L), a(10311, 8410023081844077574L), a(32142, 5387763536679641547L), a(18233, 8597962221166140256L), a(17280, 520008555851521987L), a(17057, 756200600840642263L)};
-                                    return;
-                                 }
-                                 break;
-                              default:
-                                 var19[var26] = var54;
-                                 if (var2 < var5) {
-                                    continue label44;
-                                 }
-
-                                 var4 = "\u001bIû¤Ñ{\u0004T³ý¶\u00ad>,Ô7";
-                                 var5 = "\u001bIû¤Ñ{\u0004T³ý¶\u00ad>,Ô7".length();
-                                 var2 = 0;
-                           }
-
-                           var26 = var2;
-                           var2 += 8;
-                           var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
-                           var19 = var6;
-                           var26 = var3++;
-                           var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-                           var44 = 0;
-                        }
-                     }
+                  var19[var26] = var54;
+                  if (var2 >= var5) {
+                     d = var6;
+                     e = new Integer[47];
+                     Q = new byte[][]{{4, 6, 17, 0, 27, 14, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 36, 0, 37, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 36, 0, 37, 36, 0, 27, 30}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28, 0, 27, 20}, {4, 6, 17, 8, 27, 36}, {4, 6, 17, 9, 27, 36}, {4, 6, 17, 10, 27, 36}, {4, 6, 17, 0, 27, 36}, {4, 6, 17, 0, 27, 14}};
+                     P = 0;
+                     w1.H = new int[]{a(4254, 3394567187501993156L), a(10311, 8410023081844077574L), a(32142, 5387763536679641547L), a(18233, 8597962221166140256L), a(17280, 520008555851521987L), a(17057, 756200600840642263L)};
+                     return;
                   }
-
-                  var9 = var10.charAt(var17);
                   break;
                default:
-                  var13[var11++] = var52;
-                  if ((var17 += var9) < var12) {
-                     var9 = var10.charAt(var17);
-                     continue label73;
+                  var19[var26] = var54;
+                  if (var2 < var5) {
+                     continue label44;
                   }
 
-                  var10 = " )@DMt\u000f!-P\u0002l ";
-                  var12 = " )@DMt\u000f!-P\u0002l ".length();
-                  var9 = '\n';
-                  var17 = -1;
+                  var4 = "\u001bIû¤Ñ{\u0004T³ý¶\u00ad>,Ô7";
+                  var5 = "\u001bIû¤Ñ{\u0004T³ý¶\u00ad>,Ô7".length();
+                  var2 = 0;
             }
 
-            var10000 = 93;
-            ++var17;
-            var10001 = var10.substring(var17, var17 + var9);
-            var10002 = 0;
+            var26 = var2;
+            var2 += 8;
+            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var19 = var6;
+            var26 = var3++;
+            var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
+            var44 = 0;
          }
       }
    }

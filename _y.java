@@ -422,122 +422,22 @@ public final class _y extends _j {
    }
 
    static {
-      String[] var7 = new String[9];
-      int var5 = 0;
-      String var4 = "Q_]I\u0003 T\b\n-\\NM\u000b|{\u001fI\u0006\u0007\u0016MHKT!\u001a\u0004\u001dVUU\t>LO^\u001c`T\u0013\\\u0007\u0010XLO\u0006k\u000f\n-\\NM\u000b|{\u001fI\u0006";
-      int var6 = "Q_]I\u0003 T\b\n-\\NM\u000b|{\u001fI\u0006\u0007\u0016MHKT!\u001a\u0004\u001dVUU\t>LO^\u001c`T\u0013\\\u0007\u0010XLO\u0006k\u000f\n-\\NM\u000b|{\u001fI\u0006".length();
-      char var3 = '\b';
-      int var10 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 30;
-         ++var10;
-         String var10001 = var4.substring(var10, var10 + var3);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var28 = var10001.toCharArray();
-               int var10004 = var28.length;
-               int var8 = 0;
-               byte var31 = var10000;
-               var23 = var28;
-               int var16 = var10004;
-               char[] var40;
-               int var10006;
-               if (var10004 <= 1) {
-                  var40 = var28;
-                  var10004 = var10000;
-                  var10006 = var8;
-               } else {
-                  var31 = var10000;
-                  var16 = var10004;
-                  if (var10004 <= var8) {
-                     break label50;
-                  }
-
-                  var40 = var28;
-                  var10004 = var10000;
-                  var10006 = var8;
-               }
-
-               while(true) {
-                  int var49 = var40[var10006];
-                  switch (var8 % 7) {
-                     case 0:
-                        var49 = 96;
-                        break;
-                     case 1:
-                        var49 = 39;
-                        break;
-                     case 2:
-                        var49 = 34;
-                        break;
-                     case 3:
-                        var49 = 37;
-                        break;
-                     case 4:
-                        var49 = 112;
-                        break;
-                     case 5:
-                        var49 = 16;
-                        break;
-                     default:
-                        var49 = 43;
-                  }
-
-                  var40[var10006] = (char)(var49 ^ var10004 ^ var49);
-                  ++var8;
-                  if (var31 == 0) {
-                     var10006 = var31;
-                     var40 = var23;
-                     var10004 = var31;
-                  } else {
-                     if (var16 <= var8) {
-                        break;
-                     }
-
-                     var40 = var23;
-                     var10004 = var31;
-                     var10006 = var8;
-                  }
-               }
-            }
-
-            String var39 = new String(var23);
-            switch (var10002) {
-               case 0:
-                  var7[var5++] = var39;
-                  if ((var10 += var3) >= var6) {
-                     b = var7;
-                     long var0 = 1029144392637704736L;
-                     long var26 = 2266783512966975031L ^ var0;
-                     boolean var18 = true;
-                     c = var26;
-                     return;
-                  }
-
-                  var3 = var4.charAt(var10);
-                  break;
-               default:
-                  var7[var5++] = var39;
-                  if ((var10 += var3) < var6) {
-                     var3 = var4.charAt(var10);
-                     continue label55;
-                  }
-
-                  var4 = "\u001eVBA\be\u0001\u0002J\u0017";
-                  var6 = "\u001eVBA\be\u0001\u0002J\u0017".length();
-                  var3 = 7;
-                  var10 = -1;
-            }
-
-            var10000 = 16;
-            ++var10;
-            var10001 = var4.substring(var10, var10 + var3);
-            var10002 = 0;
-         }
-      }
+      String[] var7 = new String[]{
+         "/farm.av", // [0]
+         "ServerNap:", // [1]
+         "http://", // [2]
+         "coin", // [3]
+         "@username", // [4]
+         "napthe:", // [5]
+         "ServerNap:", // [6]
+         "napthe:", // [7]
+         ": " // [8]
+      };
+      b = var7;
+      long var0 = 1029144392637704736L;
+      long var26 = 2266783512966975031L ^ var0;
+      boolean var18 = true;
+      c = var26;
+      return;
    }
 }

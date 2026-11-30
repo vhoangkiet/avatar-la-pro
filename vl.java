@@ -73,118 +73,22 @@ final class vl implements q4 {
    }
 
    static {
-      String[] var5 = new String[13];
-      int var3 = 0;
-      String var2 = "\u001bS\u000e\u001aV~\u0006\u001bS\u000e\u001aV~\u0004\u000eT\u0010\b\u0005/i;@\u000b*1Ẃ\tM]ờ?ZI\u0015ỈG,4ớT]\u0005Ðuv\u0011TẾ\u0000\u0013x$\u001b\u001d\u0011ỌZ,?\u0014I\u0018\u001f]i\"\b\u000bH\u0018\u001eGe9\u0014\u000e9Î]\u0001Ụev\u0002ẞ\u0004MAmw\u0005/i;@\u000b\b\u000bH\u0018\u001eGe9\u0014\u0007\fT\u0018\u0019]m;\n%Z\u0018\u0019rz\u0012\u001bI\u001c";
-      int var4 = "\u001bS\u000e\u001aV~\u0006\u001bS\u000e\u001aV~\u0004\u000eT\u0010\b\u0005/i;@\u000b*1Ẃ\tM]ờ?ZI\u0015ỈG,4ớT]\u0005Ðuv\u0011TẾ\u0000\u0013x$\u001b\u001d\u0011ỌZ,?\u0014I\u0018\u001f]i\"\b\u000bH\u0018\u001eGe9\u0014\u000e9Î]\u0001Ụev\u0002ẞ\u0004MAmw\u0005/i;@\u000b\b\u000bH\u0018\u001eGe9\u0014\u0007\fT\u0018\u0019]m;\n%Z\u0018\u0019rz\u0012\u001bI\u001c".length();
-      char var1 = 6;
-      int var8 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 41;
-         ++var8;
-         String var10001 = var2.substring(var8, var8 + var1);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var24 = var10001.toCharArray();
-               int var10004 = var24.length;
-               int var6 = 0;
-               byte var27 = var10000;
-               var20 = var24;
-               int var14 = var10004;
-               char[] var36;
-               int var10006;
-               if (var10004 <= 1) {
-                  var36 = var24;
-                  var10004 = var10000;
-                  var10006 = var6;
-               } else {
-                  var27 = var10000;
-                  var14 = var10004;
-                  if (var10004 <= var6) {
-                     break label50;
-                  }
-
-                  var36 = var24;
-                  var10004 = var10000;
-                  var10006 = var6;
-               }
-
-               while(true) {
-                  int var45 = var36[var10006];
-                  switch (var6 % 7) {
-                     case 0:
-                        var45 = 83;
-                        break;
-                     case 1:
-                        var45 = 20;
-                        break;
-                     case 2:
-                        var45 = 84;
-                        break;
-                     case 3:
-                        var45 = 68;
-                        break;
-                     case 4:
-                        var45 = 26;
-                        break;
-                     case 5:
-                        var45 = 37;
-                        break;
-                     default:
-                        var45 = 127;
-                  }
-
-                  var36[var10006] = (char)(var45 ^ var10004 ^ var45);
-                  ++var6;
-                  if (var27 == 0) {
-                     var10006 = var27;
-                     var36 = var20;
-                     var10004 = var27;
-                  } else {
-                     if (var14 <= var6) {
-                        break;
-                     }
-
-                     var36 = var20;
-                     var10004 = var27;
-                     var10006 = var6;
-                  }
-               }
-            }
-
-            String var35 = new String(var20);
-            switch (var10002) {
-               case 0:
-                  var5[var3++] = var35;
-                  if ((var8 += var1) >= var4) {
-                     a = var5;
-                     return;
-                  }
-
-                  var1 = var2.charAt(var8);
-                  break;
-               default:
-                  var5[var3++] = var35;
-                  if ((var8 += var1) < var4) {
-                     var1 = var2.charAt(var8);
-                     continue label55;
-                  }
-
-                  var2 = "C\u000fF]\u0006#b\u001bĶ\u0082\u0001]Ị)*^\u000eOVO4ụ\u0006\rHỶ\u001apiÒAFX\u008e?";
-                  var4 = "C\u000fF]\u0006#b\u001bĶ\u0082\u0001]Ị)*^\u000eOVO4ụ\u0006\rHỶ\u001apiÒAFX\u008e?".length();
-                  var1 = 7;
-                  var8 = -1;
-            }
-
-            var10000 = 117;
-            ++var8;
-            var10001 = var2.substring(var8, var8 + var1);
-            var10002 = 0;
-         }
-      }
+      String[] var5 = new String[]{
+         "answer", // [0]
+         "answer", // [1]
+         "time", // [2]
+         "UTF-8", // [3]
+         "Kết nối thất bại hãy kiểm tra lại internet", // [4]
+         "question", // [5]
+         "Có lỗi xảy ra!", // [6]
+         "UTF-8", // [7]
+         "question", // [8]
+         "vietnam", // [9]
+         "_getAvData", // [10]
+         "english", // [11]
+         "Đã lấy xong dữ liệu cô giáo" // [12]
+      };
+      a = var5;
+      return;
    }
 }

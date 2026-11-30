@@ -57,76 +57,7 @@ public final class _8 extends _j {
    }
 
    static {
-      char[] var10003 = "&\u0010\u0016H,\u0010\u0002fQ\u0017\t".toCharArray();
-      int var10004 = var10003.length;
-      int var0 = 0;
-      byte var6 = 42;
-      char[] var10002 = var10003;
-      int var1 = var10004;
-      char[] var10005;
-      int var10006;
-      if (var10004 <= 1) {
-         var10005 = var10003;
-         var10004 = 42;
-         var10006 = var0;
-      } else {
-         var6 = 42;
-         var1 = var10004;
-         if (var10004 <= var0) {
-            String var13 = new String(var10003);
-            var1 = -1;
-            a = var13;
-            return;
-         }
-
-         var10005 = var10003;
-         var10004 = 42;
-         var10006 = var0;
-      }
-
-      while(true) {
-         int var22 = var10005[var10006];
-         switch (var0 % 7) {
-            case 0:
-               var22 = 35;
-               break;
-            case 1:
-               var22 = 85;
-               break;
-            case 2:
-               var22 = 82;
-               break;
-            case 3:
-               var22 = 77;
-               break;
-            case 4:
-               var22 = 106;
-               break;
-            case 5:
-               var22 = 85;
-               break;
-            default:
-               var22 = 79;
-         }
-
-         var10005[var10006] = (char)(var22 ^ var10004 ^ var22);
-         ++var0;
-         if (var6 == 0) {
-            var10006 = var6;
-            var10005 = var10002;
-            var10004 = var6;
-         } else {
-            if (var1 <= var0) {
-               String var12 = new String(var10002);
-               var1 = -1;
-               a = var12;
-               return;
-            }
-
-            var10005 = var10002;
-            var10004 = var6;
-            var10006 = var0;
-         }
-      }
+      a = "/on/logo.on";
+                     return;
    }
 }

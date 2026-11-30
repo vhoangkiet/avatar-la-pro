@@ -252,130 +252,31 @@ public final class kv implements mr {
    }
 
    static {
-      String[] var5 = new String[10];
-      int var3 = 0;
-      String var2 = "O\u0019%v#5fX\u0006R\u0001)x*\u0015\u0005]\u0006-{#\u0006R\u001b6w.\u000b\u0006^\u001b6~*\u0015\b\u0013\u0012+t;IbJ\u0003^\u001d#\u0005^\u0018%y$";
-      int var4 = "O\u0019%v#5fX\u0006R\u0001)x*\u0015\u0005]\u0006-{#\u0006R\u001b6w.\u000b\u0006^\u001b6~*\u0015\b\u0013\u0012+t;IbJ\u0003^\u001d#\u0005^\u0018%y$".length();
-      char var1 = '\b';
-      int var8 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 106;
-         ++var8;
-         String var10001 = var2.substring(var8, var8 + var1);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var26 = var10001.toCharArray();
-               int var10004 = var26.length;
-               int var6 = 0;
-               byte var29 = var10000;
-               var22 = var26;
-               int var16 = var10004;
-               char[] var38;
-               int var10006;
-               if (var10004 <= 1) {
-                  var38 = var26;
-                  var10004 = var10000;
-                  var10006 = var6;
-               } else {
-                  var29 = var10000;
-                  var16 = var10004;
-                  if (var10004 <= var6) {
-                     break label50;
-                  }
-
-                  var38 = var26;
-                  var10004 = var10000;
-                  var10006 = var6;
-               }
-
-               while(true) {
-                  int var47 = var38[var10006];
-                  switch (var6 % 7) {
-                     case 0:
-                        var47 = 86;
-                        break;
-                     case 1:
-                        var47 = 30;
-                        break;
-                     case 2:
-                        var47 = 46;
-                        break;
-                     case 3:
-                        var47 = 112;
-                        break;
-                     case 4:
-                        var47 = 37;
-                        break;
-                     case 5:
-                        var47 = 13;
-                        break;
-                     default:
-                        var47 = 105;
-                  }
-
-                  var38[var10006] = (char)(var47 ^ var10004 ^ var47);
-                  ++var6;
-                  if (var29 == 0) {
-                     var10006 = var29;
-                     var38 = var22;
-                     var10004 = var29;
-                  } else {
-                     if (var16 <= var6) {
-                        break;
-                     }
-
-                     var38 = var22;
-                     var10004 = var29;
-                     var10006 = var6;
-                  }
-               }
-            }
-
-            String var37 = new String(var22);
-            switch (var10002) {
-               case 0:
-                  var5[var3++] = var37;
-                  if ((var8 += var1) >= var4) {
-                     b = var5;
-                     String[] var11 = new String[8];
-                     String[] var9 = b;
-                     var11[0] = var9[3];
-                     var11[1] = var9[4];
-                     var11[2] = var9[2];
-                     var11[3] = var9[7];
-                     var11[4] = var9[1];
-                     var11[5] = var9[0];
-                     var11[6] = var9[8];
-                     var11[7] = var9[6];
-                     o = var11;
-                     return;
-                  }
-
-                  var1 = var2.charAt(var8);
-                  break;
-               default:
-                  var5[var3++] = var37;
-                  if ((var8 += var1) < var4) {
-                     var1 = var2.charAt(var8);
-                     continue label55;
-                  }
-
-                  var2 = "\u0013Ey*\u007fb:\fDw1\u0006ONw(g\u0014";
-                  var4 = "\u0013Ey*\u007fb:\fDw1\u0006ONw(g\u0014".length();
-                  var1 = 11;
-                  var8 = -1;
-            }
-
-            var10000 = 54;
-            ++var8;
-            var10001 = var2.substring(var8, var8 + var1);
-            var10002 = 0;
-         }
-      }
+      String[] var5 = new String[]{
+         "smallRed", // [0]
+         "number", // [1]
+         "arial", // [2]
+         "normal", // [3]
+         "border", // [4]
+         "/font.av", // [5]
+         "big", // [6]
+         "black", // [7]
+         "smallYellow", // [8]
+         "/font/" // [9]
+      };
+      b = var5;
+      String[] var11 = new String[8];
+      String[] var9 = b;
+      var11[0] = var9[3];
+      var11[1] = var9[4];
+      var11[2] = var9[2];
+      var11[3] = var9[7];
+      var11[4] = var9[1];
+      var11[5] = var9[0];
+      var11[6] = var9[8];
+      var11[7] = var9[6];
+      o = var11;
+      return;
    }
 
    private static Exception a(Exception var0) {

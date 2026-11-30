@@ -111,118 +111,19 @@ public final class ka implements Runnable {
    }
 
    static {
-      String[] var5 = new String[10];
-      int var3 = 0;
-      String var2 = "3\u000f\u0004\u0012oZD\n\u001d\u0013\r(sIU7\u0013\r\u000e\u001d\u0013\r2sDUs\u0010\u0006(q^I\u0005\u000b(%k.\u001f?\f\u0013*\u007fI@*\u0015\f(9@R1\u0012XfuB@,\u000f\u00062+_U8Q[\f\u001d\u0013\r2sDUs(\u001a6s\f\u0016(7\u00166oS,\u0013\u0011|6\u0005\u000b(%k.";
-      int var4 = "3\u000f\u0004\u0012oZD\n\u001d\u0013\r(sIU7\u0013\r\u000e\u001d\u0013\r2sDUs\u0010\u0006(q^I\u0005\u000b(%k.\u001f?\f\u0013*\u007fI@*\u0015\f(9@R1\u0012XfuB@,\u000f\u00062+_U8Q[\f\u001d\u0013\r2sDUs(\u001a6s\f\u0016(7\u00166oS,\u0013\u0011|6\u0005\u000b(%k.".length();
-      char var1 = 7;
-      int var8 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 59;
-         ++var8;
-         String var10001 = var2.substring(var8, var8 + var1);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var24 = var10001.toCharArray();
-               int var10004 = var24.length;
-               int var6 = 0;
-               byte var27 = var10000;
-               var20 = var24;
-               int var14 = var10004;
-               char[] var36;
-               int var10006;
-               if (var10004 <= 1) {
-                  var36 = var24;
-                  var10004 = var10000;
-                  var10006 = var6;
-               } else {
-                  var27 = var10000;
-                  var14 = var10004;
-                  if (var10004 <= var6) {
-                     break label50;
-                  }
-
-                  var36 = var24;
-                  var10004 = var10000;
-                  var10006 = var6;
-               }
-
-               while(true) {
-                  int var45 = var36[var10006];
-                  switch (var6 % 7) {
-                     case 0:
-                        var45 = 101;
-                        break;
-                     case 1:
-                        var45 = 71;
-                        break;
-                     case 2:
-                        var45 = 88;
-                        break;
-                     case 3:
-                        var45 = 125;
-                        break;
-                     case 4:
-                        var45 = 45;
-                        break;
-                     case 5:
-                        var45 = 17;
-                        break;
-                     default:
-                        var45 = 26;
-                  }
-
-                  var36[var10006] = (char)(var45 ^ var10004 ^ var45);
-                  ++var6;
-                  if (var27 == 0) {
-                     var10006 = var27;
-                     var36 = var20;
-                     var10004 = var27;
-                  } else {
-                     if (var14 <= var6) {
-                        break;
-                     }
-
-                     var36 = var20;
-                     var10004 = var27;
-                     var10006 = var6;
-                  }
-               }
-            }
-
-            String var35 = new String(var20);
-            switch (var10002) {
-               case 0:
-                  var5[var3++] = var35;
-                  if ((var8 += var1) >= var4) {
-                     a = var5;
-                     return;
-                  }
-
-                  var1 = var2.charAt(var8);
-                  break;
-               default:
-                  var5[var3++] = var35;
-                  if ((var8 += var1) < var4) {
-                     var1 = var2.charAt(var8);
-                     continue label55;
-                  }
-
-                  var2 = "mPSq\nVzeUX(.Tie";
-                  var4 = "mPSq\nVzeUX(.Tie".length();
-                  var1 = 4;
-                  var8 = -1;
-            }
-
-            var10000 = 88;
-            ++var8;
-            var10001 = var2.substring(var8, var8 + var1);
-            var10002 = 0;
-         }
-      }
+      String[] var5 = new String[]{
+         "msgType", // [0]
+         "Connection", // [1]
+         "Content-length", // [2]
+         "UTF-8", // [3]
+         "application/json; charset=utf-8", // [4]
+         "Content-Type", // [5]
+         "HTTP Error: ", // [6]
+         "UTF-8", // [7]
+         "POST", // [8]
+         "keep-alive" // [9]
+      };
+      a = var5;
+      return;
    }
 }

@@ -62,114 +62,33 @@ public final class f {
    }
 
    static {
-      String[] var5 = new String[3];
-      int var3 = 0;
-      String var2 = ">\u0002kqB\u0006*\u0007\u0018hwX\u001ck\u0010>\u0002kqB\u0006:\u001c\u000elfCI%SK\u0005<?Y?\u0012";
-      int var4 = ">\u0002kqB\u0006*\u0007\u0018hwX\u001ck\u0010>\u0002kqB\u0006:\u001c\u000elfCI%SK\u0005<?Y?\u0012".length();
-      char var1 = 14;
-      int var0 = -1;
+      String[] var5 = new String[]{
+         "Witch answer: ", // [0]
+         "Witch question: ", // [1]
+         "UTF-8" // [2]
+      };
+      d = var5;
+      b = true;
 
-      while(true) {
-         char[] var10002;
-         label57: {
-            ++var0;
-            char[] var10003 = var2.substring(var0, var0 + var1).toCharArray();
-            int var10004 = var10003.length;
-            int var6 = 0;
-            byte var19 = 73;
-            var10002 = var10003;
-            int var14 = var10004;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10004 = 73;
-               var10006 = var6;
-            } else {
-               var19 = 73;
-               var14 = var10004;
-               if (var10004 <= var6) {
-                  break label57;
-               }
+      try {
+         InputStream var7;
+         byte[] var8 = new byte[(var7 = "".getClass().getResourceAsStream(mp.N[2])).available()];
+         var7.read(var8);
+         var7.close();
+         String[] var12;
+         c = new String[(var12 = qu.E(new String(var8, d[2]), mp.t[0])).length];
+         V = new String[var12.length];
 
-               var10005 = var10003;
-               var10004 = 73;
-               var10006 = var6;
-            }
-
-            while(true) {
-               int var34 = var10005[var10006];
-               switch (var6 % 7) {
-                  case 0:
-                     var34 = 32;
-                     break;
-                  case 1:
-                     var34 = 34;
-                     break;
-                  case 2:
-                     var34 = 86;
-                     break;
-                  case 3:
-                     var34 = 91;
-                     break;
-                  case 4:
-                     var34 = 99;
-                     break;
-                  case 5:
-                     var34 = 111;
-                     break;
-                  default:
-                     var34 = 2;
-               }
-
-               var10005[var10006] = (char)(var34 ^ var10004 ^ var34);
-               ++var6;
-               if (var19 == 0) {
-                  var10006 = var19;
-                  var10005 = var10002;
-                  var10004 = var19;
-               } else {
-                  if (var14 <= var6) {
-                     break;
-                  }
-
-                  var10005 = var10002;
-                  var10004 = var19;
-                  var10006 = var6;
-               }
-            }
+         for(int var13 = 0; var13 < var12.length; ++var13) {
+            String[] var9 = qu.E(var12[var13], mp.t[1]);
+            V[var13] = var9[0];
+            c[var13] = var9[1];
          }
 
-         String var25 = new String(var10002);
-         boolean var16 = true;
-         var5[var3++] = var25;
-         if ((var0 += var1) >= var4) {
-            d = var5;
-            b = true;
-
-            try {
-               InputStream var7;
-               byte[] var8 = new byte[(var7 = "".getClass().getResourceAsStream(mp.N[2])).available()];
-               var7.read(var8);
-               var7.close();
-               String[] var12;
-               c = new String[(var12 = qu.E(new String(var8, d[2]), mp.t[0])).length];
-               V = new String[var12.length];
-
-               for(int var13 = 0; var13 < var12.length; ++var13) {
-                  String[] var9 = qu.E(var12[var13], mp.t[1]);
-                  V[var13] = var9[0];
-                  c[var13] = var9[1];
-               }
-
-               return;
-            } catch (Exception var10) {
-               var10.printStackTrace();
-               return;
-            }
-         }
-
-         var1 = var2.charAt(var0);
+         return;
+      } catch (Exception var10) {
+         var10.printStackTrace();
+         return;
       }
    }
 }

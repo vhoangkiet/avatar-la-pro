@@ -173,95 +173,14 @@ public final class kj {
    }
 
    static {
-      String[] var5 = new String[3];
-      int var3 = 0;
-      String var2 = "W\u0006If?&9_\u0017D\r`\u001cAz=l\u0017Y\u001dY}?e\r`\u001cAz=l\u0017Y\u001dY}?e";
-      int var4 = "W\u0006If?&9_\u0017D\r`\u001cAz=l\u0017Y\u001dY}?e\r`\u001cAz=l\u0017Y\u001dY}?e".length();
-      char var1 = '\n';
-      int var0 = -1;
-
-      while(true) {
-         char[] var10002;
-         label41: {
-            ++var0;
-            char[] var10003 = var2.substring(var0, var0 + var1).toCharArray();
-            int var10004 = var10003.length;
-            int var6 = 0;
-            byte var13 = 117;
-            var10002 = var10003;
-            int var8 = var10004;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10004 = 117;
-               var10006 = var6;
-            } else {
-               var13 = 117;
-               var8 = var10004;
-               if (var10004 <= var6) {
-                  break label41;
-               }
-
-               var10005 = var10003;
-               var10004 = 117;
-               var10006 = var6;
-            }
-
-            while(true) {
-               int var28 = var10005[var10006];
-               switch (var6 % 7) {
-                  case 0:
-                     var28 = 67;
-                     break;
-                  case 1:
-                     var28 = 6;
-                     break;
-                  case 2:
-                     var28 = 88;
-                     break;
-                  case 3:
-                     var28 = 122;
-                     break;
-                  case 4:
-                     var28 = 37;
-                     break;
-                  case 5:
-                     var28 = 124;
-                     break;
-                  default:
-                     var28 = 33;
-               }
-
-               var10005[var10006] = (char)(var28 ^ var10004 ^ var28);
-               ++var6;
-               if (var13 == 0) {
-                  var10006 = var13;
-                  var10005 = var10002;
-                  var10004 = var13;
-               } else {
-                  if (var8 <= var6) {
-                     break;
-                  }
-
-                  var10005 = var10002;
-                  var10004 = var13;
-                  var10006 = var6;
-               }
-            }
-         }
-
-         String var19 = new String(var10002);
-         boolean var10 = true;
-         var5[var3++] = var19;
-         if ((var0 += var1) >= var4) {
-            a = var5;
-            f = new kj();
-            return;
-         }
-
-         var1 = var2.charAt(var0);
-      }
+      String[] var5 = new String[]{
+         "audio/midi", // [0]
+         "VolumeControl", // [1]
+         "VolumeControl" // [2]
+      };
+      a = var5;
+      f = new kj();
+      return;
    }
 
    private static Exception a(Exception var0) {

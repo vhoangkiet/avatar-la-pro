@@ -187,118 +187,14 @@ public final class z implements kz {
    }
 
    static {
-      String[] var5 = new String[5];
-      int var3 = 0;
-      String var2 = "/;!T \r\u0006337D&\r\u0010):qR<B\u001625%4?O;YD%=0O3HD#;2S-]\u0010/;6\u0001'Y\u000520qV=Y\f) %\u0001$_\u000b0<5H:JD-0(\u000f;/;8U=L\b/&0U=B\nf#4B B\u0016f8$R \r\u0006#u%I1\r\u0017'84\u00018H\n!!9\u00015^D$9>B?\r\u0017//4";
-      int var4 = "/;!T \r\u0006337D&\r\u0010):qR<B\u001625%4?O;YD%=0O3HD#;2S-]\u0010/;6\u0001'Y\u000520qV=Y\f) %\u0001$_\u000b0<5H:JD-0(\u000f;/;8U=L\b/&0U=B\nf#4B B\u0016f8$R \r\u0006#u%I1\r\u0017'84\u00018H\n!!9\u00015^D$9>B?\r\u0017//4".length();
-      char var1 = 22;
-      int var8 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 26;
-         ++var8;
-         String var10001 = var2.substring(var8, var8 + var1);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var24 = var10001.toCharArray();
-               int var10004 = var24.length;
-               int var6 = 0;
-               byte var27 = var10000;
-               var20 = var24;
-               int var14 = var10004;
-               char[] var36;
-               int var10006;
-               if (var10004 <= 1) {
-                  var36 = var24;
-                  var10004 = var10000;
-                  var10006 = var6;
-               } else {
-                  var27 = var10000;
-                  var14 = var10004;
-                  if (var10004 <= var6) {
-                     break label50;
-                  }
-
-                  var36 = var24;
-                  var10004 = var10000;
-                  var10006 = var6;
-               }
-
-               while(true) {
-                  int var45 = var36[var10006];
-                  switch (var6 % 7) {
-                     case 0:
-                        var45 = 92;
-                        break;
-                     case 1:
-                        var45 = 79;
-                        break;
-                     case 2:
-                        var45 = 75;
-                        break;
-                     case 3:
-                        var45 = 59;
-                        break;
-                     case 4:
-                        var45 = 78;
-                        break;
-                     case 5:
-                        var45 = 55;
-                        break;
-                     default:
-                        var45 = 126;
-                  }
-
-                  var36[var10006] = (char)(var45 ^ var10004 ^ var45);
-                  ++var6;
-                  if (var27 == 0) {
-                     var10006 = var27;
-                     var36 = var20;
-                     var10004 = var27;
-                  } else {
-                     if (var14 <= var6) {
-                        break;
-                     }
-
-                     var36 = var20;
-                     var10004 = var27;
-                     var10006 = var6;
-                  }
-               }
-            }
-
-            String var35 = new String(var20);
-            switch (var10002) {
-               case 0:
-                  var5[var3++] = var35;
-                  if ((var8 += var1) >= var4) {
-                     a = var5;
-                     return;
-                  }
-
-                  var1 = var2.charAt(var8);
-                  break;
-               default:
-                  var5[var3++] = var35;
-                  if ((var8 += var1) < var4) {
-                     var1 = var2.charAt(var8);
-                     continue label55;
-                  }
-
-                  var2 = "bsx\b|\u001e\u0003bzw\bt\u000f\u0003d|u\u0014j\u001aWh|qF`\u001eBuw6\u0011z\u001eKngbFc\u0018Lw{r\u000f}\r\u0003jwoH\u0016h|f\u0013gJAttp\u0003aJWn}6\u0015{\u0005Qu";
-                  var4 = "bsx\b|\u001e\u0003bzw\bt\u000f\u0003d|u\u0014j\u001aWh|qF`\u001eBuw6\u0011z\u001eKngbFc\u0018Lw{r\u000f}\r\u0003jwoH\u0016h|f\u0013gJAttp\u0003aJWn}6\u0015{\u0005Qu".length();
-                  var1 = '5';
-                  var8 = -1;
-            }
-
-            var10000 = 93;
-            ++var8;
-            var10001 = var2.substring(var8, var8 + var1);
-            var10002 = 0;
-         }
-      }
+      String[] var5 = new String[]{
+         "input buffer too short", // [0]
+         "cannot change encrypting state without providing key.", // [1]
+         "initialisation vector must be the same length as block size", // [2]
+         "cannot change encrypting state without providing key.", // [3]
+         "input buffer too short" // [4]
+      };
+      a = var5;
+      return;
    }
 }

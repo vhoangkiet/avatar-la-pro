@@ -272,140 +272,35 @@ public final class tn {
    }
 
    static {
-      String[] var13 = new String[4];
-      int var11 = 0;
-      String var10 = "\u007fd@l2\u0005fqV\u0013E";
-      int var12 = "\u007fd@l2\u0005fqV\u0013E".length();
-      char var9 = 5;
-      int var16 = -1;
+      String[] var13 = new String[]{
+         "UTF-8", // [0]
+         "LAPRO", // [1]
+         "UTF-8", // [2]
+         "LAPRO" // [3]
+      };
+      a = var13;
+      long var0 = 1541653140457363275L;
+      long[] var6 = new long[2];
+      int var3 = 0;
+      String var4 = "aÃ5íãÁ°Ì\u0081ä~¯ß|¥F";
+      int var5 = "aÃ5íãÁ°Ì\u0081ä~¯ß|¥F".length();
+      int var2 = 0;
 
-      label64:
-      while(true) {
-         byte var10000 = 85;
-         ++var16;
-         String var10001 = var10.substring(var16, var16 + var9);
-         byte var10002 = -1;
+      do {
+         int var24 = var2;
+         var2 += 8;
+         byte[] var7 = var4.substring(var24, var2).getBytes("ISO-8859-1");
+         var24 = var3++;
+         long var47 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
+         boolean var39 = true;
+         var6[var24] = var47;
+      } while(var2 < var5);
 
-         while(true) {
-            label59: {
-               char[] var34 = var10001.toCharArray();
-               int var10004 = var34.length;
-               int var14 = 0;
-               byte var37 = var10000;
-               var30 = var34;
-               int var22 = var10004;
-               char[] var48;
-               int var10006;
-               if (var10004 <= 1) {
-                  var48 = var34;
-                  var10004 = var10000;
-                  var10006 = var14;
-               } else {
-                  var37 = var10000;
-                  var22 = var10004;
-                  if (var10004 <= var14) {
-                     break label59;
-                  }
-
-                  var48 = var34;
-                  var10004 = var10000;
-                  var10006 = var14;
-               }
-
-               while(true) {
-                  int var57 = var48[var10006];
-                  switch (var14 % 7) {
-                     case 0:
-                        var57 = 127;
-                        break;
-                     case 1:
-                        var57 = 101;
-                        break;
-                     case 2:
-                        var57 = 83;
-                        break;
-                     case 3:
-                        var57 = 20;
-                        break;
-                     case 4:
-                        var57 = 95;
-                        break;
-                     case 5:
-                        var57 = 79;
-                        break;
-                     default:
-                        var57 = 53;
-                  }
-
-                  var48[var10006] = (char)(var57 ^ var10004 ^ var57);
-                  ++var14;
-                  if (var37 == 0) {
-                     var10006 = var37;
-                     var48 = var30;
-                     var10004 = var37;
-                  } else {
-                     if (var22 <= var14) {
-                        break;
-                     }
-
-                     var48 = var30;
-                     var10004 = var37;
-                     var10006 = var14;
-                  }
-               }
-            }
-
-            String var46 = new String(var30);
-            switch (var10002) {
-               case 0:
-                  var13[var11++] = var46;
-                  if ((var16 += var9) >= var12) {
-                     a = var13;
-                     long var0 = 1541653140457363275L;
-                     long[] var6 = new long[2];
-                     int var3 = 0;
-                     String var4 = "aÃ5íãÁ°Ì\u0081ä~¯ß|¥F";
-                     int var5 = "aÃ5íãÁ°Ì\u0081ä~¯ß|¥F".length();
-                     int var2 = 0;
-
-                     do {
-                        int var24 = var2;
-                        var2 += 8;
-                        byte[] var7 = var4.substring(var24, var2).getBytes("ISO-8859-1");
-                        var24 = var3++;
-                        long var47 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
-                        boolean var39 = true;
-                        var6[var24] = var47;
-                     } while(var2 < var5);
-
-                     c = var6;
-                     d = new Integer[2];
-                     v = new Random();
-                     b = new short[]{0, 18, 36, 54, 71, 89, 107, 125, 143, 160, 178, 195, 213, 230, 248, 265, 282, 299, 316, 333, 350, 367, 384, 400, 416, 433, 449, 465, 481, 496, 512, 527, 543, 558, 573, 587, 602, 616, 630, 644, 658, 672, 685, 698, 711, 724, 737, 749, 761, 773, 784, 796, 807, 818, 828, 839, 849, 859, 868, 878, 887, 896, 904, 912, 920, 928, 935, 943, 949, 956, 962, 968, 974, 979, 984, 989, 994, 998, 1002, 1005, 1008, 1011, 1014, 1016, 1018, 1020, 1022, 1023, 1023, 1024, 1024};
-                     return;
-                  }
-
-                  var9 = var10.charAt(var16);
-                  break;
-               default:
-                  var13[var11++] = var46;
-                  if ((var16 += var9) < var12) {
-                     var9 = var10.charAt(var16);
-                     continue label64;
-                  }
-
-                  var10 = "\b\u00137\u001bE\u0005\u0011\u0006!d2";
-                  var12 = "\b\u00137\u001bE\u0005\u0011\u0006!d2".length();
-                  var9 = 5;
-                  var16 = -1;
-            }
-
-            var10000 = 34;
-            ++var16;
-            var10001 = var10.substring(var16, var16 + var9);
-            var10002 = 0;
-         }
-      }
+      c = var6;
+      d = new Integer[2];
+      v = new Random();
+      b = new short[]{0, 18, 36, 54, 71, 89, 107, 125, 143, 160, 178, 195, 213, 230, 248, 265, 282, 299, 316, 333, 350, 367, 384, 400, 416, 433, 449, 465, 481, 496, 512, 527, 543, 558, 573, 587, 602, 616, 630, 644, 658, 672, 685, 698, 711, 724, 737, 749, 761, 773, 784, 796, 807, 818, 828, 839, 849, 859, 868, 878, 887, 896, 904, 912, 920, 928, 935, 943, 949, 956, 962, 968, 974, 979, 984, 989, 994, 998, 1002, 1005, 1008, 1011, 1014, 1016, 1018, 1020, 1022, 1023, 1023, 1024, 1024};
+      return;
    }
 
    private static Exception a(Exception var0) {

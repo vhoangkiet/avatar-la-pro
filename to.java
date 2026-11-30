@@ -131,119 +131,37 @@ public final class to {
    }
 
    static {
-      String[] var5 = new String[27];
-      int var3 = 0;
-      String var2 = "Qsp\u0011S`a\u0018j/\u001bBul\u001fp\u00054Ybm\b^se\u0012P\r\u000e_\nDyp\u0017j\u00079Yra\nCf`\u0017j\u00074Ybm\u0006_e@\u0004\u007f\u0015\u000b{y`[H\u0007\bE\u007fk\u0018\nDyp\u0017j\u00074W{a0}~ð\u0018yB\u000e^ổ$\u001aẻ\u001bZRỹ$\u001awấ\u000f\u001a6e\u0003j\rZ]~ð\u0018yB\u000e^ổ$\u0012ç\f\u001d\u0016ćƴẕ}C\u000eQsp2{\u0004\u001bCzp2\u007f\u0016\u001b\b[wm\u0018P\r\u000e_\nRsh\u0017g5\u0012Ssh\u000e_eA\u0000{\f\u000eect\u0006q\u0010\u000e\u000b_eE\u0003j\r6Yqm\u0018\u000bDye\u001bw\f\u001db\u007fi\u0013\u0007Z\u007fw\u0002P29\u0007Z\u007fw\u0002S\u0003\n\u000f^bp\u0006$MUCf|\u00030\f\u001fB\u0010P\u007fw\u001eS\u0003\u000eU~m\u0018y,\u0015B\u007f\tS`a\u0018j!\u0012Wb ]#J,|\u0005#{'B5G(\u001cplF\u0007u5\u0013CDM\u0006U3HDAc\u0014\fPwv\u001b]\r\u001eSRe\u0002\u007f\u0016}~ð\u0018yB\u000e^ổ$\u001aẻ\u001bZRỹ$\u001awấ\u000f\u0017\u0007[w|7l\u0007\u001b\bZ\u007fw\u0002S\u0007\u0014C";
-      int var4 = "Qsp\u0011S`a\u0018j/\u001bBul\u001fp\u00054Ybm\b^se\u0012P\r\u000e_\nDyp\u0017j\u00079Yra\nCf`\u0017j\u00074Ybm\u0006_e@\u0004\u007f\u0015\u000b{y`[H\u0007\bE\u007fk\u0018\nDyp\u0017j\u00074W{a0}~ð\u0018yB\u000e^ổ$\u001aẻ\u001bZRỹ$\u001awấ\u000f\u001a6e\u0003j\rZ]~ð\u0018yB\u000e^ổ$\u0012ç\f\u001d\u0016ćƴẕ}C\u000eQsp2{\u0004\u001bCzp2\u007f\u0016\u001b\b[wm\u0018P\r\u000e_\nRsh\u0017g5\u0012Ssh\u000e_eA\u0000{\f\u000eect\u0006q\u0010\u000e\u000b_eE\u0003j\r6Yqm\u0018\u000bDye\u001bw\f\u001db\u007fi\u0013\u0007Z\u007fw\u0002P29\u0007Z\u007fw\u0002S\u0003\n\u000f^bp\u0006$MUCf|\u00030\f\u001fB\u0010P\u007fw\u001eS\u0003\u000eU~m\u0018y,\u0015B\u007f\tS`a\u0018j!\u0012Wb ]#J,|\u0005#{'B5G(\u001cplF\u0007u5\u0013CDM\u0006U3HDAc\u0014\fPwv\u001b]\r\u001eSRe\u0002\u007f\u0016}~ð\u0018yB\u000e^ổ$\u001aẻ\u001bZRỹ$\u001awấ\u000f\u0017\u0007[w|7l\u0007\u001b\bZ\u007fw\u0002S\u0007\u0014C".length();
-      char var1 = 3;
-      int var8 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 48;
-         ++var8;
-         String var10001 = var2.substring(var8, var8 + var1);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var24 = var10001.toCharArray();
-               int var10004 = var24.length;
-               int var6 = 0;
-               byte var27 = var10000;
-               var20 = var24;
-               int var14 = var10004;
-               char[] var36;
-               int var10006;
-               if (var10004 <= 1) {
-                  var36 = var24;
-                  var10004 = var10000;
-                  var10006 = var6;
-               } else {
-                  var27 = var10000;
-                  var14 = var10004;
-                  if (var10004 <= var6) {
-                     break label50;
-                  }
-
-                  var36 = var24;
-                  var10004 = var10000;
-                  var10006 = var6;
-               }
-
-               while(true) {
-                  int var45 = var36[var10006];
-                  switch (var6 % 7) {
-                     case 0:
-                        var45 = 6;
-                        break;
-                     case 1:
-                        var45 = 38;
-                        break;
-                     case 2:
-                        var45 = 52;
-                        break;
-                     case 3:
-                        var45 = 70;
-                        break;
-                     case 4:
-                        var45 = 46;
-                        break;
-                     case 5:
-                        var45 = 82;
-                        break;
-                     default:
-                        var45 = 74;
-                  }
-
-                  var36[var10006] = (char)(var45 ^ var10004 ^ var45);
-                  ++var6;
-                  if (var27 == 0) {
-                     var10006 = var27;
-                     var36 = var20;
-                     var10004 = var27;
-                  } else {
-                     if (var14 <= var6) {
-                        break;
-                     }
-
-                     var36 = var20;
-                     var10004 = var27;
-                     var10006 = var6;
-                  }
-               }
-            }
-
-            String var35 = new String(var20);
-            switch (var10002) {
-               case 0:
-                  var5[var3++] = var35;
-                  if ((var8 += var1) >= var4) {
-                     a = var5;
-                     e = new qk();
-                     return;
-                  }
-
-                  var1 = var2.charAt(var8);
-                  break;
-               default:
-                  var5[var3++] = var35;
-                  if ((var8 += var1) < var4) {
-                     var1 = var2.charAt(var8);
-                     continue label55;
-                  }
-
-                  var2 = "\u001508M\u0013AZ\u001a2\u001eJ4_F\u0007\u000f<9J8B[";
-                  var4 = "\u001508M\u0013AZ\u001a2\u001eJ4_F\u0007\u000f<9J8B[".length();
-                  var1 = 14;
-                  var8 = -1;
-            }
-
-            var10000 = 127;
-            ++var8;
-            var10001 = var2.substring(var8, var8 + var1);
-            var10002 = 0;
-         }
-      }
+      String[] var5 = new String[]{
+         "get", // [0]
+         "eventMatchingNoti", // [1]
+         "headNoti", // [2]
+         "rotateCode", // [3]
+         "updateNoti", // [4]
+         "isDraw", // [5]
+         "Mod-Version", // [6]
+         "rotateName", // [7]
+         "Không thể lấy dữ liệu, auto không thể dùng được!", // [8]
+         "getDefaultData", // [9]
+         "mainNoti", // [10]
+         "delayWheel", // [11]
+         "isEventSupport", // [12]
+         "isAutoLogin", // [13]
+         "roamingTime", // [14]
+         "listNPC", // [15]
+         "listMap", // [16]
+         "http://upxu.net", // [17]
+         "fishMatchingNoti", // [18]
+         "eventChat", // [19]
+         "k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb", // [20]
+         "farmCodeData", // [21]
+         "Không thể lấy dữ liệu!", // [22]
+         "maxArea", // [23]
+         "listMenu", // [24]
+         "listBlockUsers", // [25]
+         "version" // [26]
+      };
+      a = var5;
+      e = new qk();
+      return;
    }
 }

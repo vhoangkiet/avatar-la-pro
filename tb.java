@@ -286,122 +286,37 @@ public final class tb implements CommandListener, hm {
    }
 
    static {
-      String[] var7 = new String[24];
-      int var5 = 0;
-      String var4 = "\u001b±x\u0002Z\u0091Sc)qMẍ\u001f\b\u00127x[\u000e\u001dẛ*&\u0001ợw\u0002M\u0019Ɗ\"bwJẃ\u0001\u001a7¢p\u0002E\u0019UỠ,9JAỆYc/ẴV\u000e\u001aRỪ77\u0002bb\u0004\u0017*íK\u0015\u0017¢p\u0002E\u0019UỠ,9ĳÍQNẐ,9Vẏ\u0018\u0014\u000b\u0017¢p\u0002E\u0019UỠ,9\n\nœ#wE\u000e\u0002ỗ\"x9\u000e\u0017*óO\u000e\u0005Ú*brJAỒT\u0002øb\u0003\u0010ắx\u0003\u001b±x\tœŁwE\u000e\u001fRỮ2\u0003\u000fǲl\u000e\u0017*óO\u000e\u0005Ú*brJAỒT\u001b\u0017¢p\u0002E\u0019UỠ,9ĳƞẒYc.ƩW\u000e\u0005H©,9OÏ\b\nc)qửGQW¢;&\b\u001b±x\u0002B\u0004Î-\u0004\u0017*óO\r\u0010ắx\u0002Z\u0091Sc)qMẍ\u001f\u0004œ±wE\u000e\u001b±x\u0002Z\u0091Sc)qMẍ\u001f\u001a";
-      int var6 = "\u001b±x\u0002Z\u0091Sc)qMẍ\u001f\b\u00127x[\u000e\u001dẛ*&\u0001ợw\u0002M\u0019Ɗ\"bwJẃ\u0001\u001a7¢p\u0002E\u0019UỠ,9JAỆYc/ẴV\u000e\u001aRỪ77\u0002bb\u0004\u0017*íK\u0015\u0017¢p\u0002E\u0019UỠ,9ĳÍQNẐ,9Vẏ\u0018\u0014\u000b\u0017¢p\u0002E\u0019UỠ,9\n\nœ#wE\u000e\u0002ỗ\"x9\u000e\u0017*óO\u000e\u0005Ú*brJAỒT\u0002øb\u0003\u0010ắx\u0003\u001b±x\tœŁwE\u000e\u001fRỮ2\u0003\u000fǲl\u000e\u0017*óO\u000e\u0005Ú*brJAỒT\u001b\u0017¢p\u0002E\u0019UỠ,9ĳƞẒYc.ƩW\u000e\u0005H©,9OÏ\b\nc)qửGQW¢;&\b\u001b±x\u0002B\u0004Î-\u0004\u0017*óO\r\u0010ắx\u0002Z\u0091Sc)qMẍ\u001f\u0004œ±wE\u000e\u001b±x\u0002Z\u0091Sc)qMẍ\u001f\u001a".length();
-      char var3 = '\r';
-      int var10 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 30;
-         ++var10;
-         String var10001 = var4.substring(var10, var10 + var3);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var28 = var10001.toCharArray();
-               int var10004 = var28.length;
-               int var8 = 0;
-               byte var31 = var10000;
-               var23 = var28;
-               int var16 = var10004;
-               char[] var40;
-               int var10006;
-               if (var10004 <= 1) {
-                  var40 = var28;
-                  var10004 = var10000;
-                  var10006 = var8;
-               } else {
-                  var31 = var10000;
-                  var16 = var10004;
-                  if (var10004 <= var8) {
-                     break label50;
-                  }
-
-                  var40 = var28;
-                  var10004 = var10000;
-                  var10006 = var8;
-               }
-
-               while(true) {
-                  int var49 = var40[var10006];
-                  switch (var8 % 7) {
-                     case 0:
-                        var49 = 93;
-                        break;
-                     case 1:
-                        var49 = 92;
-                        break;
-                     case 2:
-                        var49 = 7;
-                        break;
-                     case 3:
-                        var49 = 60;
-                        break;
-                     case 4:
-                        var49 = 48;
-                        break;
-                     case 5:
-                        var49 = 111;
-                        break;
-                     default:
-                        var49 = 36;
-                  }
-
-                  var40[var10006] = (char)(var49 ^ var10004 ^ var49);
-                  ++var8;
-                  if (var31 == 0) {
-                     var10006 = var31;
-                     var40 = var23;
-                     var10004 = var31;
-                  } else {
-                     if (var16 <= var8) {
-                        break;
-                     }
-
-                     var40 = var23;
-                     var10004 = var31;
-                     var10006 = var8;
-                  }
-               }
-            }
-
-            String var39 = new String(var23);
-            switch (var10002) {
-               case 0:
-                  var7[var5++] = var39;
-                  if ((var10 += var3) >= var6) {
-                     c = var7;
-                     long var0 = 3698742263985014933L;
-                     long var26 = 4365933766624675989L ^ var0;
-                     boolean var18 = true;
-                     e = var26;
-                     return;
-                  }
-
-                  var3 = var4.charAt(var10);
-                  break;
-               default:
-                  var7[var5++] = var39;
-                  if ((var10 += var3) < var6) {
-                     var3 = var4.charAt(var10);
-                     continue label55;
-                  }
-
-                  var4 = "Pwứ\u000fSX\u000fêq#_\u0007E\t>k¤\u0016SG\u000fqẼ*_\u001eỷ\u000e\u001f]wǴ\u001eSO\u0094>k¤\u0016SG\u000fqẼ*_\u001dÌ\b>ĎǴẜ\u0010\f\u000bƮjj";
-                  var6 = "Pwứ\u000fSX\u000fêq#_\u0007E\t>k¤\u0016SG\u000fqẼ*_\u001eỷ\u000e\u001f]wǴ\u001eSO\u0094>k¤\u0016SG\u000fqẼ*_\u001dÌ\b>ĎǴẜ\u0010\f\u000bƮjj".length();
-                  var3 = 28;
-                  var10 = -1;
-            }
-
-            var10000 = 67;
-            ++var10;
-            var10001 = var4.substring(var10, var10 + var3);
-            var10002 = 0;
-         }
-      }
+      String[] var7 = new String[]{
+         "Xóa tài khoản", // [0]
+         "Quay lại", // [1]
+         "Bạn chưa nhập tài khoản hoặc mật khẩu.", // [2]
+         "! ", // [3]
+         "Thôi", // [4]
+         "Tài khoản đã tồn tại.", // [5]
+         "Tài khoản (", // [6]
+         "Đang sửa: ", // [7]
+         "Thêm tài khoản", // [8]
+         "» ", // [9]
+         "Sửa", // [10]
+         "Xóa", // [11]
+         "Đăng nhập", // [12]
+         "Lưu", // [13]
+         "Thêm tài khoản", // [14]
+         "Tài khoản được lưu trên máy", // [15]
+         " khỏi máy?", // [16]
+         "Xóa luôn", // [17]
+         "Thêm", // [18]
+         "Sửa tài khoản", // [19]
+         "Đóng", // [20]
+         "Xóa tài khoản ", // [21]
+         "Nhập thông tin tài khoản mới", // [22]
+         "Chưa có tài khoản nào được lưu." // [23]
+      };
+      c = var7;
+      long var0 = 3698742263985014933L;
+      long var26 = 4365933766624675989L ^ var0;
+      boolean var18 = true;
+      e = var26;
+      return;
    }
 }

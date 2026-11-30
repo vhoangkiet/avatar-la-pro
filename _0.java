@@ -115,105 +115,24 @@ public final class _0 extends _j {
    }
 
    static {
-      String[] var9 = new String[3];
-      int var7 = 0;
-      String var6 = "L.2}{\"\u0003\u001dų#;4+/\fẾb9Ỷrl\u0000Ẍb9:Ọ9D\u000bẅu'cẝ\n\u0004\b\u000244'j>75";
-      int var8 = "L.2}{\"\u0003\u001dų#;4+/\fẾb9Ỷrl\u0000Ẍb9:Ọ9D\u000bẅu'cẝ\n\u0004\b\u000244'j>75".length();
-      char var5 = 7;
-      int var4 = -1;
+      String[] var9 = new String[]{
+         "/lg.png", // [0]
+         "Đang chờ lấy dữ liệu hệ thống", // [1]
+         "avatarSV" // [2]
+      };
+      a = var9;
+      long var2 = 4968714058404782120L;
+      long var20 = 5759842150950166588L ^ var2;
+      var16 = true;
+      long var0 = var20;
+      W = (int)var0;
 
-      while(true) {
-         char[] var10002;
-         label52: {
-            ++var4;
-            char[] var10003 = var6.substring(var4, var4 + var5).toCharArray();
-            int var10004 = var10003.length;
-            int var10 = 0;
-            byte var21 = 1;
-            var10002 = var10003;
-            int var14 = var10004;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10004 = 1;
-               var10006 = var10;
-            } else {
-               var21 = 1;
-               var14 = var10004;
-               if (var10004 <= var10) {
-                  break label52;
-               }
-
-               var10005 = var10003;
-               var10004 = 1;
-               var10006 = var10;
-            }
-
-            while(true) {
-               int var36 = var10005[var10006];
-               switch (var10 % 7) {
-                  case 0:
-                     var36 = 98;
-                     break;
-                  case 1:
-                     var36 = 67;
-                     break;
-                  case 2:
-                     var36 = 84;
-                     break;
-                  case 3:
-                     var36 = 82;
-                     break;
-                  case 4:
-                     var36 = 10;
-                     break;
-                  case 5:
-                     var36 = 77;
-                     break;
-                  default:
-                     var36 = 101;
-               }
-
-               var10005[var10006] = (char)(var36 ^ var10004 ^ var36);
-               ++var10;
-               if (var21 == 0) {
-                  var10006 = var21;
-                  var10005 = var10002;
-                  var10004 = var21;
-               } else {
-                  if (var14 <= var10) {
-                     break;
-                  }
-
-                  var10005 = var10002;
-                  var10004 = var21;
-                  var10006 = var10;
-               }
-            }
-         }
-
-         String var27 = new String(var10002);
-         boolean var16 = true;
-         var9[var7++] = var27;
-         if ((var4 += var5) >= var8) {
-            a = var9;
-            long var2 = 4968714058404782120L;
-            long var20 = 5759842150950166588L ^ var2;
-            var16 = true;
-            long var0 = var20;
-            W = (int)var0;
-
-            try {
-               d = Image.createImage(cx.s() + a[0]);
-               return;
-            } catch (IOException var12) {
-               var12.printStackTrace();
-               return;
-            }
-         }
-
-         var5 = var6.charAt(var4);
+      try {
+         d = Image.createImage(cx.s() + a[0]);
+         return;
+      } catch (IOException var12) {
+         var12.printStackTrace();
+         return;
       }
    }
 }

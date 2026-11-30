@@ -609,145 +609,48 @@ public final class _w extends _j {
    }
 
    static {
-      String[] var15 = new String[12];
-      int var13 = 0;
-      String var12 = "@tB@|C\\ApR\n@tB@|C\\ApR\u0002\u001aa\t;cAI9gI\u0002t\u0010,yQ_ỚN\b\u001bñM\u0006rHGỌ\u007f\u0003O1\u0004\u0013ſĒJA9KÕOeLÆwH\b\fåJA7\u0003\u001cXG\u000f'ñJN9ıự\u0001v\u0004HqAF\u0007\u0013\u0000\u007fvC~I[\u001btVd`eE\u000exH\u001c9";
-      int var14 = "@tB@|C\\ApR\n@tB@|C\\ApR\u0002\u001aa\t;cAI9gI\u0002t\u0010,yQ_ỚN\b\u001bñM\u0006rHGỌ\u007f\u0003O1\u0004\u0013ſĒJA9KÕOeLÆwH\b\fåJA7\u0003\u001cXG\u000f'ñJN9ıự\u0001v\u0004HqAF\u0007\u0013\u0000\u007fvC~I[\u001btVd`eE\u000exH\u001c9".length();
-      char var11 = '\n';
-      int var18 = -1;
+      String[] var15 = new String[]{
+         "/effect.av", // [0]
+         "/effect.av", // [1]
+         "up", // [2]
+         "Treo Game", // [3]
+         "Chuyển tài khoản", // [4]
+         "   ", // [5]
+         "Đăng ký thành công.", // [6]
+         "sIc", // [7]
+         "Hành động nhanh", // [8]
+         "onRegisterByEmail: ", // [9]
+         "b_p", // [10]
+         "/main.av" // [11]
+      };
+      a = var15;
+      long var2 = 8787398523190387845L;
+      long[] var8 = new long[2];
+      int var5 = 0;
+      String var6 = "ÔÍúóNlÐ[E\u0006Æ\u001b\u008eN5å";
+      int var7 = "ÔÍúóNlÐ[E\u0006Æ\u001b\u008eN5å".length();
+      int var4 = 0;
 
-      label64:
-      while(true) {
-         byte var10000 = 123;
-         ++var18;
-         String var10001 = var12.substring(var18, var18 + var11);
-         byte var10002 = -1;
+      do {
+         int var26 = var4;
+         var4 += 8;
+         byte[] var9 = var6.substring(var26, var4).getBytes("ISO-8859-1");
+         var26 = var5++;
+         long var51 = (((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L) ^ var2;
+         boolean var43 = true;
+         var8[var26] = var51;
+      } while(var4 < var7);
 
-         while(true) {
-            label59: {
-               char[] var38 = var10001.toCharArray();
-               int var10004 = var38.length;
-               int var16 = 0;
-               byte var41 = var10000;
-               var33 = var38;
-               int var24 = var10004;
-               char[] var52;
-               int var10006;
-               if (var10004 <= 1) {
-                  var52 = var38;
-                  var10004 = var10000;
-                  var10006 = var16;
-               } else {
-                  var41 = var10000;
-                  var24 = var10004;
-                  if (var10004 <= var16) {
-                     break label59;
-                  }
-
-                  var52 = var38;
-                  var10004 = var10000;
-                  var10006 = var16;
-               }
-
-               while(true) {
-                  int var61 = var52[var10006];
-                  switch (var16 % 7) {
-                     case 0:
-                        var61 = 20;
-                        break;
-                     case 1:
-                        var61 = 106;
-                        break;
-                     case 2:
-                        var61 = 95;
-                        break;
-                     case 3:
-                        var61 = 93;
-                        break;
-                     case 4:
-                        var61 = 98;
-                        break;
-                     case 5:
-                        var61 = 91;
-                        break;
-                     default:
-                        var61 = 83;
-                  }
-
-                  var52[var10006] = (char)(var61 ^ var10004 ^ var61);
-                  ++var16;
-                  if (var41 == 0) {
-                     var10006 = var41;
-                     var52 = var33;
-                     var10004 = var41;
-                  } else {
-                     if (var24 <= var16) {
-                        break;
-                     }
-
-                     var52 = var33;
-                     var10004 = var41;
-                     var10006 = var16;
-                  }
-               }
-            }
-
-            String var50 = new String(var33);
-            switch (var10002) {
-               case 0:
-                  var15[var13++] = var50;
-                  if ((var18 += var11) >= var14) {
-                     a = var15;
-                     long var2 = 8787398523190387845L;
-                     long[] var8 = new long[2];
-                     int var5 = 0;
-                     String var6 = "ÔÍúóNlÐ[E\u0006Æ\u001b\u008eN5å";
-                     int var7 = "ÔÍúóNlÐ[E\u0006Æ\u001b\u008eN5å".length();
-                     int var4 = 0;
-
-                     do {
-                        int var26 = var4;
-                        var4 += 8;
-                        byte[] var9 = var6.substring(var26, var4).getBytes("ISO-8859-1");
-                        var26 = var5++;
-                        long var51 = (((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L) ^ var2;
-                        boolean var43 = true;
-                        var8[var26] = var51;
-                     } while(var4 < var7);
-
-                     cb = var8;
-                     db = new Integer[2];
-                     long var0 = 5758894015724293672L;
-                     long var36 = -5758894015724293673L ^ var0;
-                     boolean var28 = true;
-                     gb = var36;
-                     A = false;
-                     wq = new Image[2];
-                     l = new Vector();
-                     return;
-                  }
-
-                  var11 = var12.charAt(var18);
-                  break;
-               default:
-                  var15[var13++] = var50;
-                  if ((var18 += var11) < var14) {
-                     var11 = var12.charAt(var18);
-                     continue label64;
-                  }
-
-                  var12 = "z9#\b7\u000b28\u0000y>n";
-                  var14 = "z9#\b7\u000b28\u0000y>n".length();
-                  var11 = 3;
-                  var18 = -1;
-            }
-
-            var10000 = 12;
-            ++var18;
-            var10001 = var12.substring(var18, var18 + var11);
-            var10002 = 0;
-         }
-      }
+      cb = var8;
+      db = new Integer[2];
+      long var0 = 5758894015724293672L;
+      long var36 = -5758894015724293673L ^ var0;
+      boolean var28 = true;
+      gb = var36;
+      A = false;
+      wq = new Image[2];
+      l = new Vector();
+      return;
    }
 
    private static int b(int var0, long var1) {

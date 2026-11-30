@@ -83,97 +83,16 @@ final class lp extends li {
    }
 
    static {
-      String[] var7 = new String[3];
-      int var5 = 0;
-      String var4 = "q\u0010\u0004\u0002tUM\u0002q\u0010";
-      int var6 = "q\u0010\u0004\u0002tUM\u0002q\u0010".length();
-      char var3 = 2;
-      int var2 = -1;
-
-      while(true) {
-         char[] var10002;
-         label41: {
-            ++var2;
-            char[] var10003 = var4.substring(var2, var2 + var3).toCharArray();
-            int var10004 = var10003.length;
-            int var8 = 0;
-            byte var17 = 21;
-            var10002 = var10003;
-            int var10 = var10004;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10004 = 21;
-               var10006 = var8;
-            } else {
-               var17 = 21;
-               var10 = var10004;
-               if (var10004 <= var8) {
-                  break label41;
-               }
-
-               var10005 = var10003;
-               var10004 = 21;
-               var10006 = var8;
-            }
-
-            while(true) {
-               int var32 = var10005[var10006];
-               switch (var8 % 7) {
-                  case 0:
-                     var32 = 94;
-                     break;
-                  case 1:
-                     var32 = 37;
-                     break;
-                  case 2:
-                     var32 = 122;
-                     break;
-                  case 3:
-                     var32 = 120;
-                     break;
-                  case 4:
-                     var32 = 74;
-                     break;
-                  case 5:
-                     var32 = 44;
-                     break;
-                  default:
-                     var32 = 51;
-               }
-
-               var10005[var10006] = (char)(var32 ^ var10004 ^ var32);
-               ++var8;
-               if (var17 == 0) {
-                  var10006 = var17;
-                  var10005 = var10002;
-                  var10004 = var17;
-               } else {
-                  if (var10 <= var8) {
-                     break;
-                  }
-
-                  var10005 = var10002;
-                  var10004 = var17;
-                  var10006 = var8;
-               }
-            }
-         }
-
-         String var23 = new String(var10002);
-         boolean var12 = true;
-         var7[var5++] = var23;
-         if ((var2 += var3) >= var6) {
-            b = var7;
-            long var0 = 3500882629239360378L;
-            long var16 = 6800404856836225911L ^ var0;
-            var12 = true;
-            c = var16;
-            return;
-         }
-
-         var3 = var4.charAt(var2);
-      }
+      String[] var7 = new String[]{
+         ": ", // [0]
+         "ID: ", // [1]
+         ": " // [2]
+      };
+      b = var7;
+      long var0 = 3500882629239360378L;
+      long var16 = 6800404856836225911L ^ var0;
+      var12 = true;
+      c = var16;
+      return;
    }
 }

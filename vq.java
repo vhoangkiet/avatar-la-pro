@@ -24,127 +24,34 @@ public final class vq {
    }
 
    static {
-      String[] var5 = new String[16];
-      int var3 = 0;
-      String var2 = "o+_\u0001W Lp+^\u0016_ẁ\f/`,\u0005sựYDH\u001b\u0005\u007f¯BDĲǄỆ~\bt X\u0001Q\u0002Dq\u0018Iế\fŵỺ\u001aB=şEDA\u0095K=\u0005o<\u0003_\u0005S\u0006n\b|;X\u000bP\u0011Iq\u0007y<C\u0014h\u0017]\u0016_ẁ\f*k6\u0005sựYDH\u001b\u0005\u007f¯BDĲǄỆ~\n_ẁ\f\fẐ\u001a\u0005S\u0006n\n_ẁ\f\fẐ\u001a\u0005V\rt\u000eč\u00ad\f\bƓ\u0001\u0005~®EDĲểQ\u0006y+@/@\f\u001cčựADOổL=:E\tFTNu'\f\u0006Â\u001a\u0005ČǾỏ\u0007\u0003ťÄ\u0007y<C\u0014m\u001cG\rI&ự\r\u0003\u0013L| \f\u0006Â\u001a";
-      int var4 = "o+_\u0001W Lp+^\u0016_ẁ\f/`,\u0005sựYDH\u001b\u0005\u007f¯BDĲǄỆ~\bt X\u0001Q\u0002Dq\u0018Iế\fŵỺ\u001aB=şEDA\u0095K=\u0005o<\u0003_\u0005S\u0006n\b|;X\u000bP\u0011Iq\u0007y<C\u0014h\u0017]\u0016_ẁ\f*k6\u0005sựYDH\u001b\u0005\u007f¯BDĲǄỆ~\n_ẁ\f\fẐ\u001a\u0005S\u0006n\n_ẁ\f\fẐ\u001a\u0005V\rt\u000eč\u00ad\f\bƓ\u0001\u0005~®EDĲểQ\u0006y+@/@\f\u001cčựADOổL=:E\tFTNu'\f\u0006Â\u001a\u0005ČǾỏ\u0007\u0003ťÄ\u0007y<C\u0014m\u001cG\rI&ự\r\u0003\u0013L| \f\u0006Â\u001a".length();
-      char var1 = '\n';
-      int var8 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 5;
-         ++var8;
-         String var10001 = var2.substring(var8, var8 + var1);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var26 = var10001.toCharArray();
-               int var10004 = var26.length;
-               int var6 = 0;
-               byte var29 = var10000;
-               var22 = var26;
-               int var16 = var10004;
-               char[] var38;
-               int var10006;
-               if (var10004 <= 1) {
-                  var38 = var26;
-                  var10004 = var10000;
-                  var10006 = var6;
-               } else {
-                  var29 = var10000;
-                  var16 = var10004;
-                  if (var10004 <= var6) {
-                     break label50;
-                  }
-
-                  var38 = var26;
-                  var10004 = var10000;
-                  var10006 = var6;
-               }
-
-               while(true) {
-                  int var47 = var38[var10006];
-                  switch (var6 % 7) {
-                     case 0:
-                        var47 = 24;
-                        break;
-                     case 1:
-                        var47 = 75;
-                        break;
-                     case 2:
-                        var47 = 41;
-                        break;
-                     case 3:
-                        var47 = 97;
-                        break;
-                     case 4:
-                        var47 = 38;
-                        break;
-                     case 5:
-                        var47 = 113;
-                        break;
-                     default:
-                        var47 = 32;
-                  }
-
-                  var38[var10006] = (char)(var47 ^ var10004 ^ var47);
-                  ++var6;
-                  if (var29 == 0) {
-                     var10006 = var29;
-                     var38 = var22;
-                     var10004 = var29;
-                  } else {
-                     if (var16 <= var6) {
-                        break;
-                     }
-
-                     var38 = var22;
-                     var10004 = var29;
-                     var10006 = var6;
-                  }
-               }
-            }
-
-            String var37 = new String(var22);
-            switch (var10002) {
-               case 0:
-                  var5[var3++] = var37;
-                  if ((var8 += var1) >= var4) {
-                     b = var5;
-                     String[] var11 = new String[6];
-                     String[] var9 = b;
-                     var11[0] = var9[3];
-                     var11[1] = var9[8];
-                     var11[2] = var9[7];
-                     var11[3] = var9[11];
-                     var11[4] = var9[1];
-                     var11[5] = var9[6];
-                     i = var11;
-                     return;
-                  }
-
-                  var1 = var2.charAt(var8);
-                  break;
-               default:
-                  var5[var3++] = var37;
-                  if ((var8 += var1) < var4) {
-                     var1 = var2.charAt(var8);
-                     continue label55;
-                  }
-
-                  var2 = "T,ON]\u0017Ẑcdg\u001b]\u0011\u000f\\\u0007\u0006s!J A\u001c";
-                  var4 = "T,ON]\u0017Ẑcdg\u001b]\u0011\u000f\\\u0007\u0006s!J A\u001c".length();
-                  var1 = 16;
-                  var8 = -1;
-            }
-
-            var10000 = 15;
-            ++var8;
-            var10001 = var2.substring(var8, var8 + var1);
-            var10002 = 0;
-         }
-      }
+      String[] var5 = new String[]{
+         "resetTimer", // [0]
+         "Bỏ KCX nếu ko bán được", // [1]
+         "interval", // [2]
+         "Tự động đi bán KCX + NHB", // [3]
+         "autosell", // [4]
+         "dropKcx", // [5]
+         "Bỏ NHB nếu ko bán được", // [6]
+         "Bỏ hẳn NHB", // [7]
+         "Bỏ hẳn KCX", // [8]
+         "Đã lưu cài đặt", // [9]
+         "delKcx", // [10]
+         "Đếm lại time khi bán được đá", // [11]
+         "dropNhb", // [12]
+         "Thời gian bán", // [13]
+         "Chi tiết Auto KC", // [14]
+         "delNhb" // [15]
+      };
+      b = var5;
+      String[] var11 = new String[6];
+      String[] var9 = b;
+      var11[0] = var9[3];
+      var11[1] = var9[8];
+      var11[2] = var9[7];
+      var11[3] = var9[11];
+      var11[4] = var9[1];
+      var11[5] = var9[6];
+      i = var11;
+      return;
    }
 }

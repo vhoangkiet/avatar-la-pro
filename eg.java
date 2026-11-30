@@ -87,127 +87,55 @@ public final class eg {
    }
 
    static {
-      String[] var7 = new String[37];
-      int var5 = 0;
-      String var4 = "D}\u000fkk0EY\u0014\u001d1\u0018ÿb\u007fCở1ſvỎ1\u0017@xốqj\u007f\nkv\u000bkL)sUe\u000f\u0007Bx\u000bkc>Z\u0015Dc\u0001id;RFP\u0000{N3^Q\u007f\u001aKt/R\u000f\\e\u001ao7p\u0018Aa\u0016j#1R@\bUg\u000fkl-vb\u0007Q\u007f\tsd,_\u000f\\e\u001ao7p\u0018Aa\u0016j#1R@\u000bkb\u000fih\u001eApp\u001a~\u0003u\u007f\u0006\u0014\u001d1\u0018ÿb\u007fCở1ſvỎ1\u0017@xốqj\u007f\u0003u\u007f\u0006\tĤòNkeµZ\u00149\u0007Bx\u000bkc>Z\u0007W~@xd>X\u0003\u001a?@\u0006Ĥð\u001e?ì1\u0004@h\u001ez\u0006Yt\u0003p\u007f&\u0004bxẩk\u0004@x\u0003z\u0006U\u007f\u001dhh-\u000ewâNsỚ6\u0017LẲ\u0017?\u007f>\u0016\tSt\u001a^{\u001bV@p\u0015Yx\rmb:S]e\u0007pcqGXp\u001ayb-Z\u0015Yx\rmb:S]e\u0007pcqGXp\u001ayb-Z\t@x\u000bqjqVZy\u0007Q\u007f\tsd,_\rĤòN|Ạ/\u0017Zyểk-w\u001aĤp\u0000x-3ẒM1\nỰ-3^ỳdNkỦ\u007fĦ]Ồ\u00001#\u0004Zd\u0002s\u0004@x\u0003z\n@x\u000bqjqA]t\u001a\u0004bxẩk";
-      int var6 = "D}\u000fkk0EY\u0014\u001d1\u0018ÿb\u007fCở1ſvỎ1\u0017@xốqj\u007f\nkv\u000bkL)sUe\u000f\u0007Bx\u000bkc>Z\u0015Dc\u0001id;RFP\u0000{N3^Q\u007f\u001aKt/R\u000f\\e\u001ao7p\u0018Aa\u0016j#1R@\bUg\u000fkl-vb\u0007Q\u007f\tsd,_\u000f\\e\u001ao7p\u0018Aa\u0016j#1R@\u000bkb\u000fih\u001eApp\u001a~\u0003u\u007f\u0006\u0014\u001d1\u0018ÿb\u007fCở1ſvỎ1\u0017@xốqj\u007f\u0003u\u007f\u0006\tĤòNkeµZ\u00149\u0007Bx\u000bkc>Z\u0007W~@xd>X\u0003\u001a?@\u0006Ĥð\u001e?ì1\u0004@h\u001ez\u0006Yt\u0003p\u007f&\u0004bxẩk\u0004@x\u0003z\u0006U\u007f\u001dhh-\u000ewâNsỚ6\u0017LẲ\u0017?\u007f>\u0016\tSt\u001a^{\u001bV@p\u0015Yx\rmb:S]e\u0007pcqGXp\u001ayb-Z\u0015Yx\rmb:S]e\u0007pcqGXp\u001ayb-Z\t@x\u000bqjqVZy\u0007Q\u007f\tsd,_\rĤòN|Ạ/\u0017Zyểk-w\u001aĤp\u0000x-3ẒM1\nỰ-3^ỳdNkỦ\u007fĦ]Ồ\u00001#\u0004Zd\u0002s\u0004@x\u0003z\n@x\u000bqjqA]t\u001a\u0004bxẩk".length();
-      char var3 = '\b';
-      int var10 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 7;
-         ++var10;
-         String var10001 = var4.substring(var10, var10 + var3);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var28 = var10001.toCharArray();
-               int var10004 = var28.length;
-               int var8 = 0;
-               byte var31 = var10000;
-               var23 = var28;
-               int var16 = var10004;
-               char[] var40;
-               int var10006;
-               if (var10004 <= 1) {
-                  var40 = var28;
-                  var10004 = var10000;
-                  var10006 = var8;
-               } else {
-                  var31 = var10000;
-                  var16 = var10004;
-                  if (var10004 <= var8) {
-                     break label50;
-                  }
-
-                  var40 = var28;
-                  var10004 = var10000;
-                  var10006 = var8;
-               }
-
-               while(true) {
-                  int var49 = var40[var10006];
-                  switch (var8 % 7) {
-                     case 0:
-                        var49 = 51;
-                        break;
-                     case 1:
-                        var49 = 22;
-                        break;
-                     case 2:
-                        var49 = 105;
-                        break;
-                     case 3:
-                        var49 = 24;
-                        break;
-                     case 4:
-                        var49 = 10;
-                        break;
-                     case 5:
-                        var49 = 88;
-                        break;
-                     default:
-                        var49 = 48;
-                  }
-
-                  var40[var10006] = (char)(var49 ^ var10004 ^ var49);
-                  ++var8;
-                  if (var31 == 0) {
-                     var10006 = var31;
-                     var40 = var23;
-                     var10004 = var31;
-                  } else {
-                     if (var16 <= var8) {
-                        break;
-                     }
-
-                     var40 = var23;
-                     var10004 = var31;
-                     var10006 = var8;
-                  }
-               }
-            }
-
-            String var39 = new String(var23);
-            switch (var10002) {
-               case 0:
-                  var7[var5++] = var39;
-                  if ((var10 += var3) >= var6) {
-                     a = var7;
-                     long var0 = 7464896547888194380L;
-                     long var26 = 7464896547888195404L ^ var0;
-                     boolean var18 = true;
-                     b = var26;
-                     l = a[6];
-                     w = new Hashtable();
-                     K = new Hashtable();
-                     d = true;
-                     return;
-                  }
-
-                  var3 = var4.charAt(var10);
-                  break;
-               default:
-                  var7[var5++] = var39;
-                  if ((var10 += var3) < var6) {
-                     var3 = var4.charAt(var10);
-                     continue label55;
-                  }
-
-                  var4 = "uB*H~\u001bAgW=\bwV9^K\u0004jh";
-                  var6 = "uB*H~\u001bAgW=\bwV9^K\u0004jh".length();
-                  var3 = '\n';
-                  var10 = -1;
-            }
-
-            var10000 = 53;
-            ++var10;
-            var10001 = var4.substring(var10, var10 + var3);
-            var10002 = 0;
-         }
-      }
+      String[] var7 = new String[]{
+         "platform", // [0]
+         ") vào từ điển tiếng ", // [1]
+         "_getAvData", // [2]
+         "vietnam", // [3]
+         "providerAndClientType", // [4]
+         "http://upxu.net", // [5]
+         "avatarAV", // [6]
+         "english", // [7]
+         "http://upxu.net", // [8]
+         "_saveAvData", // [9]
+         "Anh", // [10]
+         ") vào từ điển tiếng ", // [11]
+         "Anh", // [12]
+         "Đã thêm (", // [13]
+         "vietnam", // [14]
+         "co.giao", // [15]
+         "...", // [16]
+         "Đáp án", // [17]
+         "type", // [18]
+         "memory", // [19]
+         "Việt", // [20]
+         "time", // [21]
+         "answer", // [22]
+         "Có lỗi xảy ra!", // [23]
+         "getAvData", // [24]
+         "microedition.platform", // [25]
+         "microedition.platform", // [26]
+         "tieng.anh", // [27]
+         "english", // [28]
+         "Đã cập nhật (", // [29]
+         "Đang lấy dữ liệu từ điển..", // [30]
+         "null", // [31]
+         "time", // [32]
+         "tieng.viet", // [33]
+         "Việt", // [34]
+         "saveAvData", // [35]
+         "question" // [36]
+      };
+      a = var7;
+      long var0 = 7464896547888194380L;
+      long var26 = 7464896547888195404L ^ var0;
+      boolean var18 = true;
+      b = var26;
+      l = a[6];
+      w = new Hashtable();
+      K = new Hashtable();
+      d = true;
+      return;
    }
 
    private static Exception a(Exception var0) {

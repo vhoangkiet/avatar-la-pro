@@ -68,93 +68,12 @@ public class qm implements hm {
    }
 
    static {
-      String[] var5 = new String[3];
-      int var3 = 0;
-      String var2 = "|o#]\n\u000e}I\u0004\u001ev GaN\u001cA\u000bl\u0013\u0005|o#]\n";
-      int var4 = "|o#]\n\u000e}I\u0004\u001ev GaN\u001cA\u000bl\u0013\u0005|o#]\n".length();
-      char var1 = 5;
-      int var0 = -1;
-
-      while(true) {
-         char[] var10002;
-         label41: {
-            ++var0;
-            char[] var10003 = var2.substring(var0, var0 + var1).toCharArray();
-            int var10004 = var10003.length;
-            int var6 = 0;
-            byte var13 = 64;
-            var10002 = var10003;
-            int var8 = var10004;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10004 = 64;
-               var10006 = var6;
-            } else {
-               var13 = 64;
-               var8 = var10004;
-               if (var10004 <= var6) {
-                  break label41;
-               }
-
-               var10005 = var10003;
-               var10004 = 64;
-               var10006 = var6;
-            }
-
-            while(true) {
-               int var28 = var10005[var10006];
-               switch (var6 % 7) {
-                  case 0:
-                     var28 = 105;
-                     break;
-                  case 1:
-                     var28 = 123;
-                     break;
-                  case 2:
-                     var28 = 37;
-                     break;
-                  case 3:
-                     var28 = 48;
-                     break;
-                  case 4:
-                     var28 = 114;
-                     break;
-                  case 5:
-                     var28 = 21;
-                     break;
-                  default:
-                     var28 = 100;
-               }
-
-               var10005[var10006] = (char)(var28 ^ var10004 ^ var28);
-               ++var6;
-               if (var13 == 0) {
-                  var10006 = var13;
-                  var10005 = var10002;
-                  var10004 = var13;
-               } else {
-                  if (var8 <= var6) {
-                     break;
-                  }
-
-                  var10005 = var10002;
-                  var10004 = var13;
-                  var10006 = var6;
-               }
-            }
-         }
-
-         String var19 = new String(var10002);
-         boolean var10 = true;
-         var5[var3++] = var19;
-         if ((var0 += var1) >= var4) {
-            a = var5;
-            return;
-         }
-
-         var1 = var2.charAt(var0);
-      }
+      String[] var5 = new String[]{
+         "UTF-8", // [0]
+         "TranDucHuy1997", // [1]
+         "UTF-8" // [2]
+      };
+      a = var5;
+      return;
    }
 }

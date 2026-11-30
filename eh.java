@@ -98,130 +98,49 @@ public final class eh {
    }
 
    static {
-      String[] var5 = new String[3];
-      int var3 = 0;
-      String var2 = "+\u001b,slV\bB\u0014(wyV\u0007\u0016\u001226bYD \u00163s=\u0003D\u0007\u0019#yoR\u0000B\u0013!bj\u0019=.\u0012.q\u007f_D\r\u0011`TjD\u0001TC`seT\u000b\u0006\u0012$6bY\u0014\u0017\u0003`e\u007fE\r\f\u0010`\u007fx\u0017\n\r\u0003`w+Z\u0011\u000e\u0003)fgRD\r\u0011`\"%)+\u001b,slV\bB\u0014(wyV\u0007\u0016\u001226bYD \u00163s=\u0003D\u0007\u0019#yoR\u0000B\u0013!bj\u0019";
-      int var4 = "+\u001b,slV\bB\u0014(wyV\u0007\u0016\u001226bYD \u00163s=\u0003D\u0007\u0019#yoR\u0000B\u0013!bj\u0019=.\u0012.q\u007f_D\r\u0011`TjD\u0001TC`seT\u000b\u0006\u0012$6bY\u0014\u0017\u0003`e\u007fE\r\f\u0010`\u007fx\u0017\n\r\u0003`w+Z\u0011\u000e\u0003)fgRD\r\u0011`\"%)+\u001b,slV\bB\u0014(wyV\u0007\u0016\u001226bYD \u00163s=\u0003D\u0007\u0019#yoR\u0000B\u0013!bj\u0019".length();
-      char var1 = ')';
-      int var0 = -1;
+      String[] var5 = new String[]{
+         "Illegal character in Base64 encoded data.", // [0]
+         "Length of Base64 encoded input string is not a multiple of 4.", // [1]
+         "Illegal character in Base64 encoded data." // [2]
+      };
+      a = var5;
+      E = new char[64];
+      int var7 = 0;
 
-      while(true) {
-         char[] var10002;
-         label94: {
-            ++var0;
-            char[] var10003 = var2.substring(var0, var0 + var1).toCharArray();
-            int var10004 = var10003.length;
-            int var6 = 0;
-            byte var29 = 110;
-            var10002 = var10003;
-            int var17 = var10004;
-            char[] var10005;
-            int var10006;
-            if (var10004 <= 1) {
-               var10005 = var10003;
-               var10004 = 110;
-               var10006 = var6;
-            } else {
-               var29 = 110;
-               var17 = var10004;
-               if (var10004 <= var6) {
-                  break label94;
-               }
+      for(char var8 = 'A'; var8 <= 'Z'; E[var7++] = var8++) {
+      }
 
-               var10005 = var10003;
-               var10004 = 110;
-               var10006 = var6;
-            }
+      for(char var15 = 'a'; var15 <= 'z'; E[var7++] = var15++) {
+      }
 
-            while(true) {
-               int var44 = var10005[var10006];
-               switch (var6 % 7) {
-                  case 0:
-                     var44 = 12;
-                     break;
-                  case 1:
-                     var44 = 25;
-                     break;
-                  case 2:
-                     var44 = 46;
-                     break;
-                  case 3:
-                     var44 = 120;
-                     break;
-                  case 4:
-                     var44 = 101;
-                     break;
-                  case 5:
-                     var44 = 89;
-                     break;
-                  default:
-                     var44 = 10;
-               }
+      for(char var16 = '0'; var16 <= '9'; E[var7++] = var16++) {
+      }
 
-               var10005[var10006] = (char)(var44 ^ var10004 ^ var44);
-               ++var6;
-               if (var29 == 0) {
-                  var10006 = var29;
-                  var10005 = var10002;
-                  var10004 = var29;
-               } else {
-                  if (var17 <= var6) {
-                     break;
-                  }
+      E[var7++] = '+';
+      E[var7] = '/';
+      g = new byte[128];
+      var7 = 0;
 
-                  var10005 = var10002;
-                  var10004 = var29;
-                  var10006 = var6;
-               }
-            }
+      try {
+         while(var7 < g.length) {
+            g[var7] = -1;
+            ++var7;
+         }
+      } catch (IllegalArgumentException var10) {
+         throw a(var10);
+      }
+
+      var7 = 0;
+
+      try {
+         while(var7 < 64) {
+            g[E[var7]] = (byte)var7;
+            ++var7;
          }
 
-         String var35 = new String(var10002);
-         boolean var19 = true;
-         var5[var3++] = var35;
-         if ((var0 += var1) >= var4) {
-            a = var5;
-            E = new char[64];
-            int var7 = 0;
-
-            for(char var8 = 'A'; var8 <= 'Z'; E[var7++] = var8++) {
-            }
-
-            for(char var15 = 'a'; var15 <= 'z'; E[var7++] = var15++) {
-            }
-
-            for(char var16 = '0'; var16 <= '9'; E[var7++] = var16++) {
-            }
-
-            E[var7++] = '+';
-            E[var7] = '/';
-            g = new byte[128];
-            var7 = 0;
-
-            try {
-               while(var7 < g.length) {
-                  g[var7] = -1;
-                  ++var7;
-               }
-            } catch (IllegalArgumentException var10) {
-               throw a(var10);
-            }
-
-            var7 = 0;
-
-            try {
-               while(var7 < 64) {
-                  g[E[var7]] = (byte)var7;
-                  ++var7;
-               }
-
-               return;
-            } catch (IllegalArgumentException var9) {
-               throw a(var9);
-            }
-         }
-
-         var1 = var2.charAt(var0);
+         return;
+      } catch (IllegalArgumentException var9) {
+         throw a(var9);
       }
    }
 

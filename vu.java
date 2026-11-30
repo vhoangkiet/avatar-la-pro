@@ -94,122 +94,25 @@ public class vu implements hm {
    }
 
    static {
-      String[] var7 = new String[12];
-      int var5 = 0;
-      String var4 = "^\u0006\u001f\u000f\u0016jkC\u0002\u0013\n\u0002+!B\u0004B\u001b\u0006\u001a\u0004X\u0007\u0007\u0013\bC\u0001\u000e\rb$)S\bF\u001e\n\u000bJ*6[\u000bx\u001aỆ\u000f\f6ẕ\u0016\u001eỌ\u0011\u0006[\u0017\u0006\u0010^<Jtồ\u0005_A0ẕXR\u0018Ẓ\f!ạX\u0015K\tẁ1dF\u001aỂ\u0012\f+¤OMa_o¶dB\u001aẨ_@Ẵ%\u0016\u0011\u0003ẲBe Ï\u001c\f_\u001de(ẑ\u001cK\u0017CỲ'\u0016\u001c\u0003\u0016ử0dZổ\u0005Q\u0015F\u0000\u0004\tE!!D3\u0005\u001bo)-S\u001c\u001f+U5!\u0015[\u001b\b\rC  _\u0006\u0002\u0010Bk4Z\u0013\u001f\u0019C7)";
-      int var6 = "^\u0006\u001f\u000f\u0016jkC\u0002\u0013\n\u0002+!B\u0004B\u001b\u0006\u001a\u0004X\u0007\u0007\u0013\bC\u0001\u000e\rb$)S\bF\u001e\n\u000bJ*6[\u000bx\u001aỆ\u000f\f6ẕ\u0016\u001eỌ\u0011\u0006[\u0017\u0006\u0010^<Jtồ\u0005_A0ẕXR\u0018Ẓ\f!ạX\u0015K\tẁ1dF\u001aỂ\u0012\f+¤OMa_o¶dB\u001aẨ_@Ẵ%\u0016\u0011\u0003ẲBe Ï\u001c\f_\u001de(ẑ\u001cK\u0017CỲ'\u0016\u001c\u0003\u0016ử0dZổ\u0005Q\u0015F\u0000\u0004\tE!!D3\u0005\u001bo)-S\u001c\u001f+U5!\u0015[\u001b\b\rC  _\u0006\u0002\u0010Bk4Z\u0013\u001f\u0019C7)".length();
-      char var3 = 15;
-      int var10 = -1;
-
-      label55:
-      while(true) {
-         byte var10000 = 6;
-         ++var10;
-         String var10001 = var4.substring(var10, var10 + var3);
-         byte var10002 = -1;
-
-         while(true) {
-            label50: {
-               char[] var28 = var10001.toCharArray();
-               int var10004 = var28.length;
-               int var8 = 0;
-               byte var31 = var10000;
-               var23 = var28;
-               int var16 = var10004;
-               char[] var40;
-               int var10006;
-               if (var10004 <= 1) {
-                  var40 = var28;
-                  var10004 = var10000;
-                  var10006 = var8;
-               } else {
-                  var31 = var10000;
-                  var16 = var10004;
-                  if (var10004 <= var8) {
-                     break label50;
-                  }
-
-                  var40 = var28;
-                  var10004 = var10000;
-                  var10006 = var8;
-               }
-
-               while(true) {
-                  int var49 = var40[var10006];
-                  switch (var8 % 7) {
-                     case 0:
-                        var49 = 48;
-                        break;
-                     case 1:
-                        var49 = 116;
-                        break;
-                     case 2:
-                        var49 = 109;
-                        break;
-                     case 3:
-                        var49 = 121;
-                        break;
-                     case 4:
-                        var49 = 42;
-                        break;
-                     case 5:
-                        var49 = 67;
-                        break;
-                     default:
-                        var49 = 66;
-                  }
-
-                  var40[var10006] = (char)(var49 ^ var10004 ^ var49);
-                  ++var8;
-                  if (var31 == 0) {
-                     var10006 = var31;
-                     var40 = var23;
-                     var10004 = var31;
-                  } else {
-                     if (var16 <= var8) {
-                        break;
-                     }
-
-                     var40 = var23;
-                     var10004 = var31;
-                     var10006 = var8;
-                  }
-               }
-            }
-
-            String var39 = new String(var23);
-            switch (var10002) {
-               case 0:
-                  var7[var5++] = var39;
-                  if ((var10 += var3) >= var6) {
-                     a = var7;
-                     long var0 = 5473284239318713004L;
-                     long var26 = 5473284239318714028L ^ var0;
-                     boolean var18 = true;
-                     b = var26;
-                     return;
-                  }
-
-                  var3 = var4.charAt(var10);
-                  break;
-               default:
-                  var7[var5++] = var39;
-                  if ((var10 += var3) < var6) {
-                     var3 = var4.charAt(var10);
-                     continue label55;
-                  }
-
-                  var4 = "l5(4\n\\¥+6\"ZJtỻ+";
-                  var6 = "l5(4\n\\¥+6\"ZJtỻ+".length();
-                  var3 = 4;
-                  var10 = -1;
-            }
-
-            var10000 = 40;
-            ++var10;
-            var10001 = var4.substring(var10, var10 + var3);
-            var10002 = 0;
-         }
-      }
+      String[] var7 = new String[]{
+         "http://upxu.net", // [0]
+         "time", // [1]
+         "null", // [2]
+         "userName", // [3]
+         "platform", // [4]
+         "Nhập số lần", // [5]
+         "memory", // [6]
+         "Bạn muốn sử dụng vật phẩm này?\n Có thể lựa chọn dùng 1 lần hoặc nhiều lần.", // [7]
+         "providerAndClientType", // [8]
+         "microedition.platform", // [9]
+         "time", // [10]
+         "Dùng 1 lần" // [11]
+      };
+      a = var7;
+      long var0 = 5473284239318713004L;
+      long var26 = 5473284239318714028L ^ var0;
+      boolean var18 = true;
+      b = var26;
+      return;
    }
 }
