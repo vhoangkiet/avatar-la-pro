@@ -1,0 +1,14 @@
+package avatar;
+
+final class m2 implements hm {
+   private final hm Y;
+
+   m2(hm var1) {
+      this.Y = var1;
+   }
+
+   public final void l() {
+      _v.i().E(50);
+      this.Y.l();
+   }
+}
