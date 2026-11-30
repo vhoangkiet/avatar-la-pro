@@ -56,3 +56,4 @@ Hiện còn **102 file** (~1.051 lỗi semantic) và **32 hàm** chưa decompile
 4. **Đóng gói & chạy thử**:
    - Biên dịch `src/` vào `build/classes/`, copy resources (`normal/`, `META-INF/`, `icon.png`, `hello16.png`, `agent.txt`, `provider.txt`, `DataVQBD`, `vietnamese.cm.dict`), đóng gói `dist/Avatar_LAPRO.jar` giữ nguyên `META-INF/MANIFEST.MF`.
    - Chạy thử bằng: `java -jar /home/hoangkiet/microemu/microemulator.jar dist/Avatar_LAPRO.jar`.
+
