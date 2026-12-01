@@ -176,7 +176,7 @@ public final class _t extends _j {
       vo.GU.i(this);
       this.o = this.a / 2;
       this.Z = this.o;
-      qq.W().l = GameMidlet.a_int;
+      qq.W().l = GameMidlet.a_m6;
       qq.W().D();
    }
 
@@ -200,7 +200,7 @@ public final class _t extends _j {
             vo.J.x(cx.Gv, 100, 3);
             return;
          case 5:
-            _v.i().P();
+            _v.i_v().P();
             return;
          case 6:
             StringBuffer var17 = new StringBuffer();
@@ -550,7 +550,7 @@ public final class _t extends _j {
          if (vo.Gs == null && this == vo.GB) {
             vo.GU.b(var1, this.Hs, this.a, this.x, this.q, 0);
             var1.setClip(this.Hs + 4, this.a + 4, this.x - 8, this.q - 8);
-            if (!this.G.equals("") && _v.i().O[4] == 0) {
+            if (!this.G.equals("") && _v.i_v().O[4] == 0) {
                mx var8 = vo.GU;
                StringBuffer var10002 = new StringBuffer();
                String[] var5 = u;
@@ -811,7 +811,7 @@ public final class _t extends _j {
                k9.t(u[14]);
             }
          } catch (Exception var5) {
-            throw a(var5);
+            throw new RuntimeException(var5);
          }
 
          try {
@@ -819,7 +819,7 @@ public final class _t extends _j {
                k9.T();
             }
          } catch (Exception var4) {
-            throw a(var4);
+            throw new RuntimeException(var4);
          }
       }
 
@@ -931,7 +931,7 @@ public final class _t extends _j {
       while(true) {
          int var34 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var27 = var14;
          var34 = var11++;
          long var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -955,7 +955,7 @@ public final class _t extends _j {
                      do {
                         var34 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var34, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var34, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var34 = var3++;
                         var65 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         var54 = -1;
@@ -966,6 +966,7 @@ public final class _t extends _j {
                      hb = new Long[2];
                      w = 0;
                      HI = false;
+                     break label53;
                   }
                   break;
                default:
@@ -981,7 +982,7 @@ public final class _t extends _j {
 
             var34 = var10;
             var10 += 8;
-            var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var27 = var14;
             var34 = var11++;
             var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -990,8 +991,8 @@ public final class _t extends _j {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

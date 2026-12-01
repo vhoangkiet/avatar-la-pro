@@ -8,14 +8,14 @@ final class v3 implements hm {
    }
 
    public final void l() {
-      kp var1 = _f.l().I(_f.l().b);
+      kp var1 = _f._f_l().I(_f._f_l().b);
       if (_c.x != null) {
-         _c.R();
+         _c._c_R();
          _c.Y();
       }
 
       sr.S().c(this.V.Y, true);
-      _f.l().F(var1);
+      _f._f_l().F(var1);
       vo.I(cx.BX + cx.GR + this.V.S + ".");
    }
 }

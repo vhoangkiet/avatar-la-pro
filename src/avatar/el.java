@@ -63,8 +63,8 @@ public class el {
       this.R = new hj(var1);
    }
 
-   private static IOException a(IOException var0) {
-      return var0;
+   private static RuntimeException a(IOException var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

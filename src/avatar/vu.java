@@ -38,6 +38,10 @@ public class vu implements hm {
    }
 
    private vu() {
+      this.V = null;
+      this.Z = 0;
+      this.W = 0;
+      this.g = 0;
    }
 
    public static t6 Q(long var0) {

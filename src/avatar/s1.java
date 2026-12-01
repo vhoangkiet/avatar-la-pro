@@ -37,7 +37,7 @@ public final class s1 extends el implements tt {
                d9.S(var25);
                return;
             case 54:
-               s9.F(var1);
+               s9.F_void(var1);
                return;
             case 55:
                s9.W(var1);
@@ -225,8 +225,8 @@ public final class s1 extends el implements tt {
       return var1;
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

@@ -1,6 +1,8 @@
 package avatar;
 
 import java.io.*;
+import javax.microedition.io.Connector;
+import javax.microedition.io.SocketConnection;
 
 final class qf implements Runnable {
    private final String i;
@@ -26,7 +28,7 @@ final class qf implements Runnable {
             this.c.k = new Thread(new w5(this.c));
             this.c.k.start();
             this.c.J = System.currentTimeMillis();
-            w9.D(this.c, new hj(-27));
+            w9.D(this.c, new hj((byte)-27));
             this.c.t = false;
             return;
         }
@@ -54,8 +56,8 @@ final class qf implements Runnable {
         }
     }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

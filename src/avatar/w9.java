@@ -111,7 +111,7 @@ public final class w9 implements v0 {
                            if (!var2) {
                               break;
                            }
-                        } catch (IOException var7) {
+                        } catch (RuntimeException var7) {
                            throw a(var7);
                         }
                      }
@@ -125,10 +125,8 @@ public final class w9 implements v0 {
                   if (var2) {
                      break label90;
                   }
-               } catch (IOException var6) {
-                  var15 = var6;
-                  boolean var17 = false;
-                  throw a(var15);
+               } catch (RuntimeException var6) {
+                  throw a(var6);
                }
             }
 
@@ -159,7 +157,7 @@ public final class w9 implements v0 {
       return var1;
    }
 
-   public final void O() {
+   public final void O_void() {
       this.i();
    }
 
@@ -237,7 +235,7 @@ public final class w9 implements v0 {
       return var1;
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

@@ -1,40 +1,40 @@
 package avatar;
 
 public final class h4 {
-   public final int g;
-   public final int p;
+   public int g;
+   public int p;
    public int j;
    public int W;
-   public final int D;
-   public final int G;
-   public final int B;
-   public final int X;
-   public final int C;
-   public final int m;
-   public final int L;
-   public final int M;
-   public final int Z;
-   public final int N;
-   public final String[] K;
-   private final String[] J;
-   public final String[] T;
-   private final String[] U;
+   public int D;
+   public int G;
+   public int B;
+   public int X;
+   public int C;
+   public int m;
+   public int L;
+   public int M;
+   public int Z;
+   public int N;
+   public String[] K;
+   private String[] J;
+   public String[] T;
+   private String[] U;
    public String[] d;
-   public final byte[] Q;
+   public byte[] Q;
    public int H;
    public boolean o;
    public boolean w;
    public long V;
-   public final String[] q;
-   public final byte[] R;
+   public String[] q;
+   public byte[] R;
    private static final String[] h;
-   private static final long[] a;
-   private static final Integer[] b;
+   private static long[] a;
+   private static Integer[] b;
    private static final long c;
 
    public h4() {
+      super();
       label45: {
-         super();
          boolean var10000 = _j.R();
          this.H = -1;
          boolean var1 = var10000;
@@ -51,7 +51,7 @@ public final class h4 {
          if (vo.m >= vo.N) {
             vo.U = false;
             this.W = vo.m / 6 << 1;
-            m -= this.W;
+            vo.m -= this.W;
             this.g = 0;
             this.p = vo.m + 4;
             this.W -= 4;
@@ -71,7 +71,9 @@ public final class h4 {
             this.T = new String[12];
             int var2 = 0;
 
-            String var10002;
+            String[] var6 = null;
+            int var8 = 0;
+            String var10002 = null;
             label39: {
                while(var2 < 12) {
                   var6 = this.T;
@@ -96,14 +98,12 @@ public final class h4 {
             var6[var8] = var10002;
             this.U = new String[]{"1", "2", "3", cx.Ju, "4", "5", "6", cx.J8, "7", "8", "9", "0"};
             this.Q = new byte[]{-6, -1, 0, -7, -3, -2, -4, -5};
-            if (!var1) {
-               break label45;
-            }
+            break label45;
          }
 
          vo.U = true;
          this.j = vo.N / 6 << 1;
-         N -= this.j + 1;
+         vo.N -= this.j + 1;
          this.p = 1;
          this.W = vo.n.getHeight();
          this.g = vo.N + 4;
@@ -132,6 +132,8 @@ public final class h4 {
          this.T = new String[12];
          int var4 = 0;
 
+         String[] var7 = null;
+         int var10 = 0;
          String var11;
          label26: {
             while(var4 < 11) {
@@ -229,7 +231,7 @@ public final class h4 {
       };
       h = var15;
       long var2 = 7771239913753182672L;
-      long[] var8 = new long[6];
+      long[] var8b = new long[6];
       int var5 = 0;
       String var6 = "\u0099Ó\u0080\u009dÁÄ4µ>¥\u0080çU\u0012Qu\u008bÿ<\u008cL°\u0019i\u0014IZB}f¬\u001b";
       int var7 = "\u0099Ó\u0080\u009dÁÄ4µ>¥\u0080çU\u0012Qu\u008bÿ<\u008cL°\u0019i\u0014IZB}f¬\u001b".length();
@@ -239,7 +241,7 @@ public final class h4 {
       while(true) {
          int var28 = var4;
          var4 += 8;
-         byte[] var9 = var6.substring(var28, var4).getBytes("ISO-8859-1");
+         byte[] var9 = var6.substring(var28, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var21 = var8;
          var28 = var5++;
          long var39 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -257,6 +259,7 @@ public final class h4 {
                      var39 = -4834971246629250044L ^ var0;
                      var28 = -1;
                      c = var39;
+                     break label44;
                   }
                   break;
                default:
@@ -272,7 +275,7 @@ public final class h4 {
 
             var28 = var4;
             var4 += 8;
-            var9 = var6.substring(var28, var4).getBytes("ISO-8859-1");
+            var9 = var6.substring(var28, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var21 = var8;
             var28 = var5++;
             var39 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;

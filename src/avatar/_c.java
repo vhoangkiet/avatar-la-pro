@@ -1,6 +1,9 @@
 package avatar;
 
+import java.io.ByteArrayInputStream;
+import java.io.DataInputStream;
 import java.io.IOException;
+import java.io.InputStream;
 import java.util.Hashtable;
 import java.util.Vector;
 import javax.microedition.lcdui.Graphics;
@@ -26,7 +29,7 @@ public final class _c extends _j {
    private static final long[] e;
    private static final Integer[] m;
 
-   public static _c R() {
+   public static _c _c_R() {
       if (b == null) {
          b = new _c();
       }
@@ -39,7 +42,7 @@ public final class _c extends _j {
       this.u = new li(cx.dp, 1);
       super.J = this.u;
       this.I = null;
-      if (vo.GB != _k.D() && vo.GB != _z.C() && vo.GB != R()) {
+      if (vo.GB != _k.D() && vo.GB != _z.C() && vo.GB != _c_R()) {
          this.I = vo.GB;
       }
 
@@ -263,7 +266,7 @@ public final class _c extends _j {
    }
 
    private void X(Vector var1, _j var2) {
-      if (vo.GB != R()) {
+      if (vo.GB != _c_R()) {
          this.I = var2;
       }
 
@@ -354,8 +357,7 @@ public final class _c extends _j {
     public final void J(byte[] object, String string) {
         String[] stringArray = null;
         byte[] byArray = null;
-        object = new ByteArrayInputStream((byte[])object);
-        object = new DataInputStream((InputStream)object);
+        DataInputStream var0 = new DataInputStream(new ByteArrayInputStream(object));
         try {
             block35: {
                 byte by;
@@ -363,19 +365,19 @@ public final class _c extends _j {
                 block36: {
                     block37: {
                         int n3;
-                        String string2 = ((DataInputStream)object).readUTF();
-                        n2 = ((DataInputStream)object).readInt();
-                        byte by2 = ((DataInputStream)object).readByte();
-                        by = ((DataInputStream)object).readByte();
-                        int n4 = ((DataInputStream)object).readShort();
+                        String string2 = var0.readUTF();
+                        n2 = var0.readInt();
+                        byte by2 = var0.readByte();
+                        by = var0.readByte();
+                        int n4 = var0.readShort();
                         Vector<mb> vector = new Vector<mb>();
                         if (by2 == 0) {
                             this.s = _c.b(32370, 532146262345444612L);
                             for (n3 = 0; n3 < n4; ++n3) {
                                 mh mh2 = new mh();
-                                new mh().t = ((DataInputStream)object).readShort();
-                                mh2.i = ((DataInputStream)object).readUTF();
-                                mh2.W = ((DataInputStream)object).readUTF();
+                                new mh().t = var0.readShort();
+                                mh2.i = var0.readUTF();
+                                mh2.W = var0.readUTF();
                                 mh2.N = vo.GO.Q(mh2.W);
                                 vector.addElement(mh2);
                             }
@@ -384,43 +386,43 @@ public final class _c extends _j {
                             for (n3 = 0; n3 < n4; ++n3) {
                                 m6 m62 = new m6();
                                 new m6().r = 0;
-                                int n5 = ((DataInputStream)object).readByte();
+                                int n5 = var0.readByte();
                                 m62.kS = new Vector();
                                 try {
                                     for (int i2 = 0; i2 < n5; ++i2) {
-                                        m62.Q(new e(((DataInputStream)object).readShort()));
+                                        m62.Q(new e(var0.readShort()));
                                     }
                                 }
                                 catch (IOException iOException) {
-                                    throw _c.a(iOException);
+                                    throw iOException;
                                 }
                                 try {
-                                    m62.Y = ((DataInputStream)object).readInt();
-                                    m62.s = ((DataInputStream)object).readShort();
+                                    m62.Y = var0.readInt();
+                                    m62.s = var0.readShort();
                                     if (string.equals(a[1])) {
-                                        m62.k4 = ((DataInputStream)object).readShort();
-                                        m62.ku = ((DataInputStream)object).readShort();
+                                        m62.k4 = var0.readShort();
+                                        m62.ku = var0.readShort();
                                     }
                                 }
                                 catch (IOException iOException) {
-                                    throw _c.a(iOException);
+                                    throw iOException;
                                 }
-                                m62.S = ((DataInputStream)object).readUTF();
-                                m62.kC = ((DataInputStream)object).readUTF();
+                                m62.S = var0.readUTF();
+                                m62.kC = var0.readUTF();
                                 vector.addElement(m62);
                             }
                         }
-                        if ((by2 = ((DataInputStream)object).readByte()) > 0) {
+                        if ((by2 = var0.readByte()) > 0) {
                             stringArray = new String[by2];
                             byArray = new byte[by2];
                             try {
                                 for (n3 = 0; n3 < by2; ++n3) {
-                                    byArray[n3] = ((DataInputStream)object).readByte();
-                                    stringArray[n3] = ((DataInputStream)object).readUTF();
+                                    byArray[n3] = var0.readByte();
+                                    stringArray[n3] = var0.readUTF();
                                 }
                             }
                             catch (IOException iOException) {
-                                throw _c.a(iOException);
+                                throw iOException;
                             }
                         }
                         try {
@@ -428,8 +430,8 @@ public final class _c extends _j {
                                 this.s = 0;
                             }
                         }
-                        catch (IOException iOException) {
-                            throw _c.a(iOException);
+                        catch (Exception iOException) {
+                            throw iOException;
                         }
                         try {
                             _c._c_R().X(vector, vo.GB);
@@ -439,8 +441,8 @@ public final class _c extends _j {
                                 this.P();
                             }
                         }
-                        catch (IOException iOException) {
-                            throw _c.a(iOException);
+                        catch (Exception iOException) {
+                            throw iOException;
                         }
                         try {
                             this.X = null;
@@ -448,8 +450,8 @@ public final class _c extends _j {
                                 this.X = new li(cx.Gi, new ev(this, string, stringArray, n2, by, byArray));
                             }
                         }
-                        catch (IOException iOException) {
-                            throw _c.a(iOException);
+                        catch (Exception iOException) {
+                            throw iOException;
                         }
                         if (this.l) break block35;
                         if (!string.equals(a[1])) break block36;
@@ -464,8 +466,8 @@ public final class _c extends _j {
                         this.g = this.Q;
                         break block35;
                     }
-                    catch (IOException iOException) {
-                        throw _c.a(iOException);
+                    catch (Exception iOException) {
+                        throw iOException;
                     }
                 }
                 if (this.l) break block35;
@@ -477,15 +479,14 @@ public final class _c extends _j {
                     }
                     this.g = this.Q;
                 }
-                catch (IOException iOException) {
-                    throw _c.a(iOException);
+                catch (Exception iOException) {
+                    throw iOException;
                 }
             }
             this.l = false;
             return;
         }
         catch (IOException iOException) {
-            IOException iOException2 = iOException;
             iOException.printStackTrace();
             return;
         }
@@ -496,8 +497,8 @@ public final class _c extends _j {
          case 0:
             if (this.q >= 0 && this.q < w.size()) {
                m6 var4 = (m6)w.elementAt(this.q);
-               _f.l().K(var4.Y, var4.H);
-               _f.l().x(this.I);
+               _f._f_l().K(var4.Y, var4.H);
+               _f._f_l().x(this.I);
                return;
             }
             break;
@@ -517,7 +518,7 @@ public final class _c extends _j {
          case 2:
             return;
          case 3:
-            m6 var3 = (m6)w.elementAt(R().q);
+            m6 var3 = (m6)w.elementAt(_c_R().q);
             sj.V().y(var3.Y);
             vo.e();
             return;
@@ -572,7 +573,7 @@ public final class _c extends _j {
       while(true) {
          var19 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var6;
          var19 = var3++;
          long var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -590,6 +591,7 @@ public final class _c extends _j {
                      G = 0;
                      L = false;
                      d = new Hashtable();
+                     break label40;
                   }
                   break;
                default:
@@ -605,7 +607,7 @@ public final class _c extends _j {
 
             var19 = var2;
             var2 += 8;
-            var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var6;
             var19 = var3++;
             var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -614,8 +616,8 @@ public final class _c extends _j {
       }
    }
 
-   private static IOException a(IOException var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

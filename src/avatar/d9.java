@@ -1,6 +1,8 @@
 package avatar;
 
 import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStream;
 import java.util.Vector;
 import javax.microedition.lcdui.Graphics;
 import javax.microedition.lcdui.Image;
@@ -267,6 +269,7 @@ public final class d9 extends _j implements wz {
                                                          }
 
                                                          boolean var21;
+                                                         String var22;
                                                          label122: {
                                                             try {
                                                                if (!T9) {
@@ -343,7 +346,7 @@ public final class d9 extends _j implements wz {
                                                 boolean var10000;
                                                 label94: {
                                                    try {
-                                                      if (!f.b) {
+                                                      if (!avatar.f.b) {
                                                          var10000 = true;
                                                          break label94;
                                                       }
@@ -354,7 +357,7 @@ public final class d9 extends _j implements wz {
                                                    var10000 = false;
                                                 }
 
-                                                f.b = var10000;
+                                                avatar.f.b = var10000;
                                                 return;
                                              }
 
@@ -512,7 +515,7 @@ public final class d9 extends _j implements wz {
    }
 
    protected static void Z() {
-      _f.l().x(vo.GB);
+      _f._f_l().x(vo.GB);
    }
 
    protected static void Y() {
@@ -526,7 +529,7 @@ public final class d9 extends _j implements wz {
       }
    }
 
-   protected static void c() {
+   protected static void c_void() {
       try {
          if (TM != null) {
             sr.S().k(0, TM.Y);
@@ -612,6 +615,7 @@ public final class d9 extends _j implements wz {
             StringBuffer stringBuffer;
             li li2;
             li li3;
+            li li4;
             Vector<li> vector2;
             block36: {
                 block37: {
@@ -634,7 +638,7 @@ public final class d9 extends _j implements wz {
                                 }
                             }
                             try {
-                                if (r.V) {
+                                if (avatar.r.V) {
                                     vector.addElement(new li(cb[2], 21, _6._s));
                                 }
                             }
@@ -673,7 +677,7 @@ public final class d9 extends _j implements wz {
                     }
                     try {
                         if (m9.r != 58) break block37;
-                        vector.addElement(new li(mp.N[0] + qu.v(f.b), 14, this));
+                        vector.addElement(new li(mp.N[0] + qu.v(avatar.f.b), 14, this));
                         break block36;
                     }
                     catch (NumberFormatException numberFormatException) {
@@ -698,10 +702,7 @@ public final class d9 extends _j implements wz {
                 throw numberFormatException;
             }
             try {
-                li li4;
                 vector2 = vector;
-                li3 = li4;
-                li2 = li4;
                 stringBuffer = new StringBuffer();
                 bl = !_j.T;
             }
@@ -709,7 +710,9 @@ public final class d9 extends _j implements wz {
                 throw numberFormatException;
             }
             stringArray = cb;
-            li3(stringBuffer.append(qu.v(bl)).append(stringArray[0]).toString(), new q8(this));
+            li4 = new li(stringBuffer.append(qu.v(bl)).append(stringArray[0]).toString(), new q8(this));
+            li3 = li4;
+            li2 = li4;
             vector2.addElement(li2);
             vector.addElement(new li(stringArray[14], new tx(this)));
             if (m9.r != 25) {
@@ -796,7 +799,7 @@ public final class d9 extends _j implements wz {
       _k.D().c(var1);
    }
 
-    public final void void_i() {
+    public final void i() {
         block101: {
             block102: {
                 block100: {
@@ -907,7 +910,7 @@ public final class d9 extends _j implements wz {
                                                                 catch (NumberFormatException numberFormatException) {
                                                                     throw numberFormatException;
                                                                 }
-                                                                qq.W().l = object;
+                                                                qq.W().l = (m8)object;
                                                                 ((m8)object).q(150, cx.dU[0] + m62.H + cx.dU[1] + m63.H + cx.dU[2], (byte)1);
                                                                 break block90;
                                                             }
@@ -943,7 +946,7 @@ public final class d9 extends _j implements wz {
                                                         m62.M = d9.b(30207, 4735381328783431326L);
                                                         ((m6)object).V = 26 * m9.z - (m9.z << 1);
                                                         ((m6)object).M = d9.b(30843, 3808840175261145864L);
-                                                        qq.W().l = object;
+                                                        qq.W().l = (m8)object;
                                                         break block92;
                                                     }
                                                     catch (NumberFormatException numberFormatException) {
@@ -1197,31 +1200,32 @@ public final class d9 extends _j implements wz {
         GameMidlet.a_m6.g();
     }
 
-    public final void y(Graphics object) {
+    public final void y(Graphics graphics0) {
         block13: {
             block12: {
                 try {
                     try {
-                        this.v((Graphics)object);
+                        this.v(graphics0);
                         if (vo.Gx != null && d4.u) break block12;
                     }
                     catch (NumberFormatException numberFormatException) {
                         throw numberFormatException;
                     }
-                    super.y((Graphics)object);
+                    super.y(graphics0);
                 }
                 catch (NumberFormatException numberFormatException) {
                     throw numberFormatException;
                 }
             }
             try {
-                vo.M((Graphics)object);
+                vo.M(graphics0);
                 if (m9.r != 23 || System.currentTimeMillis() - e7.t >= (long)(e7.e * 60 * 1000)) break block13;
             }
             catch (NumberFormatException numberFormatException) {
                 throw numberFormatException;
             }
-            Graphics graphics = object;
+            Graphics graphics = graphics0;
+            Object object;
             StringBuffer stringBuffer = new StringBuffer().append(cb[31]);
             long l10 = (long)(e7.e * 60 * 1000) - (System.currentTimeMillis() - e7.t);
             long l11 = (l10 /= d9.c(29572, 3366087364457122069L)) / d9.c(16583, 2229029316114905680L);
@@ -1469,7 +1473,7 @@ public final class d9 extends _j implements wz {
                                                     }
                                                 }
                                                 _l.Z = d9.b(20283, 2033084341332012119L);
-                                                _0.c().P();
+                                                _0._0_c().P();
                                             }
                                             for (by = 0; by < vector.size(); by = (byte)(by + 1)) {
                                                 mb mb2 = (mb)vector.elementAt(by);
@@ -2141,7 +2145,7 @@ public final class d9 extends _j implements wz {
                 catch (NumberFormatException numberFormatException) {
                     throw numberFormatException;
                 }
-                f.E(string);
+                avatar.f.E(string);
             }
             catch (NumberFormatException numberFormatException) {
                 throw numberFormatException;
@@ -2268,12 +2272,12 @@ public final class d9 extends _j implements wz {
    public final void v(m6 var1, String var2) {
       kp var4;
       (var4 = new kp(cx.BX, -2, new li(cx.d0, new v3(var1)), new li(cx.GW, new ke(var1)), false)).Q(var2);
-      _f var5 = _f.l();
+      _f var5 = _f._f_l();
 
       try {
          var4.t = true;
          var5.n(var4);
-         if (vo.GB != _f.l()) {
+         if (vo.GB != _f._f_l()) {
             ++_j.D;
          }
 
@@ -2285,7 +2289,7 @@ public final class d9 extends _j implements wz {
    public static void D(boolean var0, String var1) {
       try {
          if (var0) {
-            _c.R();
+            _c._c_R();
             _c.Y();
          }
       } catch (NumberFormatException var2) {
@@ -2380,7 +2384,7 @@ public final class d9 extends _j implements wz {
                         throw numberFormatException;
                     }
                 }
-                ((StringBuffer)object).append((int)object2[n11]);
+                ((StringBuffer)object).append(((int[])object2)[n11]);
                 ++n11;
             }
             ((StringBuffer)object).append("]");
@@ -2411,13 +2415,13 @@ public final class d9 extends _j implements wz {
         catch (NumberFormatException numberFormatException) {
             throw numberFormatException;
         }
-        uc2.C(n10, n9, n8, n7, n6, n5, n4, n3 - n2, ((Object)object).length);
+        uc2.C(n10, n9, n8, n7, n6, n5, n4, n3 - n2, ((int[])object).length);
         _2.f().h(this);
     }
 
    public final void E(Vector var1) {
       try {
-         GameMidlet.a_int = var1;
+         GameMidlet.a_vec = var1;
          if (_k.D().Q) {
             _k.D();
             _k.b();
@@ -2466,9 +2470,35 @@ public final class d9 extends _j implements wz {
         }
     }
 
-    public static void x(byte by) {
+    public static void x2(byte by) {
         GameMidlet.a_m6.Z(by);
         sj.V().N(by);
+    }
+
+    public final Vector x(m6 m62) {
+        m6 m63 = new m6();
+        m63.H = m62.H;
+        m63.g(m62.d());
+        m63.Y = m62.Y;
+        m63.kL = m62.kL;
+        m63.R = m62.R;
+        for (int i2 = 0; i2 < m62.kS.size(); ++i2) {
+            e e10 = (e)m62.kS.elementAt(i2);
+            wn wn2 = k9.J(e10.X);
+            try {
+                if (wn2 == null || wn2.A == 30) continue;
+                if (wn2.A == 40) continue;
+            } catch (NumberFormatException numberFormatException) {
+                throw a((Exception)numberFormatException);
+            }
+            m63.Q(e10);
+        }
+        if (m63.kL != -1) {
+            e e11 = new e(m63.kL);
+            e11.I = (byte)(100 - m63.R);
+            m63.kS.addElement(e11);
+        }
+        return this.g(m63.kS, m63.Y, 0);
     }
 
     public final Vector g(Vector vector, int n2, int n3) {
@@ -2562,7 +2592,7 @@ public final class d9 extends _j implements wz {
       }
    }
 
-   public static String J() {
+   public static String J_str() {
       return cx.Je + cb[44] + vo.b(GameMidlet.a_m6.kQ[0]) + cx.Jd;
    }
 
@@ -2594,10 +2624,11 @@ public final class d9 extends _j implements wz {
       vo.V(var10000.append(var10001).append(var1 - var0).toString(), GameMidlet.a_m6.H, GameMidlet.a_m6.G - 40, 0, -1);
    }
 
-    public final void h(int n2, cv cv2, m6 m62, String object, short s10, byte by, byte by2, String string, short s11, String string2) {
+    public final void h(int n2, cv cv2, m6 m62, String text, short s10, byte by, byte by2, String string, short s11, String string2) {
         block25: {
             block28: {
                 Vector<Object> vector;
+                Object object;
                 Vector vector2;
                 block29: {
                     block26: {
@@ -2638,7 +2669,7 @@ public final class d9 extends _j implements wz {
                             vector.addElement(object2);
                             if (m62 != null) {
                                 m62.k4 = m63.k4;
-                                object = new um("", (String)object, m63, m62, s10, by, by2, string);
+                                object = new um("", text, m63, m62, s10, by, by2, string);
                                 vector.addElement(object);
                             }
                             try {
@@ -2747,7 +2778,7 @@ public final class d9 extends _j implements wz {
             block5: {
                 vo.p();
                 _z.aI = true;
-                y y2 = y.w(k9.B, s10);
+                y y2 = avatar.y.w(k9.B, s10);
                 try {
                     try {
                         if (y2 == null) break block4;
@@ -2889,7 +2920,7 @@ public final class d9 extends _j implements wz {
       short var10002 = var4;
       var4 = var5;
       var3 = var10002;
-      var2 = var1;
+      var2 = (short)var1;
       m0 var9 = var10000;
 
       label33: {
@@ -2935,6 +2966,7 @@ public final class d9 extends _j implements wz {
 
    public static void f(int var0, int var1) {
       int var2 = 0;
+      m0 var5 = null;
 
       while(true) {
          if (var2 >= m9.K.size()) {
@@ -2943,8 +2975,7 @@ public final class d9 extends _j implements wz {
          }
 
          mb var3;
-         if ((var3 = (mb)m9.K.elementAt(var2)).b == 5 && (var3 = var3).z == var0) {
-            var5 = var3;
+         if ((var3 = (mb)m9.K.elementAt(var2)).b == 5 && (var5 = (m0)var3).z == var0) {
             break;
          }
 
@@ -2981,7 +3012,7 @@ public final class d9 extends _j implements wz {
    public static void w(km var0) {
       try {
          if (m9.S == null) {
-            S = new Vector();
+            m9.S = new Vector();
          }
       } catch (NumberFormatException var1) {
          throw a((Exception)var1);
@@ -3042,7 +3073,7 @@ public final class d9 extends _j implements wz {
             block25: {
                 block23: {
                     if (GameMidlet.a_m6.n != 0) break block23;
-                    try {
+                    {
                         block27: {
                             if (qb.n) break block24;
                             break block27;
@@ -3051,37 +3082,28 @@ public final class d9 extends _j implements wz {
                         vo.p();
                         return;
                     }
-                    catch (IOException iOException) {
-                        throw iOException;
-                    }
                 }
                 if (vo.GB == _f.S) break block25;
-                try {
+                {
                     block28: {
                         if (vo.GB == _v.G) break block25;
                         break block28;
                     }
                     vo.GL = 0;
                 }
-                catch (IOException iOException) {
-                    throw iOException;
-                }
             }
-            try {
+            {
                 if (!this.r) {
                     sa.r().D(9);
                     sa.r().M((byte)0);
                     return;
                 }
             }
-            catch (IOException iOException) {
-                throw iOException;
-            }
             int n2 = 16 * _9.j;
             m9.P = -1;
             String[] stringArray = cb;
             cs.F(stringArray[29]);
-            t t10 = t.j(stringArray[62], n2, n2);
+            avatar.t t10 = avatar.t.j(stringArray[62], n2, n2);
             cs.V();
             Vector<k5> vector = new Vector<k5>();
             byte[] byArray = new byte[884];
@@ -3117,9 +3139,9 @@ public final class d9 extends _j implements wz {
                 IOException iOException2 = iOException;
                 iOException.printStackTrace();
             }
-            try {
-                try {
-                    try {
+            {
+                {
+                    {
                         m9.r = -1;
                         _w.A = true;
                         _w.S().j(t10, byArray, vector, 16 * _9.j, new li(cx.dZ, new w()));
@@ -3129,19 +3151,188 @@ public final class d9 extends _j implements wz {
                         vo.p();
                         if (_w.wX == null || _w.f != 0) break block24;
                     }
-                    catch (IOException iOException) {
-                        throw iOException;
-                    }
                     if (vo.Gh) break block24;
-                }
-                catch (IOException iOException) {
-                    throw iOException;
                 }
                 _w.wX.l();
                 _w.f = 1;
             }
-            catch (IOException iOException) {
-                throw iOException;
+        }
+    }
+
+    private void g(m6 m62, int n2) {
+        block39: {
+            byte[] byArray;
+            String[] stringArray;
+            Vector[] vectorArray;
+            d9.K(m62);
+            byte[] byArray2 = null;
+            byte[] byArray3 = new byte[2];
+            try {
+                if (Z == 3) {
+                    byArray3[0] = 3;
+                    byArray3[1] = 8;
+                }
+            }
+            catch (NumberFormatException numberFormatException) {
+                throw a(numberFormatException);
+            }
+            String cfr_ignored_0 = cb[60] + Z;
+            switch (Z) {
+                case 1: 
+                case 6: {
+                    byArray2 = new byte[]{10, 20};
+                    Vector[] vectorArray2 = new Vector[2];
+                    vectorArray = vectorArray2;
+                    vectorArray2[0] = new Vector();
+                    vectorArray[1] = new Vector();
+                    String[] stringArray2 = new String[2];
+                    stringArray = stringArray2;
+                    stringArray2[0] = cx.dd;
+                    stringArray[1] = cx.Bs;
+                    byArray3[0] = 1;
+                    byArray3[1] = 6;
+                    byArray = new byte[2];
+                    break;
+                }
+                case 2: 
+                case 7: {
+                    byArray2 = new byte[]{40, 50};
+                    Vector[] vectorArray3 = new Vector[2];
+                    vectorArray = vectorArray3;
+                    vectorArray3[0] = new Vector();
+                    vectorArray[1] = new Vector();
+                    String[] stringArray3 = new String[2];
+                    stringArray = stringArray3;
+                    stringArray3[0] = cx.dw;
+                    stringArray[1] = cx.Ja;
+                    byArray = new byte[2];
+                    byArray3[0] = 2;
+                    byArray3[1] = 7;
+                    break;
+                }
+                default: {
+                    Vector[] vectorArray4 = new Vector[1];
+                    vectorArray = vectorArray4;
+                    vectorArray4[0] = new Vector();
+                    String[] stringArray4 = new String[1];
+                    stringArray = stringArray4;
+                    stringArray4[0] = cx.Gk;
+                    byArray = new byte[1];
+                }
+            }
+            int n3 = 0;
+            while (true) {
+                block33: {
+                    byte by;
+                    wn wn2;
+                    block37: {
+                        try {
+                            if (n3 >= k9.K.length) break;
+                            if (k9.K[n3].Y == -2) break block33;
+                        }
+                        catch (NumberFormatException numberFormatException) {
+                            throw a(numberFormatException);
+                        }
+                        wn2 = k9.K[n3];
+                        by = wn2.Y >= 0 ? ((wy)k9.K[wn2.Y]).L : ((wy)wn2).L;
+                        try {
+                            try {
+                                block36: {
+                                    try {
+                                        try {
+                                            block35: {
+                                                try {
+                                                    try {
+                                                        block34: {
+                                                            try {
+                                                                try {
+                                                                    if (wn2 == null) break block33;
+                                                                    if (wn2.P[0] > 0) break block34;
+                                                                }
+                                                                catch (NumberFormatException numberFormatException) {
+                                                                    throw a(numberFormatException);
+                                                                }
+                                                                if (wn2.P[1] <= 0) break block33;
+                                                            }
+                                                            catch (NumberFormatException numberFormatException) {
+                                                                throw a(numberFormatException);
+                                                            }
+                                                        }
+                                                        if (m62.n == by) break block35;
+                                                    }
+                                                    catch (NumberFormatException numberFormatException) {
+                                                        throw a(numberFormatException);
+                                                    }
+                                                    if (by != 0) break block33;
+                                                }
+                                                catch (NumberFormatException numberFormatException) {
+                                                    throw a(numberFormatException);
+                                                }
+                                            }
+                                            if (byArray3[0] == wn2.H) break block36;
+                                        }
+                                        catch (NumberFormatException numberFormatException) {
+                                            throw a(numberFormatException);
+                                        }
+                                        if (byArray3[1] != wn2.H) break block33;
+                                    }
+                                    catch (NumberFormatException numberFormatException) {
+                                        throw a(numberFormatException);
+                                    }
+                                }
+                                if (wn2.Y <= -2) break block33;
+                            }
+                            catch (NumberFormatException numberFormatException) {
+                                throw a(numberFormatException);
+                            }
+                            if (byArray2 != null) break block37;
+                        }
+                        catch (NumberFormatException numberFormatException) {
+                            throw a(numberFormatException);
+                        }
+                        by = byArray[0];
+                        vectorArray[0].addElement(new lt(this, cx.dZ, new ty(this, wn2), wn2, by));
+                        byArray[0] = (byte)(byArray[0] + 1);
+                        break block33;
+                    }
+                    by = 0;
+                    while (true) {
+                        block38: {
+                            try {
+                                if (by >= vectorArray.length) break;
+                                if (byArray2[by] != wn2.A) break block38;
+                            }
+                            catch (NumberFormatException numberFormatException) {
+                                throw a(numberFormatException);
+                            }
+                            byte by2 = byArray[by];
+                            vectorArray[by].addElement(new uq(this, cx.dZ, new ue(this, wn2), wn2, by2));
+                            byte by3 = by;
+                            byArray[by3] = (byte)(byArray[by3] + 1);
+                        }
+                        ++by;
+                    }
+                }
+                ++n3;
+            }
+            try {
+                try {
+                    _z.C().P();
+                    _z.aN = true;
+                    _z.C().Q(stringArray, vectorArray, null);
+                    _z.aw = n2;
+                    _z.C().a();
+                    vo.p();
+                    if (m9.r != 57 || !vo.Gh) break block39;
+                }
+                catch (NumberFormatException numberFormatException) {
+                    throw a(numberFormatException);
+                }
+                vo.Gx = new d4();
+                vo.Gx.W(_z.ah);
+            }
+            catch (NumberFormatException numberFormatException) {
+                throw a(numberFormatException);
             }
         }
     }
@@ -3319,11 +3510,11 @@ public final class d9 extends _j implements wz {
                   return;
                }
 
-               P().g(GameMidlet.a, 1);
+               d9.d9_P().g(GameMidlet.a_m6, 1);
                return;
             }
 
-            P().g(GameMidlet.a, 0);
+            d9.d9_P().g(GameMidlet.a_m6, 0);
             return;
          }
 
@@ -3371,7 +3562,7 @@ public final class d9 extends _j implements wz {
 
    }
 
-    public static void g(int n2, short s10) {
+    public static void g2(int n2, short s10) {
         m6 m62 = m9.E(n2);
         try {
             if (m62 != null) {
@@ -3416,9 +3607,10 @@ public final class d9 extends _j implements wz {
       vo.B(var0.P[0], var0.P[1], new t8(var0), new ei(var0), (hm)null);
    }
 
-    public static void x(short s10, String object, int n2, int n3, int n4) {
+    public static void x(short s10, String text, int n2, int n3, int n4) {
+        Object object;
         block14: {
-            vo.I((String)object);
+            vo.I(text);
             GameMidlet.a_m6.g(n2);
             GameMidlet.a_m6.b(n3);
             GameMidlet.a_m6.k5 = n4;
@@ -3483,7 +3675,8 @@ public final class d9 extends _j implements wz {
       this.j(3, -1);
    }
 
-    public final void t(byte by, Vector vector, Vector vector2, Vector object) {
+    public final void t(byte by, Vector vector, Vector vector2, Vector objects) {
+        Object object;
         block15: {
             byte[] byArray;
             block14: {
@@ -3491,7 +3684,7 @@ public final class d9 extends _j implements wz {
                     byArray = new byte[]{59, 60, 58, 104, 105, 101, 102};
                     try {
                         m9.V = vector2;
-                        m9.M = object;
+                        m9.M = objects;
                         vo.q.X(byArray[by]);
                         if (vector2 != null) {
                             m9.n();
@@ -3556,7 +3749,7 @@ public final class d9 extends _j implements wz {
    public static void W(int var0) {
       s = var0;
       Tg = m9.r;
-      P();
+      d9_P();
       s();
       sa.r().D(8);
       vo.e();
@@ -3660,12 +3853,13 @@ public final class d9 extends _j implements wz {
 
       for(int var25 = 0; var25 < m9.K.size(); ++var25) {
          mb var12;
-         if ((var12 = (mb)m9.K.elementAt(var25)).b == 0 && (var12 = var12).Y != -100) {
+         m0 var13;
+         if ((var12 = (mb)m9.K.elementAt(var25)).b == 0 && (var13 = (m0)var12).Y != -100) {
             ta var14;
             vo.u = vo.Gj = (var14 = (ta)Tz.elementAt(var23 / 2)).e - qq.W().u + m9.z / 2;
             vo.D = vo.GR = var14.X - qq.W().g + m9.z / 2 + var25 % 2 * (m9.z - 5);
             ++var23;
-            var12.f(vo.u + qq.W().u, vo.D + qq.W().g);
+            var13.f(vo.u + qq.W().u, vo.D + qq.W().g);
          }
       }
 
@@ -3763,7 +3957,7 @@ public final class d9 extends _j implements wz {
       while(true) {
          int var40 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var40, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var40, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var32 = var14;
          var40 = var11++;
          long var53 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -3788,7 +3982,7 @@ public final class d9 extends _j implements wz {
                      while(true) {
                         var40 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var40, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var40, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var32 = var6;
                         var40 = var3++;
                         var53 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -3818,19 +4012,19 @@ public final class d9 extends _j implements wz {
                                     T4 = new Vector();
                                     String var23;
                                     if ((var23 = tn.R(mp.d[1])) != null) {
-                                       var23 = qu.E(var23, mp.t[0]);
+                                       String[] var23arr = qu.E(var23, mp.t[0]);
                                        int var24 = 0;
 
                                        try {
-                                          while(var24 < var23.length) {
-                                             T4.addElement(var23[var24]);
+                                          while(var24 < var23arr.length) {
+                                             T4.addElement(var23arr[var24]);
                                              ++var24;
                                           }
                                        } catch (NumberFormatException var25) {
                                           throw a((Exception)var25);
                                        }
                                     }
-
+                                    break label78;
                                  }
                                  break;
                               default:
@@ -3846,7 +4040,7 @@ public final class d9 extends _j implements wz {
 
                            var40 = var2;
                            var2 += 8;
-                           var7 = var4.substring(var40, var2).getBytes("ISO-8859-1");
+                           var7 = var4.substring(var40, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                            var32 = var6;
                            var40 = var3++;
                            var53 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -3868,7 +4062,7 @@ public final class d9 extends _j implements wz {
 
             var40 = var10;
             var10 += 8;
-            var15 = var12.substring(var40, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var40, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var32 = var14;
             var40 = var11++;
             var53 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -3877,8 +4071,8 @@ public final class d9 extends _j implements wz {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

@@ -130,7 +130,11 @@ public final class lq {
          }
 
          int var10;
-         ta[] var24;
+         ta var24;
+         ta[] var24arr;
+         int var25 = 0;
+         int var45 = 0;
+         ta[] var10002 = null;
          label610: {
             label603: {
                int var12;
@@ -168,7 +172,7 @@ public final class lq {
                                  --this.o;
                               }
 
-                              if (!this.J && vo.v % 6 == 3 && this.s != GameMidlet.a) {
+                              if (!this.J && vo.v % 6 == 3 && this.s != GameMidlet.a_m6) {
                                  label384: {
                                     if (this.s.w == 2) {
                                        this.M(1);
@@ -188,14 +192,14 @@ public final class lq {
                                     var12 = 0;
 
                                     while(var12 < this.t - 1) {
-                                       var24 = this.r;
+                                       var24arr = this.r;
                                        var46 = var12;
                                        var48 = 1;
                                        if (var1) {
                                           break label611;
                                        }
 
-                                       if (tn.h(var24[var12 + 1].e - this.r[var12].e) > 1) {
+                                       if (tn.h(var24arr[var12 + 1].e - this.r[var12].e) > 1) {
                                           ++var10;
                                        }
 
@@ -296,7 +300,6 @@ public final class lq {
 
                                  label195: {
                                     while(var10 < this.t - 2) {
-                                       var10000 = this;
                                        if (var1) {
                                           break label195;
                                        }
@@ -309,10 +312,9 @@ public final class lq {
                                        }
                                     }
 
-                                    var10000 = this;
                                  }
 
-                                 if (var10000.C) {
+                                 if (this.C) {
                                     if (this.A <= 0) {
                                        this.W = tn.W(20);
                                     } else {
@@ -345,13 +347,13 @@ public final class lq {
                                                    break label635;
                                                 }
 
-                                                var24 = this.r;
+                                                var24arr = this.r;
                                                 if (var1) {
-                                                   var24 = var24[var10];
+                                                   var24 = var24arr[var10];
                                                    break label610;
                                                 }
 
-                                                var24[var10].e += 6;
+                                                var24arr[var10].e += 6;
                                                 ++var10;
                                              } while(!var1);
                                           }
@@ -432,13 +434,13 @@ public final class lq {
                                        break label568;
                                     }
 
-                                    var24 = this.r;
+                                    var24arr = this.r;
                                     if (var1) {
-                                       var24 = var24[var5];
+                                       var24 = var24arr[var5];
                                        break label610;
                                     }
 
-                                    var25 = var24[var5].e;
+                                    var25 = var24arr[var5].e;
                                     var45 = this.r[var5].X;
                                     var10002 = this.r;
                                     var10003 = var5;
@@ -465,13 +467,13 @@ public final class lq {
                                        break;
                                     }
 
-                                    var24 = this.r;
+                                    var24arr = this.r;
                                     if (var1) {
-                                       var24 = var24[var5];
+                                       var24 = var24arr[var5];
                                        break label610;
                                     }
 
-                                    var25 = var24[var5].e;
+                                    var25 = var24arr[var5].e;
                                     var45 = this.r[var5].X;
                                     var10002 = this.r;
                                     var10003 = var5;
@@ -510,7 +512,7 @@ public final class lq {
                                     --this.o;
                                  }
 
-                                 if (!this.J && vo.v % 6 == 3 && this.s != GameMidlet.a) {
+                                 if (!this.J && vo.v % 6 == 3 && this.s != GameMidlet.a_m6) {
                                     label174: {
                                        if (this.s.w == 2) {
                                           this.M(1);
@@ -530,14 +532,14 @@ public final class lq {
                                        var12 = 0;
 
                                        while(var12 < this.t - 1) {
-                                          var24 = this.r;
+                                          var24arr = this.r;
                                           var46 = var12;
                                           var48 = 1;
                                           if (var1) {
                                              break label611;
                                           }
 
-                                          if (tn.h(var24[var12 + 1].e - this.r[var12].e) > 1) {
+                                          if (tn.h(var24arr[var12 + 1].e - this.r[var12].e) > 1) {
                                              ++var10;
                                           }
 
@@ -670,7 +672,7 @@ public final class lq {
                         if (var12 > 0) {
                            --this.e.X;
                            if (!var1) {
-                              var24 = this.r;
+                              var24arr = this.r;
                               var46 = this.t;
                               var48 = 1;
                               break label630;
@@ -678,16 +680,16 @@ public final class lq {
                         }
 
                         ++this.e.X;
-                        var24 = this.r;
+                        var24arr = this.r;
                         var46 = this.t;
                         var48 = 1;
                      }
 
-                     var24[var46 - var48].X = this.e.X;
+                     var24arr[var46 - var48].X = this.e.X;
                      break label602;
                   }
 
-                  var24[var46 - var48].X = this.e.X;
+                  var24arr[var46 - var48].X = this.e.X;
                }
 
                if (tn.h(var10) <= 0 && tn.h(var12) <= 0) {
@@ -783,7 +785,6 @@ public final class lq {
    }
 
    static {
-      int var10000 = 0;
       int var25 = 0;
       int var45 = 0;
 
@@ -798,7 +799,7 @@ public final class lq {
       while(true) {
          int var10001 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var6;
          var10001 = var3++;
          long var10002 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -828,7 +829,7 @@ public final class lq {
 
             var10001 = var2;
             var2 += 8;
-            var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var6;
             var10001 = var3++;
             var10002 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

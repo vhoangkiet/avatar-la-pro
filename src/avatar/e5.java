@@ -1,6 +1,6 @@
 package avatar;
 
-public final class e5 implements kz {
+public final class e5 implements kz, vw {
    private static final byte[] z;
    private static final byte[] E;
    private static final int[] C;
@@ -37,7 +37,7 @@ public final class e5 implements kz {
                     int n3;
                     if (!(object instanceof q6)) break block20;
                     object = (q6)object;
-                    int n4 = n2;
+                    int n4 = n2 ? 1 : 0;
                     byte[] byArray = ((q6)object).U;
                     object = this;
                     int n5 = byArray.length / 4;
@@ -209,13 +209,13 @@ public final class e5 implements kz {
    private void J(int[][] var1) {
       this.r ^= var1[0][0];
       this.Z ^= var1[0][1];
-      int var10000 = _j.c();
       this.x ^= var1[0][2];
-      boolean var2 = (boolean)var10000;
+      boolean var2 = _j.c();
       this.H ^= var1[0][3];
       int var3 = 1;
 
       int var4;
+      int var10000 = 0;
       int var10001;
       byte var10002;
       while(true) {
@@ -257,12 +257,13 @@ public final class e5 implements kz {
    }
 
    private void V(int[][] var1) {
+        e5 var15;
       this.r ^= var1[this.X][0];
-      boolean var10000 = _j.R();
       this.Z ^= var1[this.X][1];
       this.x ^= var1[this.X][2];
       this.H ^= var1[this.X][3];
-      boolean var2 = var10000;
+      boolean var2 = _j.R();
+      int var10000 = 0;
       int var3 = this.X - 1;
 
       int[][] var16;
@@ -335,7 +336,7 @@ public final class e5 implements kz {
       while(true) {
          int var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var19 = var6;
          var26 = var3++;
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -369,7 +370,7 @@ public final class e5 implements kz {
 
             var26 = var2;
             var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var19 = var6;
             var26 = var3++;
             var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

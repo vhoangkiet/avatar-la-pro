@@ -2,6 +2,7 @@ package avatar;
 
 import java.io.ByteArrayOutputStream;
 import java.io.DataOutputStream;
+import java.io.DataInputStream;
 import java.io.IOException;
 import javax.microedition.lcdui.Graphics;
 
@@ -26,7 +27,7 @@ public final class _v extends _j {
       this.u = new boolean[5];
    }
 
-   public static _v i() {
+   public static _v i_v() {
       if (G == null) {
          G = new _v();
       }
@@ -333,7 +334,6 @@ public final class _v extends _j {
       while(true) {
          this.getClass();
          if (var5 < 5) {
-            var9 = this;
             if (var2) {
                break;
             }
@@ -364,11 +364,10 @@ public final class _v extends _j {
          }
 
          vo.S.R(var1, String.valueOf(this.r), 52 + 50 * _9.j, 2 * this.L + var3, 2);
-         var9 = this;
          break;
       }
 
-      ++var9.S;
+      ++this.S;
    }
 
    static {
@@ -390,7 +389,7 @@ public final class _v extends _j {
       do {
          var18 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var18, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var18, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var18 = var3++;
          long var31 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
          boolean var25 = true;
@@ -403,8 +402,8 @@ public final class _v extends _j {
       c = false;
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

@@ -27,9 +27,9 @@ public final class e_ {
 
    private void C() {
       short[] var2 = new short[64];
-      int var10000 = _j.R();
+      int var10000;
       int var3 = 0;
-      boolean var1 = (boolean)var10000;
+      boolean var1 = _j.R();
       int var4 = 0;
 
       while(true) {

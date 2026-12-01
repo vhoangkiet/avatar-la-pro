@@ -22,6 +22,7 @@ final class l8 implements hm {
       boolean var1 = var10000;
 
       int var10001;
+      Vector var8;
       while(true) {
          if (var3 < this.Q.size()) {
             var8 = this.Q;

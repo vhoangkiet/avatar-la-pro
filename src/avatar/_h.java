@@ -47,10 +47,10 @@ public final class _h extends _j {
    public static int m;
    private static int I;
    private static final String[] a;
-   private static final long[] c;
-   private static final Integer[] cb;
-   private static final long[] db;
-   private static final Long[] gb;
+   private static long[] c;
+   private static Integer[] cb;
+   private static long[] db;
+   private static Long[] gb;
 
    public static _h W() {
       return mn == null ? (mn = new _h()) : mn;
@@ -104,7 +104,7 @@ public final class _h extends _j {
          var6.q.removeAllElements();
 
          try {
-            n(var6.mm, GameMidlet.a, 0);
+            n(var6.mm, GameMidlet.a_m6, 0);
          } catch (Exception var3) {
          }
 
@@ -123,7 +123,7 @@ public final class _h extends _j {
       this.l = cs.r("c");
       this.m4 = cs.r(var1[7]);
       this.e = cs.r("q");
-      this.Z = t.j(var1[0], 11 * _9.j, 11 * _9.j);
+      this.Z = avatar.t.j(var1[0], 11 * _9.j, 11 * _9.j);
       this.mC = cs.r(var1[6]);
       cs.V();
       if (vo.N < 200) {
@@ -370,7 +370,7 @@ public final class _h extends _j {
    public final void Z(int var1, int var2, Vector var3) {
       if (var1 != GameMidlet.a_m6.Y) {
          m6 var4;
-         if ((var4 = m9.E(var1)) != null) {
+         if ((var4 = avatar.m9.E(var1)) != null) {
             n(var3, var4, var2 + 100 + 20);
          }
       } else {
@@ -399,8 +399,8 @@ public final class _h extends _j {
         int n7;
         int n8;
         boolean bl;
+        int n9 = 0;
         block25: {
-            int n9;
             int n10;
             int n11;
             block24: {
@@ -428,7 +428,7 @@ public final class _h extends _j {
                     }
                     break block24;
                 }
-                n10 = this.O;
+                n10 = this.O ? 1 : 0;
             }
             if (n10 != 0) {
                 Graphics graphics = object;
@@ -525,10 +525,10 @@ public final class _h extends _j {
         object.fillRoundRect(this.mS.e - 6, this.mS.X - 6, 12, 12, 12, 12);
         if (this.O || this.W > 0) {
             Graphics graphics = object;
-            object = this;
-            for (n5 = 0; n5 < object.q.size(); ++n5) {
-                mg mg2 = (mg)object.q.elementAt(n5);
-                object.Z.H(mg2.f / 5, mg2.H, mg2.G, 0, 3, graphics);
+            _h _h3 = this;
+            for (n5 = 0; n5 < _h3.q.size(); ++n5) {
+                mg mg2 = (mg)_h3.q.elementAt(n5);
+                _h3.Z.H(mg2.f / 5, mg2.H, mg2.G, 0, 3, graphics);
                 if (!bl) continue;
             }
         }
@@ -587,7 +587,7 @@ public final class _h extends _j {
       while(true) {
          int var34 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var27 = var14;
          var34 = var11++;
          long var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -611,7 +611,7 @@ public final class _h extends _j {
                      do {
                         var34 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var34, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var34, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var34 = var3++;
                         var65 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         var54 = -1;
@@ -625,6 +625,7 @@ public final class _h extends _j {
                      mt = 1;
                      d = 0;
                      m = 0;
+                     break label53;
                   }
                   break;
                default:
@@ -640,7 +641,7 @@ public final class _h extends _j {
 
             var34 = var10;
             var10 += 8;
-            var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var27 = var14;
             var34 = var11++;
             var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -649,8 +650,8 @@ public final class _h extends _j {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

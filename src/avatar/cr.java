@@ -31,7 +31,7 @@ final class cr implements hm {
       Z();
       sa.r().F(5, (byte)0, 2);
       qz.J(55, b(517, 7967199658323173287L));
-      Thread.sleep(b(1949, 3957070152262244926L));
+      sleep(b(1949, 3957070152262244926L));
    }
 
    static {
@@ -45,7 +45,7 @@ final class cr implements hm {
       do {
          int var10001 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var10001, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var10001, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var10001 = var11++;
          long var10004 = (((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L) ^ var8;
          boolean var10003 = true;
@@ -64,7 +64,7 @@ final class cr implements hm {
       do {
          int var17 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var17, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var17, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var17 = var3++;
          long var20 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
          boolean var19 = true;
@@ -91,5 +91,13 @@ final class cr implements hm {
       }
 
       return d[var3];
+   }
+
+   private static void sleep(long var0) {
+      try {
+         Thread.sleep(var0);
+      } catch (InterruptedException var2) {
+         throw new RuntimeException(var2);
+      }
    }
 }

@@ -31,7 +31,7 @@ public final class _3 extends _u {
    private static final Integer[] jb;
    private static final long lb;
 
-   public static _3 f() {
+   public static _3 f_static() {
       return RL == null ? (RL = new _3()) : RL;
    }
 
@@ -129,7 +129,7 @@ public final class _3 extends _u {
       super.L();
    }
 
-   private void c() {
+   private void c_void() {
       ((di)this.Rz.elementAt(super.S)).l = !((di)this.Rz.elementAt(super.S)).l;
       this.RP = this.m();
       this.RS = wj.k(this.RP);
@@ -351,13 +351,13 @@ public final class _3 extends _u {
                return;
             }
 
-            this.c();
+            this.c_void();
             this.L(true);
          }
 
          if (vo.g(8)) {
             if (((di)this.Rz.elementAt(super.S)).l) {
-               this.c();
+               this.c_void();
                this.L(true);
                return;
             }
@@ -494,17 +494,17 @@ public final class _3 extends _u {
 
    public final void y(Graphics var1) {
       int var19;
+      Object var18;
+      boolean var2;
       label130: {
          label129: {
-            boolean var2;
             Graphics var5;
             _3 var6;
             int var7;
             label140: {
                super.v(var1);
-               var19 = _j.c();
                this.R(var1);
-               var2 = (boolean)var19;
+               var2 = _j.c();
                if ((_u.a || _u.Q3) && this.Re != null && this.Re.size() != 0) {
                   label134: {
                      var5 = var1;
@@ -553,7 +553,7 @@ public final class _3 extends _u {
                }
 
                if (!_u.a && !_u.Q3) {
-                  var19 = _u.a;
+                  var2 = _u.a;
                   break label130;
                }
 
@@ -627,7 +627,7 @@ public final class _3 extends _u {
             }
          }
 
-         var19 = _u.a;
+         var2 = _u.a;
       }
 
       if (var19 != 0) {
@@ -1007,7 +1007,7 @@ public final class _3 extends _u {
       while(true) {
          var21 = var4;
          var4 += 8;
-         byte[] var9 = var6.substring(var21, var4).getBytes("ISO-8859-1");
+         byte[] var9 = var6.substring(var21, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var8;
          var21 = var5++;
          long var28 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -1041,7 +1041,7 @@ public final class _3 extends _u {
 
             var21 = var4;
             var4 += 8;
-            var9 = var6.substring(var21, var4).getBytes("ISO-8859-1");
+            var9 = var6.substring(var21, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var8;
             var21 = var5++;
             var28 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;

@@ -186,11 +186,11 @@ public final class qb {
                   break;
                }
             case 12:
-               if (a.z == null) {
-                  a.z = new a();
+               if (avatar.a.z == null) {
+                  avatar.a.z = new avatar.a();
                }
 
-               s9.j().h = a.z;
+               s9.j().h = avatar.a.z;
                vo.e();
                sa.r().W((byte)1);
                sa.r().U();

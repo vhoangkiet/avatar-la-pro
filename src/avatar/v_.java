@@ -15,7 +15,7 @@ public class v_ implements hm {
    private v_() {
    }
 
-    public static void U(s9 object, hj object2) {
+    public static void U(Object object, hj object2) {
         block104: {
             boolean bl;
             Object object3;
@@ -312,14 +312,9 @@ public class v_ implements hm {
                     catch (kd kd39) {
                         throw v_.a(kd39);
                     }
-                    object = l9.W;
-                    object2 = (String)object3 + "\n" + a[5];
-                    Object object4 = object;
-                    object3 = object4;
-                    Object object5 = object;
-                    object3 = object5;
-                    object3 = object;
-                    d9.d9_P().l(((kr)object4).R, ((kr)object5).z, (String)object2, kr.e(((kr)object3).J));
+                    kr var9 = l9.W;
+                    String var10 = (String)object3 + "\n" + a[5];
+                    d9.d9_P().l(var9.R, var9.z, var10, kr.e(var9.J));
                     return;
                 }
                 try {

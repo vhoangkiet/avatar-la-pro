@@ -34,14 +34,14 @@ final class lf extends li {
          StringBuffer var5;
          String var16;
          if (this.V.Y == GameMidlet.a_m6.Y) {
-            if (GameMidlet.a_m6.z <= 0 && GameMidlet.a_m6.O <= 0) {
+            if (GameMidlet.a_cv.z <= 0 && GameMidlet.a_cv.O <= 0) {
                break label50;
             }
 
             var4 = vo.GO;
-            StringBuffer var15 = (new StringBuffer(String.valueOf(cx.Jf[0]))).append(GameMidlet.a_m6.z);
+            StringBuffer var15 = (new StringBuffer(String.valueOf(cx.Jf[0]))).append(GameMidlet.a_cv.z);
             var7 = a;
-            var5 = var15.append(var7[1]).append(GameMidlet.a_m6.O);
+            var5 = var15.append(var7[1]).append(GameMidlet.a_cv.O);
             var16 = "%";
          } else {
             if (this.V.kW <= 0 && this.V.Q <= 0) {

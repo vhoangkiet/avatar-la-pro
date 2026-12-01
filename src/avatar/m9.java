@@ -183,7 +183,7 @@ public final class m9 {
 
    private static boolean q(int var0) {
       mb var1;
-      if ((var1 = (mb)K.elementAt(var0)).b != 4 && var1 != GameMidlet.a && var1.b != 6 && Math.abs(var1.H - GameMidlet.a_m6.H) / z < (var1.b == 7 ? y << 1 : y) && Math.abs(var1.G - GameMidlet.a_m6.G) / z < (var1.b == 7 ? y << 1 : y)) {
+      if ((var1 = (mb)K.elementAt(var0)).b != 4 && var1 != GameMidlet.a_m6 && var1.b != 6 && Math.abs(var1.H - GameMidlet.a_m6.H) / z < (var1.b == 7 ? y << 1 : y) && Math.abs(var1.G - GameMidlet.a_m6.G) / z < (var1.b == 7 ? y << 1 : y)) {
          if (var1.b != 0 || !((m6)var1).Z) {
             u = var1;
          }
@@ -824,7 +824,7 @@ public final class m9 {
                   var4 = -z;
                }
 
-               return new ta(V(var0) + (var3 - var0 + 1) * z / 2, q(var0) + z / 2 + var4);
+               return new ta(V(var0) + (var3 - var0 + 1) * z / 2, q_int(var0) + z / 2 + var4);
             }
          }
       } else if (var0 + h < A.length && A[var0] == A[var0 + h]) {
@@ -835,7 +835,7 @@ public final class m9 {
                   var2 = z;
                }
 
-               return new ta(V(var0) + z / 2 + var2, q(var0) + ((var1 - var0) / h + 1) * z / 2);
+               return new ta(V(var0) + z / 2 + var2, q_int(var0) + ((var1 - var0) / h + 1) * z / 2);
             }
          }
       }
@@ -859,7 +859,7 @@ public final class m9 {
 
    private static void z(int var0, int var1) {
       if (P == -1) {
-         mv var2 = new mv(var0, V(var1) + P(var1, d), q(var1) + z - 4);
+         mv var2 = new mv(var0, V(var1) + P(var1, d), q_int(var1) + z - 4);
          i.addElement(var2);
       }
 
@@ -1091,7 +1091,7 @@ public final class m9 {
    public final void G() {
       th.i = false;
       A();
-      M(GameMidlet.a);
+      M(GameMidlet.a_m6);
       short[] var1 = new short[d.length];
       A = new short[d.length];
       byte[] var2 = new byte[100];
@@ -1111,7 +1111,7 @@ public final class m9 {
             switch (var5 = d[var7] - (C.b << 1)) {
                case 0:
                   d[var7] = 98;
-                  mv var6 = new mv(846, V(var7) + z / 2, q(var7) + z / 2);
+                  mv var6 = new mv(846, V(var7) + z / 2, q_int(var7) + z / 2);
                   i.addElement(var6);
                   break;
                case 1:
@@ -1152,7 +1152,7 @@ public final class m9 {
             }
 
             if (var5 > 0 && var2[var5] == 0 && var5 - 1 < d9.TX.length && d9.TX[var5 - 1] != -1) {
-               mv var8 = new mv(d9.TX[var5 - 1], V(var7) + P(var7, var1), q(var7) + z - 4);
+               mv var8 = new mv(d9.TX[var5 - 1], V(var7) + P(var7, var1), q_int(var7) + z - 4);
                i.addElement(var8);
             }
 
@@ -1200,7 +1200,7 @@ public final class m9 {
                      var10000 = var3[11];
                   }
 
-                  Y(var10000, V(var0) + (var5 - var0 + 1) * z / 2, q(var0) + (P == -1 ? z / 2 : z) + (var2 == 2 ? z / 2 : 0));
+                  Y(var10000, V(var0) + (var5 - var0 + 1) * z / 2, q_int(var0) + (P == -1 ? z / 2 : z) + (var2 == 2 ? z / 2 : 0));
                   return;
                }
             }
@@ -1211,7 +1211,7 @@ public final class m9 {
          if (var0 + h < d.length && d[var0] == d[var0 + h]) {
             for(int var4 = var0; var4 < d.length; var4 += h) {
                if (d[var4] != d[var4 + h]) {
-                  Y(var2 != 1 ? cx.BN : ab[5], V(var0) + 3, q(var0) + ((var4 - var0) / h + 1) * z / 2);
+                  Y(var2 != 1 ? cx.BN : ab[5], V(var0) + 3, q_int(var0) + ((var4 - var0) / h + 1) * z / 2);
                   return;
                }
             }
@@ -1292,7 +1292,7 @@ public final class m9 {
       while(true) {
          int var28 = var4;
          var4 += 8;
-         byte[] var9 = var6.substring(var28, var4).getBytes("ISO-8859-1");
+         byte[] var9 = var6.substring(var28, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var21 = var8;
          var28 = var5++;
          long var39 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -1335,6 +1335,7 @@ public final class m9 {
                      n = -1;
                      I = -1;
                      t = -1;
+                     break label44;
                   }
                   break;
                default:
@@ -1350,7 +1351,7 @@ public final class m9 {
 
             var28 = var4;
             var4 += 8;
-            var9 = var6.substring(var28, var4).getBytes("ISO-8859-1");
+            var9 = var6.substring(var28, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var21 = var8;
             var28 = var5++;
             var39 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -1359,8 +1360,8 @@ public final class m9 {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int a(int var0, long var1) {

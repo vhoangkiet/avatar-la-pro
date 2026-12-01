@@ -45,6 +45,7 @@ public final class e1 {
 
                      int var16 = var4 - 2;
 
+                     boolean var27;
                      while(var16 >= 0) {
                         var28 = var2;
                         if (var1) {

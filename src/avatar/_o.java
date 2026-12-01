@@ -43,8 +43,8 @@ public final class _o extends _j implements wz {
    static boolean W;
    static boolean s;
    private static final String[] c;
-   private static final long[] cb;
-   private static final Integer[] db;
+   private static long[] cb;
+   private static Integer[] db;
 
    public static _o d() {
       if (b == null) {
@@ -84,7 +84,7 @@ public final class _o extends _j implements wz {
    }
 
    private void t() {
-      m9.M(GameMidlet.a);
+      m9.M(GameMidlet.a_m6);
       GameMidlet.a_m6.H = this.L.e;
       GameMidlet.a_m6.G = this.L.X;
       GameMidlet.a_m6.w = 0;
@@ -102,14 +102,14 @@ public final class _o extends _j implements wz {
       u = true;
       this.S = GameMidlet.a_m6.H / 24;
       this.a = GameMidlet.a_m6.G / 24;
-      m9.e(GameMidlet.a);
+      m9.e(GameMidlet.a_m6);
    }
 
    private void o() {
       ez.u();
       this.S = GameMidlet.a_m6.H / 24;
       this.a = GameMidlet.a_m6.G / 24;
-      m9.e(GameMidlet.a);
+      m9.e(GameMidlet.a_m6);
    }
 
    private static void O() {
@@ -125,7 +125,7 @@ public final class _o extends _j implements wz {
       __.G().b(var0, 0);
    }
 
-   private void R() {
+   private void R_void() {
       this.o();
       if (this.x == null) {
          this.x = new short[m9.d.length];
@@ -166,7 +166,11 @@ public final class _o extends _j implements wz {
 
    }
 
-   private void K() {
+   static boolean K() {
+      return m9.r == 70 || m9.r == 69 || m9.r == 68 || m9.r == 110;
+   }
+
+   private void K_void() {
       Vector var1 = new Vector();
 
       for(int var2 = 0; var2 < k9.z.size(); ++var2) {
@@ -337,7 +341,7 @@ public final class _o extends _j implements wz {
             vo.G8 = false;
          }
 
-         if (var1) {
+         if (var1 != 0) {
             GameMidlet.a_m6.H = this.S * 24 + 12;
             GameMidlet.a_m6.G = this.a * 24 + 12;
             if (this.A != -1 && this.PE.size() > 0) {
@@ -465,7 +469,7 @@ public final class _o extends _j implements wz {
             m9.A[(m9.Q - 1) * var4 + var13] = 21;
             ++var2;
             if (var1 == -1) {
-               var1 = var13 * 24;
+               var1 = (byte)(var13 * 24);
             }
          }
       }
@@ -505,7 +509,7 @@ public final class _o extends _j implements wz {
                   var15.H = var22 % m9.h * 24;
                   var15.G = var22 / m9.h * 24;
                   var21 = var15.H;
-                  var1 = var15.G;
+                  var1 = (byte)var15.G;
                   var4 = 1;
                   this.k(var15);
                   sj.V().N(var15.f, 0, 0, var15.H / 24, var15.G / 24, var15.t);
@@ -513,7 +517,7 @@ public final class _o extends _j implements wz {
                }
             }
 
-            if (!var4) {
+            if (var4 == 0) {
                var15.H = var21;
                var15.G = var1;
                sj.V().N(var15.f, 0, 0, var15.H / 24, var15.G / 24, var15.t);
@@ -604,7 +608,7 @@ public final class _o extends _j implements wz {
       }
    }
 
-   static boolean K() {
+   static boolean K_bool() {
       return m9.r == 70 || m9.r == 69 || m9.r == 68 || m9.r == 110;
    }
 
@@ -642,7 +646,7 @@ public final class _o extends _j implements wz {
                }
             }
 
-            if (var1) {
+            if (var1 != 0) {
                sj.V().e(m9.d, 0);
                vo.e();
             }
@@ -703,7 +707,7 @@ public final class _o extends _j implements wz {
             this.r();
             return;
          case 5:
-            this.R();
+            this.R_void();
             return;
          case 8:
             _a.S();
@@ -756,11 +760,11 @@ public final class _o extends _j implements wz {
 
    public final void W(vc[] var1) {
       this.f = var1;
-      this.R();
+      this.R_void();
       vo.p();
    }
 
-   private void m(m5 var1) {
+   private void m2(m5 var1) {
       int var2 = 0;
 
       for(int var3 = 0; var3 < this.PE.size(); ++var3) {
@@ -803,7 +807,7 @@ public final class _o extends _j implements wz {
 
       m9.i.removeElement(var1);
       this.PE.removeElement(var1);
-      this.m(var1);
+      this.m2(var1);
       s1.x();
       vo.p();
    }
@@ -869,7 +873,7 @@ public final class _o extends _j implements wz {
             var1 = 1;
          }
 
-         if (var1) {
+         if (var1 != 0) {
             if (d9.a != -1) {
                sj.V().y(d9.a);
                d9.a = -1;
@@ -915,410 +919,264 @@ public final class _o extends _j implements wz {
          }
 
          if (var1.size() == 0) {
-            if (vo.GB == _c.R()) {
-               _c.R().I.P();
+            if (vo.GB == _c._c_R()) {
+               _c._c_R().I.P();
             }
 
             vo.I(cx.JI);
          } else {
-            _c.R().P();
+            _c._c_R().P();
             _c.w = var1;
-            _c.R().y();
-            _c.R().s();
+            _c._c_R().y();
+            _c._c_R().s();
          }
       }
    }
 
-   public final void j(int var1, int var2) {
-      int var4 = -1;
-      short var10000 = _j.R();
-      int var5 = 0;
-      boolean var3 = (boolean)var10000;
-
-      label345:
-      while(true) {
-         if (var5 < this.PE.size()) {
-            if (var3) {
-               v4 var16;
-               if ((var16 = (v4)this).o != 0) {
-                  if (this.P != 4) {
-                     if (var16.o != 1) {
-                        if (var16.o != 2) {
-                           if (this.P == 4) {
-                              if ((var5 = var16.E.indexOf(":")) != -1) {
-                                 String var17 = var16.E.substring(0, var5);
-                                 this.w(var17);
-                              }
-
-                              ++var1;
-                              if (var3 || var1 >= k9.z.size()) {
-                                 return;
-                              }
-                           } else {
-                              ++var1;
-                              if (var3 || var1 >= k9.z.size()) {
-                                 return;
-                              }
-                           }
-                        } else {
-                           if ((var5 = var16.E.indexOf(":")) != -1) {
-                              String var18 = var16.E.substring(0, var5);
-                              this.w(var18);
-                           }
-
-                           ++var1;
-                           if (var3 || var1 >= k9.z.size()) {
-                              return;
-                           }
+    public final void j(int i, int j) {
+        int n = -1;
+        final boolean r = _j.R();
+        int k = 0;
+        final boolean b = r;
+        while (true) {
+            while (k < this.PE.size()) {
+                Object element = this;
+                if (b) {
+                Label_1045_Outer:
+                    while (true) {
+                        final v4 v4;
+                        final int index;
+                        if ((v4 = (v4)element).o != 0 && ((this.P != 4 && (v4.o == 1 || v4.o == 2)) || this.P == 4) && (index = v4.E.indexOf(":")) != -1) {
+                            this.w(v4.E.substring(0, index));
                         }
-                     } else {
-                        if ((var5 = var16.E.indexOf(":")) != -1) {
-                           String var19 = var16.E.substring(0, var5);
-                           this.w(var19);
+                        while (true) {
+                            ++i;
+                            if (!b) {
+                                if (i < k9.z.size()) {
+                                    if (i == j) {
+                                        element = k9.z.elementAt(i);
+                                        continue Label_1045_Outer;
+                                    }
+                                    continue;
+                                }
+                            }
+                            break;
                         }
-
-                        ++var1;
-                        if (var3 || var1 >= k9.z.size()) {
-                           return;
+                        break;
+                    }
+                    return;
+                }
+                final m5 m5;
+                m5 m5v = (m5)this.PE.elementAt(k);
+                if (m5v.H / 24 == this.S && m5v.G / 24 == this.a) {
+                    n = k;
+                    if (!b) {
+                        break;
+                    }
+                }
+                ++k;
+                if (b) {
+                    break;
+                }
+            }
+            m5 m6 = null;
+            if (n != -1) {
+                m6 = (m5)this.PE.elementAt(n);
+            }
+            switch (i) {
+                case 1: {
+                    final sa r2;
+                    (r2 = sa.r()).W((byte)(-87));
+                    r2.U();
+                    return;
+                }
+                case 2: {
+                    final Vector<li> vector;
+                    (vector = new Vector<li>()).addElement(new li(cx.BS, 6));
+                    vector.addElement(new li(cx.G5, 7));
+                    if (this.PE.size() > 0) {
+                        vector.addElement(new li(cx.dr, 8));
+                    }
+                    __.G().b(vector, 2);
+                    return;
+                }
+                case 3: {
+                    O();
+                    return;
+                }
+                case 4: {
+                    vo.J.x(cx.Br + ":", 100, 2);
+                    return;
+                }
+                case 5: {
+                    d9.d9_P().a();
+                    return;
+                }
+                case 6: {
+                    this.K_void();
+                    return;
+                }
+                case 7: {
+                    _o.u = true;
+                    if (this.f == null) {
+                        if (this.f == null) {
+                            ez.u();
+                            final sj v5;
+                            (v5 = sj.V()).W((byte)(-43));
+                            v5.U();
+                            vo.e();
                         }
-                     }
-                  } else if (this.P == 4) {
-                     if ((var5 = var16.E.indexOf(":")) != -1) {
-                        String var20 = var16.E.substring(0, var5);
-                        this.w(var20);
-                     }
-
-                     ++var1;
-                     if (var3 || var1 >= k9.z.size()) {
                         return;
-                     }
-                  } else {
-                     ++var1;
-                     if (var3 || var1 >= k9.z.size()) {
+                    }
+                    this.R_void();
+                    return;
+                }
+                case 8: {
+                    this.x();
+                    return;
+                }
+                case 11: {
+                    if (n == -1) {
+                        vo.I(cx.Bo);
                         return;
-                     }
-                  }
-               } else {
-                  ++var1;
-                  if (var3 || var1 >= k9.z.size()) {
-                     return;
-                  }
-               }
-               break;
-            }
-
-            m5 var6;
-            if ((var6 = (m5)this.PE.elementAt(var5)).H / 24 == this.S) {
-               if (var6.G / 24 == this.a) {
-                  var4 = var5;
-                  if (var3) {
-                     ++var5;
-                     if (!var3) {
+                    }
+                    this.A = n;
+                    i = 0;
+                    while (i < k9.z.size()) {
+                        if (((v4)k9.z.elementAt(i)).S == m6.f) {
+                            this.P6 = i;
+                            if (!b) {
+                                break;
+                            }
+                        }
+                        ++i;
+                        if (b) {
+                            break;
+                        }
+                    }
+                    super.X = null;
+                    super.J = null;
+                    this.m2(m6);
+                    this.P2 = new ta(this.S, this.a, m6.f);
+                    super.g = new li(cx.Jr, new tl(this, m6));
+                    return;
+                }
+                case 12: {
+                    if (n == -1) {
+                        vo.I(cx.Bo);
+                        return;
+                    }
+                    Label_0574: {
+                        if (m6.t == 0) {
+                            m6.t = (byte)b(30277, 6733930974755231329L);
+                            if (!b) {
+                                break Label_0574;
+                            }
+                        }
+                        m6.t = 0;
+                    }
+                    sj.V().N(m6.f, this.S, this.a, this.S, this.a, m6.t);
+                    return;
+                }
+                case 13: {
+                    if (n != -1) {
+                        final short f = m6.f;
+                        this.getClass();
+                        if (f != 69) {
+                            vo.U(cx.e, new em(m6));
+                            return;
+                        }
+                    }
+                    vo.I(cx.Bo);
+                    return;
+                }
+                case 14: {
+                    _z.C().h();
+                    vo.F(cx.Bb, 53);
+                    return;
+                }
+                case 15: {
+                    final q5[] array = new q5[3];
+                    j = 0;
+                    while (true) {
+                        while (j < 3) {
+                            final q5[] array2 = array;
+                            final int n2 = j;
+                            if (b) {
+                                array2[n2].F(true);
+                                final li li = new li(cx.J8, new c5(array));
+                                _z.C().h();
+                                _a.S().t(array, cx.dn, cx.f, li);
+                                vo.E = _a.S();
+                                _a.S().X = new li(cx.dp, 8);
+                                return;
+                            }
+                            array2[n2] = new q5();
+                            final boolean b2 = b;
+                            array[j].c(2);
+                            ++j;
+                            if (b2) {
+                                break;
+                            }
+                        }
                         continue;
-                     }
-                  }
-               } else {
-                  ++var5;
-                  if (!var3) {
-                     continue;
-                  }
-               }
-            } else {
-               ++var5;
-               if (!var3) {
-                  continue;
-               }
+                    }
+                }
+                case 16: {
+                    if (j < m9.K.size()) {
+                        sj.V().A(((m8)m9.K.elementAt(j)).Y);
+                        return;
+                    }
+                    break;
+                }
+                case 17: {
+                    i = 0;
+                    while (i < this.f.length) {
+                        Label_0931: {
+                            if (i == j) {
+                                if (this.m != -1) {
+                                    this.S = this.m;
+                                    this.a = this.I;
+                                    GameMidlet.a_m6.H = this.m * 24;
+                                    GameMidlet.a_m6.G = this.I * 24;
+                                    qq.W().X(GameMidlet.a_m6.H * _9.j, GameMidlet.a_m6.G * _9.j);
+                                }
+                                this.P6 = i;
+                                if (this.P6 < _o.O) {
+                                    this.G = 1;
+                                    if (!b) {
+                                        break Label_0931;
+                                    }
+                                }
+                                this.G = 0;
+                            }
+                        }
+                        ++i;
+                        if (b) {
+                            break;
+                        }
+                    }
+                    return;
+                }
+                case 18: {
+                    i = 0;
+                    continue;
+                }
+                case 20: {
+                    _o.s = false;
+                    _o.W = !_o.W;
+                    return;
+                }
+                case 21: {
+                    _o.W = false;
+                    _o.s = !_o.s;
+                }
             }
-         }
-
-         m5 var26 = null;
-         if (var4 != -1) {
-            var26 = (m5)this.PE.elementAt(var4);
-         }
-
-         switch (var1) {
-            case 1:
-               sa var35;
-               (var35 = sa.r()).W((byte)-87);
-               var35.U();
-               return;
-            case 2:
-               Vector var13;
-               (var13 = new Vector()).addElement(new li(cx.BS, 6));
-               var13.addElement(new li(cx.G5, 7));
-               if (this.PE.size() > 0) {
-                  var13.addElement(new li(cx.dr, 8));
-               }
-
-               __.G().b(var13, 2);
-               return;
-            case 3:
-               O();
-               return;
-            case 4:
-               vo.J.x(cx.Br + ":", 100, 2);
-               return;
-            case 5:
-               d9.d9_P().a();
-               return;
-            case 6:
-               this.K();
-               return;
-            case 7:
-               u = true;
-               if (this.f == null) {
-                  if (this.f == null) {
-                     ez.u();
-                     sj var12;
-                     (var12 = sj.V()).W((byte)-43);
-                     var12.U();
-                     vo.e();
-                  }
-
-                  return;
-               }
-
-               this.R();
-               return;
-            case 8:
-               this.x();
-               return;
-            case 11:
-               if (var4 == -1) {
-                  vo.I(cx.Bo);
-                  return;
-               }
-
-               this.A = var4;
-               var1 = 0;
-
-               while(var1 < k9.z.size()) {
-                  if (((v4)k9.z.elementAt(var1)).S == var26.f) {
-                     this.P6 = var1;
-                     if (!var3) {
-                        break;
-                     }
-                  }
-
-                  ++var1;
-                  if (var3) {
-                     break;
-                  }
-               }
-
-               super.X = null;
-               super.J = null;
-               this.m(var26);
-               this.P2 = new ta(this.S, this.a, var26.f);
-               super.g = new li(cx.Jr, new tl(this, var26));
-               return;
-            case 12:
-               if (var4 == -1) {
-                  vo.I(cx.Bo);
-                  return;
-               }
-
-               label133: {
-                  if (var26.t == 0) {
-                     var26.t = (byte)b(30277, 6733930974755231329L);
-                     if (!var3) {
-                        break label133;
-                     }
-                  }
-
-                  var26.t = 0;
-               }
-
-               sj.V().N(var26.f, this.S, this.a, this.S, this.a, var26.t);
-               return;
-            case 13:
-               if (var4 != -1) {
-                  var10000 = var26.f;
-                  this.getClass();
-                  if (var10000 != 69) {
-                     vo.U(cx.e, new em(var26));
-                     return;
-                  }
-               }
-
-               vo.I(cx.Bo);
-               return;
-            case 14:
-               _z.C().h();
-               vo.F(cx.Bb, 53);
-               return;
-            case 15:
-               q5[] var10 = new q5[3];
-               var2 = 0;
-
-               int var10001;
-               while(true) {
-                  if (var2 < 3) {
-                     var36 = var10;
-                     var10001 = var2;
-                     if (var3) {
-                        break;
-                     }
-
-                     var10[var2] = new q5();
-                     var10[var2].c(2);
-                     ++var2;
-                     if (!var3) {
-                        continue;
-                     }
-                  }
-
-                  var36 = var10;
-                  var10001 = 0;
-                  break;
-               }
-
-               var36[var10001].F(true);
-               li var15 = new li(cx.J8, new c5(var10));
-               _z.C().h();
-               _a.S().t(var10, cx.dn, cx.f, var15);
-               vo.E = _a.S();
-               _a.S().X = new li(cx.dp, 8);
-               return;
-            case 16:
-               if (var2 < m9.K.size()) {
-                  m8 var9 = (m8)m9.K.elementAt(var2);
-                  sj.V().A(var9.Y);
-                  return;
-               }
-            case 9:
-            case 10:
-            case 19:
-            default:
-               return;
-            case 17:
-               var1 = 0;
-
-               while(var1 < this.f.length) {
-                  if (var1 == var2) {
-                     label357: {
-                        if (this.m != -1) {
-                           this.S = this.m;
-                           this.a = this.I;
-                           GameMidlet.a_m6.H = this.m * 24;
-                           GameMidlet.a_m6.G = this.I * 24;
-                           qq.W().X(GameMidlet.a_m6.H * _9.j, GameMidlet.a_m6.G * _9.j);
-                        }
-
-                        this.P6 = var1;
-                        if (this.P6 < O) {
-                           this.G = 1;
-                           if (!var3) {
-                              break label357;
-                           }
-                        }
-
-                        this.G = 0;
-                     }
-                  }
-
-                  ++var1;
-                  if (var3) {
-                     break;
-                  }
-               }
-
-               return;
-            case 18:
-               var1 = 0;
-               if (var1 >= k9.z.size()) {
-                  return;
-               }
-               break label345;
-            case 20:
-               s = false;
-               W = !W;
-               return;
-            case 21:
-               W = false;
-               s = !s;
-               return;
-         }
-      }
-
-      while(true) {
-         while(var1 != var2) {
-            ++var1;
-            if (var3 || var1 >= k9.z.size()) {
-               return;
-            }
-         }
-
-         v4 var21;
-         if ((var21 = (v4)k9.z.elementAt(var1)).o != 0) {
-            if (this.P != 4) {
-               if (var21.o != 1) {
-                  if (var21.o != 2) {
-                     if (this.P == 4) {
-                        if ((var5 = var21.E.indexOf(":")) != -1) {
-                           String var22 = var21.E.substring(0, var5);
-                           this.w(var22);
-                        }
-
-                        ++var1;
-                        if (var3 || var1 >= k9.z.size()) {
-                           break;
-                        }
-                     } else {
-                        ++var1;
-                        if (var3 || var1 >= k9.z.size()) {
-                           break;
-                        }
-                     }
-                  } else {
-                     if ((var5 = var21.E.indexOf(":")) != -1) {
-                        String var23 = var21.E.substring(0, var5);
-                        this.w(var23);
-                     }
-
-                     ++var1;
-                     if (var3 || var1 >= k9.z.size()) {
-                        break;
-                     }
-                  }
-               } else {
-                  if ((var5 = var21.E.indexOf(":")) != -1) {
-                     String var24 = var21.E.substring(0, var5);
-                     this.w(var24);
-                  }
-
-                  ++var1;
-                  if (var3 || var1 >= k9.z.size()) {
-                     break;
-                  }
-               }
-            } else if (this.P == 4) {
-               if ((var5 = var21.E.indexOf(":")) != -1) {
-                  String var25 = var21.E.substring(0, var5);
-                  this.w(var25);
-               }
-
-               ++var1;
-               if (var3 || var1 >= k9.z.size()) {
-                  break;
-               }
-            } else {
-               ++var1;
-               if (var3 || var1 >= k9.z.size()) {
-                  break;
-               }
-            }
-         } else {
-            ++var1;
-            if (var3 || var1 >= k9.z.size()) {
-               break;
-            }
-         }
-      }
-
-   }
-
-   public final void J() {
+            break;
+        }
+    }
+    
+   public final void J_void() {
       this.Pw = null;
       this.Z = null;
       sr.S().B(21, 0);
@@ -1333,7 +1191,7 @@ public final class _o extends _j implements wz {
       Vector var8 = d9.d9_P().g(var1, GameMidlet.a_m6.Y, 3);
       var2 = d9.d9_P().g(var2, GameMidlet.a_m6.Y, 2);
       if (vo.GB != _k.c) {
-         d9.K(GameMidlet.a);
+         d9.K(GameMidlet.a_m6);
          _z.C().a7 = false;
          _z.C().Q(new String[]{cx.BA, cx.D}, new Vector[]{var8, var2}, (Vector)null);
          li var5 = d9.d9_P().y(var1, 1, 1, false);
@@ -1355,9 +1213,9 @@ public final class _o extends _j implements wz {
       if (!var1) {
          vo.I(var2);
       } else {
-         var1 = _z.aw;
+         int var1i = _z.aw;
          int var6 = _z.x;
-         if (var1 == 0) {
+         if (var1i == 0) {
             e var4 = (e)this.Z.elementAt(var6);
             this.Pw.addElement(var4);
             this.Z.removeElement(var4);
@@ -1384,13 +1242,13 @@ public final class _o extends _j implements wz {
       }
 
       _z.x = var2;
-      _z.C().R();
+      _z.C().R_void();
       vo.G0.G(_z.x);
    }
 
    public final void x(byte var1, String var2, String[] var3, short[] var4, short[] var5, String[] var6, String[] var7, int[] var8, short[] var9) {
       d9.d9_P();
-      d9.K(GameMidlet.a);
+      d9.K(GameMidlet.a_m6);
       Vector var10 = new Vector();
 
       for(int var11 = 0; var11 < var3.length; ++var11) {
@@ -1454,7 +1312,7 @@ public final class _o extends _j implements wz {
    }
 
    static void S(_o var0) {
-      var0.K();
+      var0.K_void();
    }
 
    static boolean i(_o var0, v4 var1) {
@@ -1502,7 +1360,7 @@ public final class _o extends _j implements wz {
       while(true) {
          int var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var19 = var6;
          var26 = var3++;
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1519,6 +1377,7 @@ public final class _o extends _j implements wz {
                      O = 0;
                      r = false;
                      u = false;
+                     break label44;
                   }
                   break;
                default:
@@ -1534,7 +1393,7 @@ public final class _o extends _j implements wz {
 
             var26 = var2;
             var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var19 = var6;
             var26 = var3++;
             var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1543,8 +1402,8 @@ public final class _o extends _j implements wz {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

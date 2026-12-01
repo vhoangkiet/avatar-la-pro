@@ -1,5 +1,7 @@
 package avatar;
 
+import java.io.IOException;
+
 final class w5 implements Runnable {
    private final w9 d;
    private static final String a;
@@ -65,7 +67,7 @@ final class w5 implements Runnable {
                                             ((w5)object).d.i = n4 / 1024 + "." + n4 % 1024 / 102 + a;
                                             if (!bl) continue;
                                         }
-                                        n5 = ((w5)object).d.W;
+                                        n5 = ((w5)object).d.W ? 1 : 0;
                                     }
                                     if (n5 == 0) break;
                                     for (n4 = 0; n4 < byArray.length; ++n4) {
@@ -143,7 +145,7 @@ final class w5 implements Runnable {
         }
     }
 
-   private void l(hj var1) {
+   private void l(hj var1) throws IOException {
       byte var2 = var1.A.readByte();
       this.d.V = new byte[var2];
 
@@ -158,8 +160,8 @@ final class w5 implements Runnable {
       this.d.W = true;
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

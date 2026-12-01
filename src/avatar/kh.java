@@ -177,6 +177,7 @@ public final class kh implements Runnable, CommandListener, hm {
 
    public final void commandAction(Command var1, Displayable var2) {
       if (var1 == this.T) {
+         int var7;
          try {
             if ((var7 = Integer.parseInt(this.D.getString().trim())) < 0) {
                var7 = 0;
@@ -263,9 +264,9 @@ public final class kh implements Runnable, CommandListener, hm {
       do {
          int var36 = var3;
          var3 += 8;
-         byte[] var7 = var5.substring(var36, var3).getBytes("ISO-8859-1");
+         byte[] var7b = var5.substring(var36, var3).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var36 = var4++;
-         long var59 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var1;
+         long var59 = (((long)var7b[0] & 255L) << 56 | ((long)var7b[1] & 255L) << 48 | ((long)var7b[2] & 255L) << 40 | ((long)var7b[3] & 255L) << 32 | ((long)var7b[4] & 255L) << 24 | ((long)var7b[5] & 255L) << 16 | ((long)var7b[6] & 255L) << 8 | (long)var7b[7] & 255L) ^ var1;
          boolean var51 = true;
          var0[var36] = var59;
       } while(var3 < var6);
@@ -318,7 +319,7 @@ public final class kh implements Runnable, CommandListener, hm {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

@@ -25,13 +25,13 @@ public final class e2 extends el implements tt {
       var0.C = (byte)var2;
       var0.m = var1.A.readByte();
       var0.T = var1.A.readBoolean();
-      var2 = var1.A.readBoolean();
+      boolean var5 = var1.A.readBoolean();
       int var3 = -1;
-      if (!var2 && var0.A) {
+      if (!var5 && var0.A) {
          var3 = 0;
       }
 
-      var0.A = (boolean)var2;
+      var0.A = var5;
       boolean var4;
       if (!(var4 = var1.A.readBoolean()) && var0.y) {
          var3 = 9 * _9.j;
@@ -52,10 +52,10 @@ public final class e2 extends el implements tt {
       var1.A.readByte();
       var0.I = var1.A.readByte();
       var0.R = var1.A.readBoolean();
-      var2 = var1.A.readBoolean();
+      boolean var5 = var1.A.readBoolean();
       boolean var4 = var1.A.readBoolean();
       int var3 = -1;
-      if (!var2 && var0.n[0]) {
+      if (!var5 && var0.n[0]) {
          var3 = 0;
       }
 
@@ -67,7 +67,7 @@ public final class e2 extends el implements tt {
          vo.y(0, var0.H, var0.G - var0.p, tn.M(0, var3, 9 * _9.j, 13 * _9.j, _6.G.D), -1);
       }
 
-      var0.n[0] = (boolean)var2;
+      var0.n[0] = var5;
       var0.n[1] = var4;
    }
 
@@ -157,8 +157,8 @@ public final class e2 extends el implements tt {
       _6.w().K(var1, var2, var3, var11, var13, var15, var16);
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

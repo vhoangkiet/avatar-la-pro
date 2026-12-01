@@ -1,6 +1,6 @@
 package avatar;
 
-public final class kd extends Exception {
+public final class kd extends RuntimeException {
    public kd(String var1) {
       super(var1);
    }

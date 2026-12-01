@@ -186,11 +186,11 @@ public final class _q extends _j implements wz {
          if (Ip != vo.GB) {
             m9.c(m9.K);
             x().P();
-            f = -1;
+            x().I = -1;
             this.H(1);
             this.H(2);
             vo.q.X(108);
-            m9.e(GameMidlet.a);
+            m9.e(GameMidlet.a_m6);
             _q var20 = x();
 
             try {
@@ -381,7 +381,6 @@ public final class _q extends _j implements wz {
             case 6:
                sa.r().J(this.P[this.IP].Y, this.Z[this.IR]);
                var1 = 8;
-               this = this;
                continue;
             case 7:
                Vector var2;
@@ -471,8 +470,8 @@ public final class _q extends _j implements wz {
 
       if (this.I0 || !this.IU) {
          for(int var4 = 0; var4 < m9.K.size(); ++var4) {
-            m8 var6;
-            if ((var6 = (m8)m9.K.elementAt(var4)).b == 9) {
+            m6 var6;
+            if ((var6 = (m6)m9.K.elementAt(var4)).b == 9) {
                var6 = var6;
                if (System.currentTimeMillis() / c(18566, 3076932741167768780L) - (long)var6.kU > (long)var6.kx) {
                   var6.kU = (int)(System.currentTimeMillis() / c(18566, 3076932741167768780L));
@@ -681,6 +680,7 @@ public final class _q extends _j implements wz {
             int var3 = 0;
 
             label82: {
+               _q var10;
                while(var3 < 6) {
                   var10 = this;
                   if (!var2) {
@@ -711,7 +711,7 @@ public final class _q extends _j implements wz {
                var10 = this;
             }
 
-            if (var10.Im && this.P != null) {
+            if (this.Im && this.P != null) {
                vo.S.R(var1, this.x, this.In + this.f / 2, this.I8 + 6 * _9.j, 2);
                k9.J(var1, this.IW, this.In + this.f / 2, this.I8 + 40 * _9.j, 3);
                var3 = this.I8 + 70 * _9.j;
@@ -810,8 +810,8 @@ public final class _q extends _j implements wz {
 
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {
@@ -839,7 +839,7 @@ public final class _q extends _j implements wz {
       while(true) {
          int var34 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var27 = var14;
          var34 = var11++;
          long var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -863,7 +863,7 @@ public final class _q extends _j implements wz {
                      do {
                         var34 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var34, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var34, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var34 = var3++;
                         var65 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         var54 = -1;
@@ -887,7 +887,7 @@ public final class _q extends _j implements wz {
 
             var34 = var10;
             var10 += 8;
-            var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var27 = var14;
             var34 = var11++;
             var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;

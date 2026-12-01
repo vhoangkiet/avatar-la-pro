@@ -114,7 +114,7 @@ public final class _k extends _j {
             sr.S().a(GameMidlet.a_m6.Y);
             return;
          case 5:
-            _c.R().A(false);
+            _c._c_R().A(false);
             return;
          case 6:
             this.Q = false;
@@ -142,19 +142,20 @@ public final class _k extends _j {
             d9.d9_P().d();
             return;
          case 13:
-            d9.c();
+            d9.c_void();
             return;
          case 14:
          default:
             return;
          case 15:
-            d9.d9_P().z(GameMidlet.a);
+            d9.d9_P().z(GameMidlet.a_m6);
             return;
          case 16:
             mh var20;
             if ((var20 = (mh)d9.I.elementAt(var2)).u == 1) {
                if (var20.T != 33 && var20.T != 34) {
                   int var18;
+                  sa var11;
                   label81: {
                      var11 = sa.r();
                      var18 = var20.T;
@@ -364,12 +365,12 @@ public final class _k extends _j {
    }
 
    public static void b() {
-      m6 var0 = GameMidlet.a;
+      m6 var0 = GameMidlet.a_m6;
       if (vo.GB != c) {
          _z.C().a7 = false;
-         _z.C().Q(new String[]{cx.Gm, cx.D}, new Vector[]{d9.d9_P().x(var0), d9.d9_P().g(GameMidlet.a, var0.Y, 1)}, (Vector)null);
+         _z.C().Q(new String[]{cx.Gm, cx.D}, new Vector[]{d9.d9_P().x(var0), d9.d9_P().g(GameMidlet.a_m6.kS, var0.Y, 1)}, (Vector)null);
          _z.C().U(d9.d9_P().y(var0.kS, 0, 0, false), 0);
-         _z.C().U(d9.d9_P().y(GameMidlet.a, 1, 0, true), 1);
+         _z.C().U(d9.d9_P().y(GameMidlet.a_vec, 1, 0, true), 1);
          if (vo.GB != _z.C()) {
             _z.C().P();
          }
@@ -563,7 +564,7 @@ public final class _k extends _j {
       do {
          var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var26 = var3++;
          long var51 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
          boolean var43 = true;

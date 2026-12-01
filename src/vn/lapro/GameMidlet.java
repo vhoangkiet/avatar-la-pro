@@ -53,7 +53,7 @@ public class GameMidlet extends MIDlet {
                      continue;
                   }
                } catch (Exception exception) {
-                  throw a(exception);
+                  throw new RuntimeException(exception);
                }
                _9.S(new _9[4]);
                break;
@@ -70,7 +70,7 @@ public class GameMidlet extends MIDlet {
             k9.o();
          }
       } catch (Exception exception) {
-         throw a(exception);
+         throw new RuntimeException(exception);
       }
 
       stringArray = d;
@@ -92,7 +92,7 @@ public class GameMidlet extends MIDlet {
                   }
                   break label19;
                } catch (Exception exception) {
-                  throw a(exception);
+                  throw new RuntimeException(exception);
                }
             }
             object2 = sb2;
@@ -105,7 +105,7 @@ public class GameMidlet extends MIDlet {
       a_vo.J();
       a_m6 = new m6();
       a_cv = new cv();
-      _0.c().P();
+      _0._0_c().P();
       a_vo.sizeChanged(0, 0);
       a_vo.f();
       Display.getDisplay(this).setCurrent((Displayable)a_vo);
@@ -117,7 +117,7 @@ public class GameMidlet extends MIDlet {
             k9.T();
          }
       } catch (Exception exception) {
-         throw a(exception);
+         throw new RuntimeException(exception);
       }
    }
 
@@ -168,8 +168,8 @@ public class GameMidlet extends MIDlet {
                   }
 
                   var1.write(var2);
-               } catch (IOException var4) {
-                  throw a((Exception)var4);
+               } catch (Exception var4) {
+                  throw new RuntimeException(var4);
                }
             }
 

@@ -77,7 +77,7 @@ public final class _w extends _j {
          (vo.Gx = new d4()).m();
          super.X = null;
       } else if (_j.D > 0 && f == 1) {
-         _f.l().x(vo.GB);
+         _f._f_l().x(vo.GB);
       }
 
       if (vo.GL == 0) {
@@ -92,7 +92,7 @@ public final class _w extends _j {
    public _w() {
       String[] var1 = a;
       cs.F(var1[11]);
-      this.wt = t.j(var1[2], 13 * _9.j, 11 * _9.j);
+      this.wt = avatar.t.j(var1[2], 13 * _9.j, 11 * _9.j);
       cs.V();
       cs.F(var1[0]);
       m = cs.r(var1[7]);
@@ -139,7 +139,7 @@ public final class _w extends _j {
    public final void j(int var1, int var2) {
       switch (var1) {
          case 1:
-            _v.i().P();
+            _v.i_v().P();
             return;
          case 2:
             sa.r().W((byte)6, "");
@@ -636,7 +636,7 @@ public final class _w extends _j {
       do {
          int var26 = var4;
          var4 += 8;
-         byte[] var9 = var6.substring(var26, var4).getBytes("ISO-8859-1");
+         byte[] var9 = var6.substring(var26, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var26 = var5++;
          long var51 = (((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L) ^ var2;
          boolean var43 = true;

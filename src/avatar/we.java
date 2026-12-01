@@ -60,7 +60,7 @@ public final class we implements hm {
       a = var9;
       long var2 = 7493295241675098732L;
       long var18 = 2430770466146438040L ^ var2;
-      var14 = true;
+      var14 = -1;
       long var0 = var18;
       K = 0;
       Q = false;

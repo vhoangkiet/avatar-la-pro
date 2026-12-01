@@ -26,7 +26,7 @@ public final class kj {
 
          Vector var3 = new Vector();
          if (d9.T5) {
-            _v.i().E(_v.i().r / 10);
+            _v.i_v().E(_v.i_v().r / 10);
             var4.l();
             return;
          }
@@ -51,7 +51,7 @@ public final class kj {
       byte var10000;
       while(true) {
          if (var3 < this.A.size()) {
-            var10000 = ((String)this.A.elementAt(var3)).equals(var1);
+            var10000 = (byte)(((String)this.A.elementAt(var3)).equals(var1) ? 1 : 0);
             if (var2) {
                break;
             }
@@ -102,7 +102,7 @@ public final class kj {
             if (this.j.getState() != 400) {
                break label23;
             }
-         } catch (MediaException var3) {
+         } catch (RuntimeException var3) {
             throw a(var3);
          }
 
@@ -142,7 +142,7 @@ public final class kj {
             if (this.j == null || this.j.getState() == 0) {
                break label34;
             }
-         } catch (MediaException var6) {
+         } catch (RuntimeException var6) {
             throw a(var6);
          }
 
@@ -184,7 +184,7 @@ public final class kj {
       f = new kj();
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

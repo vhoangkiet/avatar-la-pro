@@ -3,6 +3,7 @@ package avatar;
 import vn.lapro.GameMidlet;
 
 import javax.microedition.lcdui.Graphics;
+import java.util.Vector;
 
 public final class tr {
    public static boolean E;
@@ -14,7 +15,7 @@ public final class tr {
    private static final Long[] c;
 
    public static void e(Graphics var0) {
-      if (vo.Z() && !(vo.GB instanceof _s) || vo.GB == _u.G || vo.GB == _h.W()) {
+      if (vo.Z_bool() && !(vo.GB instanceof _s) || vo.GB == _u.G || vo.GB == _h.W()) {
          G(var0);
       }
 
@@ -85,7 +86,7 @@ public final class tr {
                                             break block59;
                                         }
                                         vector.addElement(a[5] + _6.S() + "/" + eu.v().u());
-                                        vector.addElement(a[2] + _6.t() + "/" + eu.v().n());
+                                        vector.addElement(a[2] + _6.t_int() + "/" + eu.v().n());
                                     }
                                     catch (kd kd6) {
                                         throw tr.a(kd6);
@@ -285,7 +286,7 @@ public final class tr {
       while(true) {
          int var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var19 = var6;
          var26 = var3++;
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -316,7 +317,7 @@ public final class tr {
 
             var26 = var2;
             var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var19 = var6;
             var26 = var3++;
             var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

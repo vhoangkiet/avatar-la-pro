@@ -34,7 +34,7 @@ public class m1 {
 
                if (var10000 != var3) {
                   String[] var5 = a;
-                  throw new sf(var5[1]);
+                  throw new RuntimeException(new sf(var5[1]));
                }
 
                ++var4;
@@ -49,7 +49,7 @@ public class m1 {
 
          return var10000;
       } else {
-         throw new sf(a[0]);
+         throw new RuntimeException(new sf(a[0]));
       }
    }
 

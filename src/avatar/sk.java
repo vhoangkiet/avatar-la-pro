@@ -35,7 +35,7 @@ final class sk extends Thread {
                 }
                 break block6;
             }
-            GameMidlet.a_midlet.var_java_lang_Thread_a = null;
+            GameMidlet.a_midlet.a_thread = null;
             vo.d.removeAllElements();
             vo.p();
         }
@@ -46,7 +46,7 @@ final class sk extends Thread {
    }
 
    static {
-      int var12 = 0;
+      boolean var12 = false;
 
       String[] var7 = new String[]{
          " giây", // [0]

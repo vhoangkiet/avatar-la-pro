@@ -1,5 +1,7 @@
 package avatar;
 
+import java.io.UnsupportedEncodingException;
+
 import javax.microedition.lcdui.Image;
 
 import java.util.Vector;
@@ -100,7 +102,7 @@ public final class m6 extends m8 {
    public final void g(int var1) {
       this.kQ[0] = var1;
       this.F = vo.b(this.kQ[0]) + cx.Jd;
-      if (this == GameMidlet.a) {
+      if (this == GameMidlet.a_m6) {
          c4.T(var1);
       }
 
@@ -133,21 +135,21 @@ public final class m6 extends m8 {
 
          for(int var4 = 0; var4 < var2; ++var4) {
             wn var5;
-            if ((var5 = k9.J(((e)this.kS.elementAt(var4)).X)) != null && (super.w != 14 || var5.A == 30 || var5.A == 40 || var5.A == 50)) {
+            if ((var5 = avatar.k9.J(((e)this.kS.elementAt(var4)).X)) != null && (super.w != 14 || var5.A == 30 || var5.A == 40 || var5.A == 50)) {
                if (var5.A == 40) {
                   if (this.ks != 4) {
-                     var5 = k9.J(this.ks);
+                     var5 = avatar.k9.J(this.ks);
                   } else if ((this.ks == 4 || this.ks == 6) && this.X < 1 + this.n) {
                      var3 = true;
                   }
                }
 
-               if (m9.r != 24 && m9.r != 53 || k9.Y(var5.A) || var5.A == 52) {
+               if (m9.r != 24 && m9.r != 53 || avatar.k9.Y(var5.A) || var5.A == 52) {
                   var5.s(var1, super.a, super.H * mb.P, (super.G + super.W + this.k0 + super.t) * mb.P, super.r);
                   if (var3) {
                      var3 = false;
-                     var5 = k9.J((short)606);
-                     if (m9.r != 24 && m9.r != 53 || k9.Y(var5.A) || var5.A == 52) {
+                     var5 = avatar.k9.J((short)606);
+                     if (m9.r != 24 && m9.r != 53 || avatar.k9.Y(var5.A) || var5.A == 52) {
                         var5.s(var1, super.a, super.H * mb.P, (super.G + super.W + this.k0 + super.t) * mb.P, super.r);
                      }
                   }
@@ -155,7 +157,7 @@ public final class m6 extends m8 {
             }
          }
 
-         if ((_v.i().O[0] == 0 || this == m9.u) && m9.r != 24) {
+         if ((_v.i_v().O[0] == 0 || this == m9.u) && m9.r != 24) {
             this.d(var1, super.H * mb.P, (super.G + super.t) * mb.P - _9.N);
          }
 
@@ -184,9 +186,9 @@ public final class m6 extends m8 {
 
          for(int var6 = 0; var6 < var5; ++var6) {
             wn var7;
-            if ((var7 = k9.J(((e)this.kS.elementAt(var6)).X)) != null) {
+            if ((var7 = avatar.k9.J(((e)this.kS.elementAt(var6)).X)) != null) {
                if (var7.A == 40 && this.ks != 4) {
-                  var7 = k9.J(this.ks);
+                  var7 = avatar.k9.J(this.ks);
                }
 
                var7.s(var1, super.a, var2, var3, super.r);
@@ -206,12 +208,12 @@ public final class m6 extends m8 {
       var3 = var3 - super.p * mb.P + (super.W + this.k0) * mb.P;
       if (this.s != -1) {
          var4 = 7;
-         k9.J(var1, this.s, var2 + z[super.r] * mb.P - this.kw / 2, var3 + _9.N / 2, 3);
+         avatar.k9.J(var1, this.s, var2 + z[super.r] * mb.P - this.kw / 2, var3 + _9.N / 2, 3);
       }
 
       var2 += (z[super.r] + var4) * mb.P;
       if (this.k4 != -1) {
-         k9.J(var1, this.k4, var2 + this.kw / 2 + 6 * mb.P, var3 + _9.N / 2, 3);
+         avatar.k9.J(var1, this.k4, var2 + this.kw / 2 + 6 * mb.P, var3 + _9.N / 2, 3);
       }
 
       if (this.kl != -1) {
@@ -319,7 +321,7 @@ public final class m6 extends m8 {
             this.y = -1;
             this.k8 = false;
             this.M = 0;
-            if (this == GameMidlet.a) {
+            if (this == GameMidlet.a_m6) {
                m9.B = -1;
             }
          } else {
@@ -332,7 +334,7 @@ public final class m6 extends m8 {
                this.y = 0;
             }
 
-            if (this != GameMidlet.a) {
+            if (this != GameMidlet.a_m6) {
                super.w = 1;
                this.a(var4, var6);
             } else if (!this.z(var4 - super.H, var6 - super.G) && !this.j(var4 - super.H, var6 - super.G)) {
@@ -421,7 +423,7 @@ public final class m6 extends m8 {
          }
       }
 
-      if ((this != GameMidlet.a || this.M != 0 || vo.GB == _u.G) && super.w != 10) {
+      if ((this != GameMidlet.a_m6 || this.M != 0 || vo.GB == _u.G) && super.w != 10) {
          label361: {
             if (tn.W(super.H, super.G + super.t, super.V, super.h) <= super.O) {
                if (super.D && this.kh == 0) {
@@ -586,7 +588,7 @@ public final class m6 extends m8 {
                            break;
                         case 9:
                            label242: {
-                              if (this == GameMidlet.a) {
+                              if (this == GameMidlet.a_m6) {
                                  d9.x((byte)9);
                                  if (!var1) {
                                     break label242;
@@ -990,14 +992,15 @@ public final class m6 extends m8 {
    }
 
    private boolean z(int var1, int var2) {
-      if (this != GameMidlet.a) {
+      if (this != GameMidlet.a_m6) {
          return false;
       } else if (super.w != -1 && vo.Gs == null) {
-         if ((var1 = vo.q.H(super.H + var1, super.G + var2)) && super.w == 1) {
+         boolean var3 = vo.q.H(super.H + var1, super.G + var2);
+         if (var3 && super.w == 1) {
             super.w = 0;
          }
 
-         return (boolean)var1;
+         return var3;
       } else {
          return false;
       }
@@ -1068,13 +1071,13 @@ public final class m6 extends m8 {
       try {
          for(int var1 = 0; var1 < this.kS.size() - 1; ++var1) {
             e var2;
-            if (k9.J((var2 = (e)this.kS.elementAt(var1)).X) != null) {
+            if (avatar.k9.J((var2 = (e)this.kS.elementAt(var1)).X) != null) {
                for(int var3 = var1 + 1; var3 < this.kS.size(); ++var3) {
                   e var4;
                   e var10000 = var4 = (e)this.kS.elementAt(var3);
 
                   try {
-                     if (k9.J(var10000.X).n == -1) {
+                     if (avatar.k9.J(var10000.X).n == -1) {
                         this.kJ = true;
                      }
                   } catch (Exception var5) {
@@ -1082,7 +1085,7 @@ public final class m6 extends m8 {
                   }
 
                   try {
-                     if (k9.J(var4.X) == null || k9.J(var2.X).A <= k9.J(var4.X).A) {
+                     if (avatar.k9.J(var4.X) == null || avatar.k9.J(var2.X).A <= avatar.k9.J(var4.X).A) {
                         continue;
                      }
                   } catch (Exception var6) {
@@ -1104,7 +1107,7 @@ public final class m6 extends m8 {
    public final void x(int var1, int var2) {
       for(int var3 = 0; var3 < this.kS.size() - 1; ++var3) {
          e var4;
-         wn var5 = k9.J((var4 = (e)this.kS.elementAt(var3)).X);
+         wn var5 = avatar.k9.J((var4 = (e)this.kS.elementAt(var3)).X);
          if (var2 == var5.A) {
             this.kS.removeElement(var4);
             break;
@@ -1120,9 +1123,9 @@ public final class m6 extends m8 {
 
    public final void H(e var1) {
       wn var2;
-      if ((var2 = k9.J(var1.X)) != null && var2.Y != -2) {
+      if ((var2 = avatar.k9.J(var1.X)) != null && var2.Y != -2) {
          e var3;
-         if ((var3 = k9.g(var2.A, this.kS)) != null) {
+         if ((var3 = avatar.k9.g(var2.A, this.kS)) != null) {
             this.kS.removeElement(var3);
          }
 
@@ -1134,7 +1137,7 @@ public final class m6 extends m8 {
    public final void p() {
       for(int var1 = 0; var1 < this.kS.size(); ++var1) {
          e var2;
-         if (k9.J((var2 = (e)this.kS.elementAt(var1)).X).A == -1) {
+         if (avatar.k9.J((var2 = (e)this.kS.elementAt(var1)).X).A == -1) {
             this.kS.removeElement(var2);
             this.kL = var2.X;
          }
@@ -1168,7 +1171,7 @@ public final class m6 extends m8 {
       this.y = 0;
       this.k8 = false;
       this.M = 0;
-      if (this == GameMidlet.a) {
+      if (this == GameMidlet.a_m6) {
          m9.B = -1;
       } else {
          this.x = null;
@@ -1190,14 +1193,14 @@ public final class m6 extends m8 {
          var1 = m9.A[this.x.X / var2 * m9.h + this.x.e / var2];
       }
 
-      if (this != GameMidlet.a || var1 == 80 || m9.r == 24 || m9.u(var1) || m9.w(var1)) {
+      if (this != GameMidlet.a_m6 || var1 == 80 || m9.r == 24 || m9.u(var1) || m9.w(var1)) {
          this.x.A = 0;
          if (this.M == 0 || this.M == -5) {
             this.M = b(32262, 522050678822090353L);
             this.k_ = -1;
             super.V = super.H;
             super.h = super.G;
-            if (this == GameMidlet.a) {
+            if (this == GameMidlet.a_m6) {
                if (super.H > this.x.e / _9.j) {
                   m9.B = b(1699, 1524990115800796874L);
                } else {
@@ -1285,7 +1288,7 @@ public final class m6 extends m8 {
          --var5.y;
          if (!var10) {
             this.y = 0;
-            if (this == GameMidlet.a) {
+            if (this == GameMidlet.a_m6) {
                m9.B = -1;
             }
          }
@@ -1314,7 +1317,7 @@ public final class m6 extends m8 {
          this.kQ[0] = var1;
       }
 
-      if (this == GameMidlet.a) {
+      if (this == GameMidlet.a_m6) {
          c4.T(var1);
       }
 
@@ -1360,7 +1363,7 @@ public final class m6 extends m8 {
       while(true) {
          int var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var19 = var6;
          var26 = var3++;
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1376,6 +1379,7 @@ public final class m6 extends m8 {
                      eb = new Integer[25];
                      K = new byte[][]{{0, 0, 0, 0, 0, 1, 1, 1, 1, 1}, {0, 0, 0, 0, 0, 2, 2, 2, 2, 2}, {3, 3, 3, 3, 3, 3, 3, 3, 3, 3}, {4, 4, 4, 4, 4, 4, 4, 4, 4, 4}, {5, 5, 5, 5, 5, 5, 5, 5, 5, 5}, {6, 6, 6, 6, 6, 6, 6, 6, 6, 6}, {7, 7, 7, 7, 7, 7, 7, 7, 7, 7}, {8, 8, 8, 8, 8, 8, 8, 8, 8, 8}, {9, 9, 9, 9, 9, 9, 9, 9, 9, 9}, {10, 10, 10, 10, 10, 10, 10, 10, 10, 10}, {11, 11, 11, 11, 11, 11, 11, 11, 11, 11}, {12, 12, 12, 12, 12, 12, 12, 12, 12, 12}, {13, 13, 13, 13, 13, 13, 13, 13, -2, 13}, {14, 14, 14, 14, 14, 14, 14, 14, 14, 14}, {0, 0, 0, 0, 0, 1, 1, 1, 1, 1}};
                      z = new byte[]{-3, 0, 1};
+                     break label44;
                   }
                   break;
                default:
@@ -1391,7 +1395,7 @@ public final class m6 extends m8 {
 
             var26 = var2;
             var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var19 = var6;
             var26 = var3++;
             var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1400,8 +1404,8 @@ public final class m6 extends m8 {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

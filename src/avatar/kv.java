@@ -175,6 +175,7 @@ public final class kv implements mr {
 
                var7 = var8 + 1;
 
+               int var12;
                label57: {
                   while(var7 != var5 - 1) {
                      var12 = var1.charAt(var7);
@@ -282,7 +283,7 @@ public final class kv implements mr {
       o = var11;
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

@@ -42,7 +42,7 @@ public final class s4 extends el implements tt {
       z = new s4();
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

@@ -76,7 +76,8 @@ public final class _s extends _j {
       ++oW;
    }
 
-    public static boolean q(String object) {
+    public static boolean q(String text) {
+      Object object;
         boolean bl;
         boolean bl2;
         String string;
@@ -170,8 +171,8 @@ public final class _s extends _j {
         try {
             Q = bl;
             if (bl) {
-                oE = (int)object[0];
-                G = (int)object[1];
+                oE = (int)((int[])object)[0];
+                G = (int)((int[])object)[1];
             }
         }
         catch (NumberFormatException numberFormatException) {
@@ -179,8 +180,8 @@ public final class _s extends _j {
         }
         try {
             if (c) {
-                s = (long)object2[0];
-                oe = (long)object2[1];
+                s = ((long[])object2)[0];
+                oe = ((long[])object2)[1];
             }
         }
         catch (NumberFormatException numberFormatException) {
@@ -232,7 +233,7 @@ public final class _s extends _j {
                                                             }
                                                             try {
                                                                 try {
-                                                                    _s4.a = bl4;
+                                                                    this.a = bl4;
                                                                     this.w = oo;
                                                                     _s3 = this;
                                                                     if (!d || !c) break block46;
@@ -259,15 +260,15 @@ public final class _s extends _j {
                                                         catch (NumberFormatException numberFormatException) {
                                                             throw _s.a(numberFormatException);
                                                         }
-                                                        _s5.ox = n4;
+                                                        this.ox = n4;
                                                         stringArray = cb;
-                                                        this.o = stringArray[28] + _s.d(s) + stringArray[13] + this.ox + stringArray[21];
-                                                        this.u = stringArray[40] + _s.d(oe) + stringArray[11] + (100 - this.ox) + stringArray[34];
+                                                        this.o = stringArray[28] + _s.d_str(s) + stringArray[13] + this.ox + stringArray[21];
+                                                        this.u = stringArray[40] + _s.d_str(oe) + stringArray[11] + (100 - this.ox) + stringArray[34];
                                                     }
                                                     try {
                                                         this.oa = Q;
                                                         if (this.oa) {
-                                                            this.oV = cb[45] + t8.f(oE) + " " + _s.d(G);
+                                                            this.oV = cb[45] + t8.f(oE) + " " + _s.d_str(G);
                                                         }
                                                     }
                                                     catch (NumberFormatException numberFormatException) {
@@ -293,7 +294,7 @@ public final class _s extends _j {
                                             }
                                             try {
                                                 try {
-                                                    _s6.l = bl2;
+                                                    this.l = bl2;
                                                     if (!this.l) break block50;
                                                     if (((int[])object).length <= 10) break block51;
                                                 }
@@ -316,7 +317,7 @@ public final class _s extends _j {
                                         try {
                                             _s2 = this;
                                             if (!bl) {
-                                                _s2.P[i2] = object[n5 + i2];
+                                                this.P[i2] = ((int[])object)[n5 + i2];
                                                 if (!bl) continue;
                                                 break;
                                             }
@@ -326,7 +327,7 @@ public final class _s extends _j {
                                             throw _s.a(numberFormatException);
                                         }
                                     }
-                                    nArray = t8.Y(object, ((int[])object).length);
+                                    nArray = t8.Y((int[])object, ((int[])object).length);
                                     object = nArray;
                                     try {
                                         if (nArray != null) break block54;
@@ -344,26 +345,26 @@ public final class _s extends _j {
                                             try {
                                                 block56: {
                                                     try {
-                                                        if (object[0] != 1) break block56;
-                                                        stringBuffer.append(cb[8]).append(object[3]);
+                                                        if (((int[])object)[0] != 1) break block56;
+                                                        stringBuffer.append(cb[8]).append(((int[])object)[3]);
                                                         if (!bl) break block57;
                                                     }
                                                     catch (NumberFormatException numberFormatException) {
                                                         throw _s.a(numberFormatException);
                                                     }
                                                 }
-                                                if (object[0] == 2) break block58;
+                                                if (((int[])object)[0] == 2) break block58;
                                             }
                                             catch (NumberFormatException numberFormatException) {
                                                 throw _s.a(numberFormatException);
                                             }
-                                            if (object[0] != 3) break block57;
+                                            if (((int[])object)[0] != 3) break block57;
                                         }
                                         catch (NumberFormatException numberFormatException) {
                                             throw _s.a(numberFormatException);
                                         }
                                     }
-                                    stringBuffer.append(object[1]).append('-').append(object[2]);
+                                    stringBuffer.append(((int[])object)[1]).append('-').append(((int[])object)[2]);
                                 }
                                 catch (NumberFormatException numberFormatException) {
                                     throw _s.a(numberFormatException);
@@ -409,7 +410,7 @@ public final class _s extends _j {
                     }
                 }
                 stringArray = cb;
-                _s2.x = stringArray[16];
+                this.x = stringArray[16];
             }
             this.L();
             string = this.oc;
@@ -425,7 +426,7 @@ public final class _s extends _j {
                 string = string.substring(0, string.length() - 1);
                 if (!bl) continue;
             }
-            n2 = string.equals(this.oc);
+            n2 = string.equals(this.oc) ? 1 : 0;
         }
         if (n2 == 0) {
             string = string + cb[22];
@@ -505,7 +506,7 @@ public final class _s extends _j {
             throw _s.a(numberFormatException);
         }
         try {
-            _s2.oj = n3 + n2;
+            this.oj = n3 + n2;
             if (!d) {
                 this.oj = 4 + n12 * 2 + 4;
             }
@@ -541,7 +542,7 @@ public final class _s extends _j {
         }
     }
 
-    public final void void_i() {
+    public final void i() {
         block23: {
             int n2;
             block22: {
@@ -619,7 +620,7 @@ public final class _s extends _j {
         }
     }
 
-    public final void void_l() {
+    public final void l() {
         block12: {
             int n2;
             block11: {
@@ -729,8 +730,8 @@ public final class _s extends _j {
                 stringArray = cb;
                 string2 = stringArray[31];
             }
-            li3(string2, 2);
-            _s2.g = li2;
+            li2 = new li(string2, 2);
+            this.g = li2;
             if (d5.t) {
                 stringArray = cb;
                 string = stringArray[18];
@@ -863,9 +864,7 @@ public final class _s extends _j {
                   }
                   break label59;
                } catch (NumberFormatException var9) {
-                  var15 = var9;
-                  boolean var10001 = false;
-                  throw a(var15);
+                  throw a(var9);
                }
             }
 
@@ -876,9 +875,7 @@ public final class _s extends _j {
          try {
             ++var2;
          } catch (NumberFormatException var8) {
-            var15 = var8;
-            boolean var16 = false;
-            throw a(var15);
+            throw a(var8);
          }
       }
 
@@ -983,7 +980,7 @@ public final class _s extends _j {
         }
     }
 
-    private static String d(long l10) {
+    private static String d_str(long l10) {
         String string = String.valueOf(l10);
         StringBuffer stringBuffer = new StringBuffer();
         int n2 = string.length();
@@ -1070,10 +1067,10 @@ public final class _s extends _j {
       while(true) {
          int var34 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+         byte[] var15b = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var27 = var14;
          var34 = var11++;
-         long var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
+         long var46 = ((long)var15b[0] & 255L) << 56 | ((long)var15b[1] & 255L) << 48 | ((long)var15b[2] & 255L) << 40 | ((long)var15b[3] & 255L) << 32 | ((long)var15b[4] & 255L) << 24 | ((long)var15b[5] & 255L) << 16 | ((long)var15b[6] & 255L) << 8 | (long)var15b[7] & 255L;
          byte var54 = -1;
 
          while(true) {
@@ -1094,7 +1091,7 @@ public final class _s extends _j {
                      do {
                         var34 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var34, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var34, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var34 = var3++;
                         var65 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         var54 = -1;
@@ -1120,10 +1117,10 @@ public final class _s extends _j {
 
             var34 = var10;
             var10 += 8;
-            var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+            var15b = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var27 = var14;
             var34 = var11++;
-            var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
+            var46 = ((long)var15b[0] & 255L) << 56 | ((long)var15b[1] & 255L) << 48 | ((long)var15b[2] & 255L) << 40 | ((long)var15b[3] & 255L) << 32 | ((long)var15b[4] & 255L) << 24 | ((long)var15b[5] & 255L) << 16 | ((long)var15b[6] & 255L) << 8 | (long)var15b[7] & 255L;
             var54 = 0;
          }
       }

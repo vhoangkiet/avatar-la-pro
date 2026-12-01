@@ -12,9 +12,9 @@ public final class ea {
 
    public final void G(Graphics var1, int var2, int var3, int var4) {
       hr var9 = this.u[this.N[var4]];
-      int var10000 = _j.c();
+      int var10000;
       int var6 = 0;
-      boolean var5 = (boolean)var10000;
+      boolean var5 = _j.c();
 
       do {
          var10000 = var6;

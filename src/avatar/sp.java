@@ -18,7 +18,7 @@ public final class sp extends sz {
       return 16;
    }
 
-   protected final void I(byte[] var1, int var2) {
+   public final void I(byte[] var1, int var2) {
       this.R[this.Z++] = var1[var2] & 255 | (var1[var2 + 1] & 255) << 8 | (var1[var2 + 2] & 255) << 16 | (var1[var2 + 3] & 255) << 24;
       if (this.Z == 16) {
          this.y();
@@ -26,7 +26,7 @@ public final class sp extends sz {
 
    }
 
-   protected final void x(long var1) {
+   public final void x(long var1) {
       if (this.Z > 14) {
          this.y();
       }
@@ -89,7 +89,7 @@ public final class sp extends sz {
       return var1 ^ (var0 | ~var2);
    }
 
-   protected final void y() {
+   public final void y() {
       int var2 = this.f;
       int var3 = this.E;
       int var4 = this.M;
@@ -190,7 +190,7 @@ public final class sp extends sz {
       while(true) {
          int var10001 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var6;
          var10001 = var3++;
          long var10002 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -219,7 +219,7 @@ public final class sp extends sz {
 
             var10001 = var2;
             var2 += 8;
-            var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var6;
             var10001 = var3++;
             var10002 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

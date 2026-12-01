@@ -10,9 +10,9 @@ final class cg implements Runnable {
 
    public final void run() {
       byte var2 = 0;
-      int var10000 = _j.c();
+      int var10000;
       int var3 = 0;
-      boolean var1 = (boolean)var10000;
+      boolean var1 = _j.c();
 
       while(true) {
          if (var3 < _6._h.size()) {

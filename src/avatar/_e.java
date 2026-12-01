@@ -178,7 +178,7 @@ public final class _e extends _u {
       switch (var1) {
          case 30:
             _e var3 = this;
-            this.o();
+            this.o2();
             this.W();
 
             for(int var8 = 0; var8 < var3.sq.length; ++var8) {
@@ -239,9 +239,9 @@ public final class _e extends _u {
                      }
                   }
 
-                  var3.e();
+                  var3.e2();
                   _u.b();
-                  sx.D().V(var3.sq, (byte)var9);
+                  avatar.sx.D().V(var3.sq, (byte)var9);
                }
             }
             break;
@@ -250,7 +250,7 @@ public final class _e extends _u {
             break;
          case 32:
             _e var5 = this;
-            this.o();
+            this.o2();
             if (GameMidlet.a_m6.Y != super.f) {
                vo.I(cx.GM);
             } else {
@@ -267,9 +267,9 @@ public final class _e extends _u {
                   }
                }
 
-               var5.e();
+               var5.e2();
                _u.b();
-               sx.D().Q(var5.sp);
+               avatar.sx.D().Q(var5.sp);
             }
       }
 
@@ -294,7 +294,7 @@ public final class _e extends _u {
       super.J = null;
    }
 
-   private void e() {
+   private void e2() {
       super.g = null;
       super.J = null;
    }
@@ -337,7 +337,7 @@ public final class _e extends _u {
       this.sp[var1] = new di((byte)-1, true);
    }
 
-   private void o() {
+   private void o2() {
       if (this.sA && this.sg == 2) {
          this.sg = 0;
          this.sA = false;
@@ -463,7 +463,7 @@ public final class _e extends _u {
 
             if (vo.G8) {
                if (this.sb.D != -1) {
-                  this.o();
+                  this.o2();
                } else if (tn.h(var1) <= 10 && tn.h(var12) <= 10) {
                   if (this.sF == 1) {
                      this.sF = c(26622, 6576798362180146887L);
@@ -645,8 +645,8 @@ public final class _e extends _u {
                         var20[5] = var2;
                         D(var20);
                         if (E(var20) || c(var20)) {
-                           var7.o();
-                           sx.D().P(var20);
+                           var7.o2();
+                           avatar.sx.D().P(var20);
                            break;
                         }
 
@@ -682,7 +682,7 @@ public final class _e extends _u {
          if ((long)_u.QL - _u.W < 0L) {
             if (super.g == this.su && super.J == this.ss) {
                this.y();
-               this.e();
+               this.e2();
             } else if (super.g != _u.QP) {
                if (super.g == this.sy) {
                   this.W();
@@ -699,7 +699,7 @@ public final class _e extends _u {
                }
 
                var7.W();
-               sx.D().c(var7.sp[var2].D);
+               avatar.sx.D().c(var7.sp[var2].D);
             }
          }
       }
@@ -828,7 +828,7 @@ public final class _e extends _u {
                   break;
                }
 
-               if (var8.H(var8.sp[var1].q)) {
+               if (var8.H2(var8.sp[var1].q)) {
                   var9 = var1;
                   break;
                }
@@ -858,7 +858,7 @@ public final class _e extends _u {
    }
 
    private void H(di var1, int var2) {
-      this.o();
+      this.o2();
       this.sd = true;
       int[] var3 = new int[5];
 
@@ -947,11 +947,11 @@ public final class _e extends _u {
       }
 
       D(var3);
-      sx.D().M(var3, var2);
+      avatar.sx.D().M(var3, var2);
    }
 
    public final void c(byte var1) {
-      this.o();
+      this.o2();
       this.sd = false;
       if (var1 == 0) {
          if (this.s9 == -1) {
@@ -1147,7 +1147,7 @@ public final class _e extends _u {
       _e var1 = this;
 
       label147:
-      for(int var2 = 0; var2 < 8 && !var1.H(var1.sp[var2].q); ++var2) {
+      for(int var2 = 0; var2 < 8 && !var1.H2(var1.sp[var2].q); ++var2) {
          int[] var3 = new int[6];
 
          for(int var4 = 0; var4 < 6; ++var4) {
@@ -1174,7 +1174,7 @@ public final class _e extends _u {
       }
 
       for(int var9 = 0; var9 < 10; ++var9) {
-         if (!this.H(this.sp[var9].q) && this.sp[var9].q == 0 && this.sp[var9].D != -1) {
+         if (!this.H2(this.sp[var9].q) && this.sp[var9].q == 0 && this.sp[var9].D != -1) {
             int var10 = var9;
             var1 = this;
             if (this.sp[var9].q == 0 && this.sp[var9].D != -1) {
@@ -1237,7 +1237,7 @@ public final class _e extends _u {
       byte var1 = 0;
 
       for(int var2 = 0; var2 < 10; ++var2) {
-         if (this.H(this.sp[var2].q)) {
+         if (this.H2(this.sp[var2].q)) {
             return;
          }
 
@@ -1251,7 +1251,7 @@ public final class _e extends _u {
 
    }
 
-   private boolean H(int var1) {
+   private boolean H2(int var1) {
       for(int var2 = 0; var2 < 3; ++var2) {
          if (this.s0[var2].q == 0) {
             return false;
@@ -1275,7 +1275,7 @@ public final class _e extends _u {
       _u.QL = var1;
       this.sW = var4;
       _u.a = true;
-      var1 = var2.size();
+      var1 = (byte)var2.size();
 
       for(int var6 = 0; var6 < var1; ++var6) {
          di var7 = (di)var2.elementAt(var6);
@@ -1288,7 +1288,7 @@ public final class _e extends _u {
       D(this.sp);
       this.A();
       if (super.f != GameMidlet.a_m6.Y) {
-         this.e();
+         this.e2();
       }
 
       this.O();
@@ -1296,7 +1296,7 @@ public final class _e extends _u {
    }
 
    public final void U() {
-      this.o();
+      this.o2();
       super.U();
       this.W();
       int var1 = 0;
@@ -1323,9 +1323,9 @@ public final class _e extends _u {
          }
 
          if (var4) {
-            this.e();
+            this.e2();
             _u.b();
-            sx.D().c(this.sp[var2].D);
+            avatar.sx.D().c(this.sp[var2].D);
          }
 
       }
@@ -1337,10 +1337,10 @@ public final class _e extends _u {
          vo.I(cx.d_);
       } else {
          if (var1 == GameMidlet.a_m6.Y) {
-            this.o();
+            this.o2();
          }
 
-         this.e();
+         this.e2();
          _u.r = (long)vo.I();
          int var5;
          if ((var5 = _u.Q(var2)) != -1) {
@@ -1397,29 +1397,29 @@ public final class _e extends _u {
          vo.I(cx.Jm);
       } else {
          if (var4 == GameMidlet.a_m6.Y) {
-            this.o();
+            this.o2();
          }
 
          this.Z();
          this.sw = var3;
-         var1 = 1;
+         int var1i = 1;
 
          for(int var8 = 0; var8 < this.sP[var5].length; ++var8) {
             if (this.sP[var5][var8] == -1) {
-               if (var1 == 1) {
-                  var1 = var8;
+               if (var1i == 1) {
+                  var1i = var8;
                   break;
                }
 
-               var1 = 1;
+               var1i = 1;
             } else {
-               var1 = 0;
+               var1i = 0;
             }
          }
 
-         for(int var9 = var1; var9 < var2.length; ++var9) {
-            if (var2[var9 - var1] != -1) {
-               this.sP[var5][var9] = var2[var9 - var1];
+         for(int var9 = var1i; var9 < var2.length; ++var9) {
+            if (var2[var9 - var1i] != -1) {
+               this.sP[var5][var9] = var2[var9 - var1i];
             }
          }
 
@@ -1461,7 +1461,7 @@ public final class _e extends _u {
    }
 
    public final void l(int[] var1, int[][] var2) {
-      this.o();
+      this.o2();
       int var3 = 1000;
 
       for(int var4 = 0; var4 < 4; ++var4) {
@@ -1623,29 +1623,30 @@ public final class _e extends _u {
 
    public final void F(boolean var1, int var2, int var3, byte var4) {
       int var5;
+      int var1i;
       if ((var5 = _u.Q(super.f)) != -1) {
          if (super.f == GameMidlet.a_m6.Y) {
-            this.o();
+            this.o2();
          }
 
          if (var1) {
             this.s2 = true;
             this.sD = new di((byte)this.sI, true);
-            var1 = _u.Q(this.sQ);
-            this.sD.Y = _u.l[_u.I[var1]].e;
-            this.sD.k = _u.l[_u.I[var1]].X;
+            var1i = _u.Q(this.sQ);
+            this.sD.Y = _u.l[_u.I[var1i]].e;
+            this.sD.k = _u.l[_u.I[var1i]].X;
             int var6;
             if ((var6 = _u.Q(this.sQ)) != -1) {
-               var1 = _u.Q(this.sW);
-               if (var6 != var1) {
-                  this.sG[var6][this.sn[var6]] = this.sG[var1][this.sn[var1]];
+               var1i = _u.Q(this.sW);
+               if (var6 != var1i) {
+                  this.sG[var6][this.sn[var6]] = this.sG[var1i][this.sn[var1i]];
                }
 
-               this.sG[var1][this.sn[var1]] = null;
+               this.sG[var1i][this.sn[var1i]] = null;
                this.sW = var3;
-               this.sn[var1] = var4;
+               this.sn[var1i] = var4;
                this.s_[var5] = this.sn[var5];
-               this.s_[var1] = this.sn[var1];
+               this.s_[var1i] = this.sn[var1i];
             }
 
             int var10002 = this.sm[var5]++;
@@ -1671,13 +1672,13 @@ public final class _e extends _u {
                   --var2;
                }
 
-               var1 = this.o();
-               this.sp[var1] = new di((byte)this.sI, true);
-               this.sp[var1].q = (byte)this.sT;
+               var1i = this.o();
+               this.sp[var1i] = new di((byte)this.sI, true);
+               this.sp[var1i].q = (byte)this.sT;
 
                for(int var12 = 0; var12 < 3; ++var12) {
                   if (this.s0[var12].D == -1) {
-                     this.s0[var12] = this.sp[var1];
+                     this.s0[var12] = this.sp[var1i];
                      break;
                   }
                }
@@ -1701,17 +1702,18 @@ public final class _e extends _u {
    }
 
    private void y() {
-      this.o();
+      this.o2();
       this.W();
-      this.e();
+      this.e2();
       _u.b();
-      sx.D().a();
+      avatar.sx.D().a();
    }
 
    public final void q(int var1) {
-      this.o();
+      this.o2();
       _e var2 = this;
       int var3 = 0;
+      int var5 = -1;
 
       while(true) {
          if (var3 >= 10) {
@@ -1724,7 +1726,7 @@ public final class _e extends _u {
             break;
          }
 
-         if (var2.H(var2.sp[var3].q)) {
+         if (var2.H2(var2.sp[var3].q)) {
             for(int var4 = 9; var4 > var3; --var4) {
                var2.sp[var4] = var2.sp[var4 - 1];
             }
@@ -1745,7 +1747,7 @@ public final class _e extends _u {
       int var3;
       if ((var3 = _u.Q(super.f)) != -1) {
          if (super.f == GameMidlet.a_m6.Y) {
-            this.o();
+            this.o2();
          }
 
          if (var1) {
@@ -1760,7 +1762,7 @@ public final class _e extends _u {
                this.s(false);
             }
 
-            var1 = 0;
+            int var1i = 0;
             int[] var4 = new int[6];
 
             for(int var5 = 0; var5 < 6; ++var5) {
@@ -1769,10 +1771,10 @@ public final class _e extends _u {
 
             for(int var9 = 0; var9 < this.sP[var3].length; ++var9) {
                if (this.sP[var3][var9] != -1) {
-                  var4[var1] = this.sP[var3][var9];
-                  ++var1;
+                  var4[var1i] = this.sP[var3][var9];
+                  ++var1i;
                } else {
-                  var1 = 0;
+                  var1i = 0;
                   var4[5] = var2;
                   D(var4);
                   if (E(var4) || c(var4)) {
@@ -1966,7 +1968,7 @@ public final class _e extends _u {
                      while(true) {
                         var19 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         long[] var10000 = var6;
                         var19 = var3++;
                         long var30 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1997,7 +1999,7 @@ public final class _e extends _u {
 
                            var19 = var2;
                            var2 += 8;
-                           var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+                           var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                            var10000 = var6;
                            var19 = var3++;
                            var30 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -2006,8 +2008,8 @@ public final class _e extends _u {
                      }
    }
 
-   private static IOException a(IOException var0) {
-      return var0;
+   private static RuntimeException a(IOException var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int c(int var0, long var1) {

@@ -22,6 +22,7 @@ final class lo extends li {
       var1.setClip(0, 0, _z.e * _z.aJ, _z.L);
       if (this.w == _z.x) {
          var2 = 0;
+         y var7;
 
          while(var2 < this.o.z.length) {
             label45: {

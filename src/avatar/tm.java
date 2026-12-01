@@ -7,6 +7,6 @@ final class tm implements hm {
    }
 
    public final void l() {
-      GameMidlet.a_m6.a.interrupt();
+      GameMidlet.a_midlet.a_thread.interrupt();
    }
 }

@@ -30,7 +30,7 @@ public final class lb {
       int var2;
       int var3;
       if ((var3 = (var2 = this.K) + var1) >= this.E.length()) {
-         throw this.v(a[7]);
+         throw new RuntimeException(this.v(a[7]));
       } else {
          this.K += var1;
          return this.E.substring(var2, var3);
@@ -54,7 +54,7 @@ public final class lb {
                      }
                   }
 
-                  throw this.v(a[2]);
+                  throw new RuntimeException(this.v(a[2]));
                case '/':
                   while((var1 = this.d()) != '\n' && var1 != '\r' && var1 != 0) {
                   }
@@ -105,8 +105,8 @@ public final class lb {
       return var10000.append(var1[1]).append(this.K).append(var1[4]).append(this.E).toString();
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

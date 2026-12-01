@@ -7,6 +7,8 @@ import javax.microedition.lcdui.Image;
 import vn.lapro.GameMidlet;
 
 public final class _5 extends _u {
+   private m6 var10000;
+   private Vector var26;
    public static _5 Nz;
    private final Vector Nu;
    private final Vector NX;
@@ -212,7 +214,7 @@ public final class _5 extends _u {
 
    }
 
-   void c() {
+   void c_void() {
       if (this.N4.size() <= 0) {
          if (vo.N > 200) {
             int var3 = vo.N / 2 - 64 * _9.j;
@@ -530,7 +532,7 @@ public final class _5 extends _u {
                   }
                }
 
-               var10000 = GameMidlet.a;
+               var10000 = GameMidlet.a_m6;
                break;
             }
 
@@ -875,8 +877,8 @@ public final class _5 extends _u {
 
    }
 
-   private static IOException a(IOException var0) {
-      return var0;
+   private static RuntimeException a(IOException var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {
@@ -905,7 +907,7 @@ public final class _5 extends _u {
       while(true) {
          int var28 = var4;
          var4 += 8;
-         byte[] var9 = var6.substring(var28, var4).getBytes("ISO-8859-1");
+         byte[] var9 = var6.substring(var28, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var21 = var8;
          var28 = var5++;
          long var39 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -938,7 +940,7 @@ public final class _5 extends _u {
 
             var28 = var4;
             var4 += 8;
-            var9 = var6.substring(var28, var4).getBytes("ISO-8859-1");
+            var9 = var6.substring(var28, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var21 = var8;
             var28 = var5++;
             var39 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;

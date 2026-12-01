@@ -63,9 +63,9 @@ public final class wd {
 
    private static String[] A(String var0) {
       Vector var2 = new Vector();
-      int var10000 = _j.c();
+      int var10000;
       int var3 = 0;
-      boolean var1 = (boolean)var10000;
+      boolean var1 = _j.c();
       int var4 = 0;
 
       while(true) {
@@ -110,8 +110,8 @@ public final class wd {
 
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

@@ -116,7 +116,7 @@ public final class w8 extends wg {
    }
 
    public final void j(t6 var1) {
-      if (this.w != null && var1.V(this.w)) {
+      if (this.w != null && var1.hasKey(this.w)) {
          this.w(var1.O(this.w));
       }
 

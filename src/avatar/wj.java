@@ -3,7 +3,7 @@ package avatar;
 import java.util.Vector;
 
 public class wj implements hm {
-   private final _h p;
+   private _h p;
 
    wj(_h var1) {
       this.p = var1;
@@ -145,7 +145,7 @@ public class wj implements hm {
             } else if (var0.length == 4 && var0[0] / 4 == var0[1] / 4 && var0[1] / 4 == var0[2] / 4 && var0[2] / 4 == var0[3] / 4) {
                return 6;
             } else {
-               boolean var7;
+               int var7;
                if (var0.length >= 3) {
                   var2 = 1;
 
@@ -173,13 +173,11 @@ public class wj implements hm {
                   }
 
                   if (var7 != var10001) {
-                     var7 = 1;
-                     return (byte)(var7 ? 1 : -1);
+                     return 1;
                   }
                }
 
-               var7 = 0;
-               return (byte)(var7 ? 1 : -1);
+               return -1;
             }
          }
       }

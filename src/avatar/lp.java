@@ -95,7 +95,6 @@ final class lp extends li {
       b = var7;
       long var0 = 3500882629239360378L;
       long var16 = 6800404856836225911L ^ var0;
-      var12 = true;
       c = var16;
    }
 }

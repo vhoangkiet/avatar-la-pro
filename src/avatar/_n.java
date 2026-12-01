@@ -89,15 +89,16 @@ public final class _n extends _j {
       int var2 = 0;
 
       byte var10000;
+      boolean var10001;
       while(true) {
          if (var2 < k9.K.length) {
-            var10000 = k9.K[var2] instanceof wy;
+            var10001 = k9.K[var2] instanceof wy;
             if (var1) {
                break;
             }
 
             wy var3;
-            if (var10000 != 0 && (var3 = (wy)k9.K[var2]) != null && (var3.L == this.G || var3.L == 0) && var3.l == 0) {
+            if (var10001 && (var3 = (wy)k9.K[var2]) != null && (var3.L == this.G || var3.L == 0) && var3.l == 0) {
                label61: {
                   if (var3.A == 50) {
                      this.t.addElement(var3);
@@ -262,7 +263,7 @@ public final class _n extends _j {
                      do {
                         var16 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var16, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var16, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var16 = var3++;
                         long var33 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         boolean var27 = true;

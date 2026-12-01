@@ -26,10 +26,10 @@ public final class ww {
             String[] var4 = a;
             h_.I(var4[1]);
             B();
-            Thread.sleep(a(27055, 7985451517409229150L));
+            sleep(a(27055, 7985451517409229150L));
             this.R(var2);
             h_.I(var4[11]);
-            Thread.sleep(a(23347, 6030956844661296075L));
+            sleep(a(23347, 6030956844661296075L));
             this.W.w = false;
             this.L();
          }
@@ -37,15 +37,15 @@ public final class ww {
 
       if (this.W.X) {
          B();
-         Thread.sleep(a(28701, 6410431649306566881L));
+         sleep(a(28701, 6410431649306566881L));
          cn var5 = dr.u();
 
          for(int var3 = 0; var3 < 50; ++var3) {
-            Thread.sleep(a(22192, 7795384725822588493L));
+            sleep(a(22192, 7795384725822588493L));
             sj.V().i(var5.u, 1);
          }
 
-         Thread.sleep(a(25190, 4525690459094577821L));
+         sleep(a(25190, 4525690459094577821L));
          this.W.X = false;
          this.L();
       }
@@ -79,7 +79,7 @@ public final class ww {
    private void g() {
       if (m9.r != 13) {
          B();
-         Thread.sleep(a(28701, 6410431649306566881L));
+         sleep(a(28701, 6410431649306566881L));
       }
 
       String[] var4 = a;
@@ -105,7 +105,7 @@ public final class ww {
       }
 
       h_.I(a[9]);
-      Thread.sleep(a(25190, 4525690459094577821L));
+      sleep(a(25190, 4525690459094577821L));
       this.W.U = false;
       this.L();
    }
@@ -180,7 +180,7 @@ public final class ww {
       while(true) {
          int var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var19 = var6;
          var26 = var3++;
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -198,6 +198,7 @@ public final class ww {
                      p = new int[]{12000, 30, 110};
                      u = new boolean[]{false, true, true};
                      L = new int[]{1, 2, 2};
+                     break label44;
                   }
                   break;
                default:
@@ -213,7 +214,7 @@ public final class ww {
 
             var26 = var2;
             var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var19 = var6;
             var26 = var3++;
             var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -222,8 +223,8 @@ public final class ww {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static long a(int var0, long var1) {
@@ -233,5 +234,13 @@ public final class ww {
       }
 
       return c[var3];
+   }
+
+   private static void sleep(long var0) {
+      try {
+         Thread.sleep(var0);
+      } catch (InterruptedException var2) {
+         throw new RuntimeException(var2);
+      }
    }
 }

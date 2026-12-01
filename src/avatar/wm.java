@@ -52,7 +52,7 @@ final class wm extends Thread {
                      do {
                         var19 = var4;
                         var4 += 8;
-                        byte[] var9 = var6.substring(var19, var4).getBytes("ISO-8859-1");
+                        byte[] var9 = var6.substring(var19, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var19 = var5++;
                         long var40 = (((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L) ^ var2;
                         boolean var34 = true;

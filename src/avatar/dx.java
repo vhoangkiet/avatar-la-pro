@@ -29,8 +29,8 @@ public final class dx extends d1 {
    private static final String[] a;
    private static final long[] c;
    private static final Integer[] d;
-   private static final long[] f;
-   private static final Long[] l;
+   private static long[] f;
+   private static Long[] l;
 
    public dx() {
       this.T = _9.z;
@@ -378,7 +378,7 @@ public final class dx extends d1 {
       do {
          int var34 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var34 = var11++;
          long var64 = (((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L) ^ var8;
          boolean var54 = true;
@@ -398,7 +398,7 @@ public final class dx extends d1 {
       while(true) {
          int var36 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var27 = var6;
          var36 = var3++;
          long var46 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -412,6 +412,7 @@ public final class dx extends d1 {
                   if (var2 >= var5) {
                      f = var6;
                      l = new Long[7];
+                     break label49;
                   }
                   break;
                default:
@@ -427,7 +428,7 @@ public final class dx extends d1 {
 
             var36 = var2;
             var2 += 8;
-            var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var27 = var6;
             var36 = var3++;
             var46 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

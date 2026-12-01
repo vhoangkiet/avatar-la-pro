@@ -10,7 +10,7 @@ public final class qk {
       this.Q = new Vector();
    }
 
-   public qk(lb var1) {
+   public qk(lb var1) throws kd {
       this();
       if (var1.R() != '[') {
          String[] var2 = a;
@@ -45,11 +45,11 @@ public final class qk {
       }
    }
 
-   public qk(String var1) {
+   public qk(String var1) throws kd {
       this(new lb(var1));
    }
 
-   public final Object h(int var1) {
+   public final Object h(int var1) throws kd {
       Object var2;
       if ((var2 = this.y(var1)) == null) {
          StringBuffer var10002 = new StringBuffer();
@@ -60,7 +60,7 @@ public final class qk {
       }
    }
 
-   public final t6 V(int var1) {
+   public final t6 V(int var1) throws kd {
       Object var2;
       if ((var2 = this.h(var1)) instanceof t6) {
          return (t6)var2;
@@ -71,7 +71,7 @@ public final class qk {
       }
    }
 
-   public final String P(int var1) {
+   public final String P(int var1) throws kd {
       return this.h(var1).toString();
    }
 

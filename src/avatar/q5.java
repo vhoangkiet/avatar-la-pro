@@ -698,7 +698,7 @@ public final class q5 {
       while(true) {
          int var35 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var35, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var35, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var28 = var14;
          var35 = var11++;
          long var47 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -722,7 +722,7 @@ public final class q5 {
                      do {
                         var35 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var35, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var35, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var35 = var3++;
                         var67 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         var56 = -1;
@@ -755,6 +755,7 @@ public final class q5 {
                      o = new String[]{var26[17], var26[2], var26[39], var26[18]};
                      S = a(5221, 6693607471294503682L);
                      z = new int[][]{{32, 48}, {49, 69}, {50, 84}, {51, 85}, {52, 68}, {53, 71}, {54, 74}, {55, 67}, {56, 66}, {57, 77}, {42, 128}, {35, 137}, {33, 113}, {63, 97}, {64, 121, 122}, {46, 111}, {44, 108}};
+                     break label53;
                   }
                   break;
                default:
@@ -770,7 +771,7 @@ public final class q5 {
 
             var35 = var10;
             var10 += 8;
-            var15 = var12.substring(var35, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var35, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var28 = var14;
             var35 = var11++;
             var47 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;

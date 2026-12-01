@@ -48,6 +48,7 @@ public final class _7 extends _4 {
       var18.R(var1, var28, 100, var3 = var8 + _9.U + 6 * _9.j, 2);
       var3 += _9.U << 1;
       int var4 = 0;
+      int var21;
 
       while(true) {
          if (var4 < 6) {

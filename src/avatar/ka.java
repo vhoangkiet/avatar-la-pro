@@ -108,8 +108,8 @@ public final class ka implements Runnable {
       // $FF: Couldn't be decompiled
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

@@ -38,7 +38,7 @@ public final class dj extends _9 {
       this.y.F(true);
       if (_l.l && _v.P) {
          _v.P = false;
-         _v.i().O[4] = 0;
+         _v.i_v().O[4] = 0;
          vo.n.f();
       }
 

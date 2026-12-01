@@ -39,8 +39,8 @@ public final class uc {
    private int J;
    private int Q;
    private static final long o;
-   private static final long[] a;
-   private static final Long[] b;
+   private static long[] a;
+   private static Long[] b;
 
    public final void C(int var1, int var2, int var3, int var4, int var5, int var6, int var7, int var8, int var9) {
       this.W = var1;
@@ -318,7 +318,7 @@ public final class uc {
       while(true) {
          var10001 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var6;
          var10001 = var3++;
          var10002 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -332,6 +332,7 @@ public final class uc {
                   if (var2 >= var5) {
                      a = var6;
                      b = new Long[7];
+                     break label23;
                   }
                   break;
                default:
@@ -347,7 +348,7 @@ public final class uc {
 
             var10001 = var2;
             var2 += 8;
-            var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var6;
             var10001 = var3++;
             var10002 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

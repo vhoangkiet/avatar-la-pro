@@ -129,21 +129,21 @@ public final class _p extends _j {
       String[] var1 = cb;
       cs.F(var1[12]);
       this.l = cs.r(var1[4]);
-      this.G = t.j(var1[1], 14 * _9.j, 14 * _9.j);
+      this.G = avatar.t.j(var1[1], 14 * _9.j, 14 * _9.j);
       cs.V();
    }
 
    private void e() {
       GameMidlet.a_m6.B();
       if (GameMidlet.a_m6.r == 0) {
-         m6 var10000 = GameMidlet.a;
+         m6 var10000 = GameMidlet.a_m6;
          var10000.H -= 18;
       } else {
-         m6 var1 = GameMidlet.a;
+         m6 var1 = GameMidlet.a_m6;
          var1.H += 18;
       }
 
-      m6 var2 = GameMidlet.a;
+      m6 var2 = GameMidlet.a_m6;
       var2.G -= 10;
       qq.G(vo.N / 10);
       d9.S.removeElement(this.r);
@@ -260,7 +260,7 @@ public final class _p extends _j {
          int var10000 = Math.abs((var0 & b(6423, 1483536320677535977L)) - (var1 & b(19408, 7709688254840189474L)));
          int var10001 = GameMidlet.a_m6.B[0];
          String[] var2 = cb;
-         return var10000 < (var10001 ^ r.I.O(var2[21])) && Math.abs((var0 & b(29004, 1363874705261529279L)) - (var1 & b(23642, 4877536550187935141L))) < (GameMidlet.a_m6.B[1] ^ r.I.O(var2[16])) && Math.abs((var0 & 255) - (var1 & 255)) < (GameMidlet.a_m6.B[2] ^ r.I.O(var2[16]));
+         return var10000 < (var10001 ^ avatar.r.I.O(var2[21])) && Math.abs((var0 & b(29004, 1363874705261529279L)) - (var1 & b(23642, 4877536550187935141L))) < (GameMidlet.a_m6.B[1] ^ avatar.r.I.O(var2[16])) && Math.abs((var0 & 255) - (var1 & 255)) < (GameMidlet.a_m6.B[2] ^ avatar.r.I.O(var2[16]));
       }
    }
 
@@ -331,14 +331,14 @@ public final class _p extends _j {
             ++var4;
          }
 
-         var3 = x(var1, var4 + 1, 1, var5);
+         boolean var3b = x(var1, var4 + 1, 1, var5);
          boolean var7 = x(var1, var10 - 1, -1, var5);
-         if (var3 == var7) {
+         if (var3b == var7) {
             return 0;
          } else if (var2) {
-            return var3 ? 2 : 4;
+            return var3b ? 2 : 4;
          } else {
-            return var3 ? 1 : 3;
+            return var3b ? 1 : 3;
          }
       } else {
          return 0;
@@ -644,7 +644,7 @@ public final class _p extends _j {
       while(true) {
          int var36 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var36, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var28 = var14;
          var36 = var11++;
          long var48 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -668,7 +668,7 @@ public final class _p extends _j {
                      do {
                         var36 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var36 = var3++;
                         var67 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         var56 = -1;
@@ -703,7 +703,7 @@ public final class _p extends _j {
 
             var36 = var10;
             var10 += 8;
-            var15 = var12.substring(var36, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var28 = var14;
             var36 = var11++;
             var48 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;

@@ -3,7 +3,7 @@ package avatar;
 import java.util.Hashtable;
 
 public class tv implements hm {
-   private final t6 K;
+   private t6 K;
    private static final String[] a;
 
    tv(t6 var1) {
@@ -24,6 +24,7 @@ public class tv implements hm {
    }
 
    public tv() {
+      this.K = null;
    }
 
    public static String j(String var0) {
@@ -75,8 +76,8 @@ public class tv implements hm {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

@@ -18,7 +18,7 @@ final class ui extends li {
 
    public final void Z() {
       boolean var1 = _j.R();
-      if (_z.aI && this.d == _z.x - _6.c().size()) {
+      if (_z.aI && this.d == _z.x - _6.c_vec().size()) {
          int var3;
          label16: {
             _z.f();

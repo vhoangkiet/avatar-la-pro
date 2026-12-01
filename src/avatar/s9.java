@@ -9,11 +9,11 @@ public final class s9 extends el implements vz {
    private final qb X = new qb();
    private static s9 m;
    public tt h;
-   public static final Vector I;
+   public static Vector I;
    private static final String[] b;
-   private static final long[] c;
-   private static final Integer[] d;
-   private static final long e;
+   private static long[] c;
+   private static Integer[] d;
+   private static long e;
 
    public static s9 j() {
       if (m == null) {
@@ -86,7 +86,7 @@ public final class s9 extends el implements vz {
          }
       }
 
-      I = var0;
+      d9.I = var0;
    }
 
    private static String o() {
@@ -98,7 +98,7 @@ public final class s9 extends el implements vz {
       }
    }
 
-    public static Vector B(hj hj2) {
+    public static Vector B(hj hj2) throws java.io.IOException {
         Vector<Object> vector = new Vector<Object>();
         try {
             int n2;
@@ -126,7 +126,7 @@ public final class s9 extends el implements vz {
                             }
                             c1.S = m62.Y;
                         }
-                        catch (IOException iOException) {
+                        catch (RuntimeException iOException) {
                             throw s9.a(iOException);
                         }
                     }
@@ -135,7 +135,7 @@ public final class s9 extends el implements vz {
                             c1.d = m62.Y;
                         }
                     }
-                    catch (IOException iOException) {
+                    catch (RuntimeException iOException) {
                         throw s9.a(iOException);
                     }
                     try {
@@ -143,7 +143,7 @@ public final class s9 extends el implements vz {
                             _d.s1 = m62.Y;
                         }
                     }
-                    catch (IOException iOException) {
+                    catch (RuntimeException iOException) {
                         throw s9.a(iOException);
                     }
                     n5 = 0;
@@ -151,7 +151,7 @@ public final class s9 extends el implements vz {
                         try {
                             if (d9.T4.size() <= 0 || n5 >= d9.T4.size()) break;
                         }
-                        catch (IOException iOException) {
+                        catch (RuntimeException iOException) {
                             throw s9.a(iOException);
                         }
                         String[] stringArray = qu.E((String)d9.T4.elementAt(n5), mp.t[1]);
@@ -161,7 +161,7 @@ public final class s9 extends el implements vz {
                                 d9.B();
                             }
                         }
-                        catch (IOException iOException) {
+                        catch (RuntimeException iOException) {
                             throw s9.a(iOException);
                         }
                         ++n5;
@@ -233,7 +233,6 @@ public final class s9 extends el implements vz {
             }
         }
         catch (IOException iOException) {
-            IOException iOException2 = iOException;
             iOException.printStackTrace();
         }
         return vector;
@@ -288,12 +287,12 @@ public final class s9 extends el implements vz {
          }
 
          return var2;
-      } catch (IOException var9) {
+      } catch (Exception var9) {
          return null;
       }
    }
 
-   public static void F(hj var0) {
+   public static void F_void(hj var0) {
       try {
          int var1 = var0.A.readInt();
          short var2 = var0.A.readShort();
@@ -306,7 +305,7 @@ public final class s9 extends el implements vz {
 
          d9.d9_P();
          d9.s(var1, var2, var3, var4, var5);
-      } catch (IOException var7) {
+      } catch (Exception var7) {
       }
    }
 
@@ -332,7 +331,7 @@ public final class s9 extends el implements vz {
          sa.r().R.r.writeUTF(_z.Q);
          sa.r().R.r.writeUTF(_w.c);
          sa.r().R.r.writeUTF(d9.t);
-      } catch (IOException var4) {
+      } catch (Exception var4) {
          var4.printStackTrace();
       }
 
@@ -356,7 +355,7 @@ public final class s9 extends el implements vz {
          String var4 = var0.A.readUTF();
          d9.d9_P();
          d9.y(var1, var4);
-      } catch (IOException var3) {
+      } catch (Exception var3) {
       }
    }
 
@@ -417,7 +416,7 @@ public final class s9 extends el implements vz {
       while(true) {
          int var30 = var4;
          var4 += 8;
-         byte[] var9 = var6.substring(var30, var4).getBytes("ISO-8859-1");
+         byte[] var9 = var6.substring(var30, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var21 = var8;
          var30 = var5++;
          long var41 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -439,6 +438,7 @@ public final class s9 extends el implements vz {
                      int[] var22 = new int[]{50, 60, 70, 80, 90};
                      var22 = new int[]{30, 35, 40, 45};
                      new Random();
+                     break label44;
                   }
                   break;
                default:
@@ -454,7 +454,7 @@ public final class s9 extends el implements vz {
 
             var30 = var4;
             var4 += 8;
-            var9 = var6.substring(var30, var4).getBytes("ISO-8859-1");
+            var9 = var6.substring(var30, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var21 = var8;
             var30 = var5++;
             var41 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -463,8 +463,8 @@ public final class s9 extends el implements vz {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int a(int var0, long var1) {

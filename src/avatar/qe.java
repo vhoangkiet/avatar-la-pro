@@ -139,7 +139,7 @@ public final class qe {
       while(true) {
          int var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var19 = var6;
          var26 = var3++;
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -156,11 +156,12 @@ public final class qe {
                      P = new t[2];
                      b = new Image[2];
                      cs.F(var8[3]);
-                     P[0] = t.j("c", 8, 8);
-                     P[1] = t.j(var8[0], 8, 8);
+                     P[0] = avatar.t.j("c", 8, 8);
+                     P[1] = avatar.t.j(var8[0], 8, 8);
                      b[0] = cs.r(var8[2]);
                      b[1] = cs.r(var8[1]);
                      cs.V();
+                     break label44;
                   }
                   break;
                default:
@@ -176,7 +177,7 @@ public final class qe {
 
             var26 = var2;
             var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var19 = var6;
             var26 = var3++;
             var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

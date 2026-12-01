@@ -109,14 +109,14 @@ public final class wq extends wg implements CommandListener {
    }
 
    public final void j(t6 var1) {
-      if (this.w != null && var1.V(this.w)) {
+      if (this.w != null && var1.hasKey(this.w)) {
          this.c(var1.Q(this.w));
       }
 
    }
 
    static {
-      int var12 = 0;
+      boolean var12 = false;
 
       String[] var7 = new String[]{
          "Lưu", // [0]

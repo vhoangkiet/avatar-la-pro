@@ -30,6 +30,7 @@ public class qm implements hm {
    }
 
    public static byte[] m(String var0) {
+      byte[] var3 = null;
       try {
          RecordStore var1;
          var3 = (var1 = RecordStore.openRecordStore(var0, false)).getRecord(1);
@@ -65,8 +66,8 @@ public class qm implements hm {
       // $FF: Couldn't be decompiled
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

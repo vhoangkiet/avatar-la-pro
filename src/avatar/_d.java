@@ -8,6 +8,9 @@ public final class _d extends _u {
    public static _d sI;
    private final mg[][] sW = new mg[8][8];
    private int st;
+   private Object var34;
+   private int var36;
+   private int var18;
    private int s_;
    private int sh;
    private int sO;
@@ -59,7 +62,7 @@ public final class _d extends _u {
       this.sC = new li(cx.JT, 21);
       String[] var1 = db;
       cs.F(var1[1]);
-      this.sr = t.j(var1[0], 11 * _9.j, 11 * _9.j);
+      this.sr = avatar.t.j(var1[0], 11 * _9.j, 11 * _9.j);
       cs.V();
    }
 
@@ -77,12 +80,12 @@ public final class _d extends _u {
             }
 
             Vector var8 = new Vector();
-            if (!r.V) {
+            if (!avatar.r.V) {
                String[] var5 = db;
                var8.addElement(new li(var5[6], 24));
             } else {
-               r.c();
-               if (!r.K()) {
+               avatar.r.c();
+               if (!avatar.r.K()) {
                   var8.addElement(new li(db[5], 22));
                }
             }
@@ -113,7 +116,8 @@ public final class _d extends _u {
                }
             }
          default:
-            super.K(var1, var2);
+            avatar.r.c();
+            avatar.r.K();
             return;
          case 21:
             this.y();
@@ -123,7 +127,7 @@ public final class _d extends _u {
    }
 
    private void y() {
-      sx var1 = sx.D();
+      avatar.sx var1 = avatar.sx.D();
 
       try {
          var1.s((byte)49);
@@ -148,7 +152,7 @@ public final class _d extends _u {
             vo.G0.k = false;
             m9.T = c(5239, 4184991514156312315L);
             m9.m = c(20572, 8700379449171895001L);
-            sr.S().B(23, c2.X().e(20, 40));
+            avatar.sr.S().B(23, c2.X().e(20, 40));
             return;
          case 18:
             _k.D().j(6, -1);
@@ -180,7 +184,7 @@ public final class _d extends _u {
    }
 
    public final void K() {
-      super.K();
+      avatar.r.K();
       if (vo.T > 250) {
          this.sh = 24 * _9.j;
          this.sd = (byte)(24 * _9.j);
@@ -297,7 +301,7 @@ public final class _d extends _u {
             e7.X = System.currentTimeMillis();
          }
 
-         if (r.V && e_.w && e7.X != 0L && System.currentTimeMillis() - e7.X > d(22788, 5160409948547771400L) && !e7.i) {
+         if (avatar.r.V && e_.w && e7.X != 0L && System.currentTimeMillis() - e7.X > d(22788, 5160409948547771400L) && !e7.i) {
             e7.i = true;
          }
 
@@ -375,7 +379,7 @@ public final class _d extends _u {
                      }
                   }
 
-                  if (var3 && this.sU) {
+                  if (var3 != 0 && this.sU) {
                      label272: {
                         if (!this.s(this.sl) && !this.s(this.sO)) {
                            var4 = this.sl;
@@ -390,7 +394,7 @@ public final class _d extends _u {
                         }
 
                         if (super.d == GameMidlet.a_m6.Y) {
-                           sx.D().m(this.sO, this.sl);
+                           avatar.sx.D().m(this.sO, this.sl);
                         }
                      }
 
@@ -398,7 +402,7 @@ public final class _d extends _u {
                      this.sO = -1;
                   }
 
-                  if (!var2) {
+                  if (var2 == 0) {
                      var4 = 0;
                      int var16 = 63;
 
@@ -444,15 +448,15 @@ public final class _d extends _u {
                                  if (this.ss) {
                                     this.T();
                                     if (!var1) {
-                                       if (this.V()) {
+                                       if (this.V_bool()) {
                                           super.g = this.s0;
                                           super.J = this.sC;
                                           this.sP = true;
                                           if (!var1) {
-                                             sx.D().E();
+                                             avatar.sx.D().E();
                                           }
                                        } else {
-                                          sx.D().E();
+                                          avatar.sx.D().E();
                                        }
 
                                        this.se = false;
@@ -469,15 +473,15 @@ public final class _d extends _u {
                                     var38 = this;
                                  }
                               } else {
-                                 if (this.V()) {
+                                 if (this.V_bool()) {
                                     super.g = this.s0;
                                     super.J = this.sC;
                                     this.sP = true;
                                     if (!var1) {
-                                       sx.D().E();
+                                       avatar.sx.D().E();
                                     }
                                  } else {
-                                    sx.D().E();
+                                    avatar.sx.D().E();
                                  }
 
                                  this.se = false;
@@ -910,7 +914,7 @@ public final class _d extends _u {
       }
    }
 
-   private boolean V() {
+   private boolean V_bool() {
       for(int var1 = 0; var1 < 8; ++var1) {
          for(int var2 = 0; var2 < 8; ++var2) {
             for(int var3 = 0; var3 < this.s6.length; ++var3) {
@@ -1177,7 +1181,7 @@ public final class _d extends _u {
       }
 
       if (var1) {
-         sx.D().r(this.sW);
+         avatar.sx.D().r(this.sW);
       } else {
          if (this.sx) {
             this.sx = false;
@@ -1537,8 +1541,8 @@ public final class _d extends _u {
          super.d = var1;
          this.ss = false;
          if (var1 == GameMidlet.a_m6.Y) {
-            if (!this.V()) {
-               sx.D().E();
+            if (!this.V_bool()) {
+               avatar.sx.D().E();
                return;
             }
 
@@ -1671,7 +1675,7 @@ public final class _d extends _u {
       while(true) {
          int var34 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var27 = var14;
          var34 = var11++;
          long var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -1695,7 +1699,7 @@ public final class _d extends _u {
                      do {
                         var34 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var34, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var34, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var34 = var3++;
                         var65 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         var54 = -1;
@@ -1720,7 +1724,7 @@ public final class _d extends _u {
 
             var34 = var10;
             var10 += 8;
-            var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var27 = var14;
             var34 = var11++;
             var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;

@@ -13,6 +13,7 @@ public class g implements q4 {
 
    public final void T(String var1) {
       boolean var2 = _j.c();
+      t6 var11;
 
       Exception var10000;
       label60: {
@@ -106,8 +107,8 @@ public class g implements q4 {
       return false;
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

@@ -57,7 +57,7 @@ public final class f {
             break;
          }
 
-         return (boolean)var10000;
+         return var10000 != 0;
       } else {
          return false;
       }

@@ -11,10 +11,10 @@ final class lg implements hm {
 
    public final void l() {
       byte var2 = 0;
-      short var10000 = _j.R();
+      short var10000;
       ul var3 = t1.L(this.I.A);
       int var4 = 0;
-      boolean var1 = (boolean)var10000;
+      boolean var1 = _j.R();
 
       while(true) {
          if (var4 < _6._2.size()) {

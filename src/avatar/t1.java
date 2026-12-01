@@ -45,8 +45,8 @@ public final class t1 {
                             ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream((byte[])object);
                             object = new DataInputStream(byteArrayInputStream);
                             try {
-                                R = object.readInt();
-                                u = object.readInt();
+                                R = ((DataInputStream)object).readInt();
+                                u = ((DataInputStream)object).readInt();
                             }
                             catch (IOException iOException) {
                                 stringArray = a;
@@ -72,7 +72,7 @@ public final class t1 {
                         } else if (i > 0) {
                             for (int i3 = 0; i3 < i; ++i3) {
                                 object = tn.X(a[11] + i3);
-                                t1.N[i3] = tn.N(object);
+                                t1.N[i3] = tn.N((byte[])object);
                             }
                         }
                         int n5 = 0;
@@ -101,7 +101,7 @@ public final class t1 {
                             z = new short[sArray.length];
                             try {
                                 for (n6 = 0; n6 < ((byte[])object).length; ++n6) {
-                                    t1.z[n6] = object[n6];
+                                    t1.z[n6] = ((byte[])object)[n6];
                                 }
                             }
                             catch (IOException iOException) {
@@ -211,9 +211,8 @@ public final class t1 {
       DataInputStream var2;
       short var12;
       k7[] var3 = new k7[var12 = (var2 = new DataInputStream(var11)).readShort()];
-      int var10000 = _j.R();
       int var4 = 0;
-      boolean var1 = (boolean)var10000;
+      boolean var1 = _j.R();
 
       int var5;
       label286: {
@@ -354,11 +353,13 @@ public final class t1 {
 
       label212:
       while(true) {
-         var10000 = var4;
+         int var10000 = var4;
 
          label209:
          while(var10000 < var5) {
             ul var6;
+            ul var32 = null;
+            ul var33 = null;
             (var6 = new ul()).p = var2.readByte();
             if (var1) {
                break label212;
@@ -663,11 +664,11 @@ public final class t1 {
       StringBuffer var10000 = new StringBuffer();
       String[] var4 = a;
       _6._4 = var10000.append(var4[0]).append(var0).toString();
-      d9.t = _6._4 + GameMidlet.c + _w.c + vo.i(GameMidlet.b_int, -3);
+      d9.t = _6._4 + GameMidlet.c + _w.c + vo.i(GameMidlet.b_str, -3);
 
-      for(int var5 = 0; var5 < GameMidlet.b_int.length() + GameMidlet.c.length(); ++var5) {
+      for(int var5 = 0; var5 < GameMidlet.b_str.length() + GameMidlet.c.length(); ++var5) {
          StringBuffer var1 = new StringBuffer(String.valueOf(d9.t));
-         String var2 = vo.i(GameMidlet.b_int, -3) + vo.i(GameMidlet.c, 2) + vo.i(w1.U + (var5 - 7) + "l", -3);
+         String var2 = vo.i(GameMidlet.b_str, -3) + vo.i(GameMidlet.c, 2) + vo.i(w1.U + (var5 - 7) + "l", -3);
          int var3 = var5 - GameMidlet.b_int;
          var10000 = (new StringBuffer()).append(var2).append(_6._4.substring(3));
          var4 = a;
@@ -989,7 +990,7 @@ public final class t1 {
       do {
          int var24 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var24, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var24, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var24 = var3++;
          long var47 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
          boolean var39 = true;
@@ -1005,8 +1006,8 @@ public final class t1 {
       I = -1;
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static long a(int var0, long var1) {

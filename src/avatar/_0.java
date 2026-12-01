@@ -10,7 +10,7 @@ public final class _0 extends _j {
    private static Image d;
    private static final String[] a;
 
-   public static _0 c() {
+   public static _0 _0_c() {
       return x == null ? (x = new _0()) : x;
    }
 
@@ -57,7 +57,7 @@ public final class _0 extends _j {
                if (W == 52) {
                   label41: {
                      _t.o().H();
-                     _v.i().e();
+                     _v.i_v().e();
                      if (!_t.HI) {
                         _t.HI = true;
                         String[] var2 = a;
@@ -100,8 +100,8 @@ public final class _0 extends _j {
 
    private static void I(int var0) {
       vo.e();
-      _v.i().O[4] = var0;
-      _v.i().E(0);
+      _v.i_v().O[4] = var0;
+      _v.i_v().E(0);
       _t.o().L();
       _t.o().P();
       d = null;
@@ -117,7 +117,7 @@ public final class _0 extends _j {
    }
 
    static {
-      int var16 = 0;
+      boolean var16 = false;
 
       String[] var9 = new String[]{
          "/lg.png", // [0]

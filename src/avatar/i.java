@@ -10,8 +10,8 @@ public final class i implements tt {
       // $FF: Couldn't be decompiled
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {
@@ -28,7 +28,7 @@ public final class i implements tt {
                      do {
                         var16 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var16, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var16, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var16 = var3++;
                         long var33 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
                         boolean var27 = true;

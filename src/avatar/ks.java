@@ -150,7 +150,7 @@ public final class ks {
       boolean var1 = _j.R();
       if (d5.t && var0 != null) {
          if (t8.x(var0)) {
-            boolean var90;
+            int var90;
             label434: {
                if (t8.x(var0)) {
                   String[] var80 = a;
@@ -163,7 +163,7 @@ public final class ks {
                var90 = 0;
             }
 
-            if (!var90) {
+            if (var90 == 0) {
                h = false;
             } else {
                if (var0 == null) {
@@ -221,6 +221,7 @@ public final class ks {
                                  int var49 = 1;
                                  int var55 = var64.length - 2;
 
+                                 int[] var93;
                                  int var99;
                                  while(true) {
                                     if (var55 >= 0) {
@@ -360,7 +361,7 @@ public final class ks {
                }
             }
          } else {
-            boolean var10000;
+            int var10000;
             label623: {
                if (var0 != null) {
                   String[] var20 = a;
@@ -373,7 +374,7 @@ public final class ks {
                var10000 = 0;
             }
 
-            if (var10000) {
+            if (var10000 != 0) {
                label444: {
                   if (var0 != null) {
                      String[] var78 = a;
@@ -396,7 +397,7 @@ public final class ks {
                   var10000 = (byte)0;
                }
 
-               byte var28 = var10000;
+               byte var28 = (byte)var10000;
                if (var10000 != 0) {
                   D = var28;
                }
@@ -414,7 +415,7 @@ public final class ks {
                   var10000 = (byte)0;
                }
 
-               if (var10000) {
+               if (var10000 != 0) {
                   h = false;
                } else {
                   if (t8.F(var0)) {
@@ -516,7 +517,7 @@ public final class ks {
                         return;
                      }
 
-                     int var35 = var23 == D;
+                     int var35 = (var23 == D) ? 1 : 0;
                      d = var23;
                      int var67 = E;
                      int var59 = D;
@@ -646,8 +647,8 @@ public final class ks {
 
                               int[] var54;
                               s = (var54 = t8.H(d, D, E, s, var48))[2];
-                              E = var35 ? var67 : var54[1];
-                              if (var35) {
+                              E = (var35 != 0) ? var67 : var54[1];
+                              if (var35 != 0) {
                                  s = 0;
                               }
 
@@ -656,7 +657,7 @@ public final class ks {
                               }
                            }
 
-                           if (var35) {
+                           if (var35 != 0) {
                               label497: {
                                  label647: {
                                     s = 0;
@@ -741,7 +742,7 @@ public final class ks {
 
                            E = var67;
                         }
-                     } else if (var35) {
+                     } else if (var35 != 0) {
                         label648: {
                            s = 0;
                            if (var59 == 6) {
@@ -829,17 +830,17 @@ public final class ks {
             l.removeElementAt(l.size() - 1);
          }
       } else {
-         int var10000 = (var0 = d5.E) > 0 ? E / var0 : 1;
-         var0 = var10000;
+         int d5E = d5.E;
+         int var10000 = d5E > 0 ? E / d5E : 1;
          if (var10000 <= 0) {
-            var0 = 1;
+            var10000 = 1;
          }
 
-         if (var0 > 99) {
-            var0 = 99;
+         if (var10000 > 99) {
+            var10000 = 99;
          }
 
-         l.addElement(new Integer(var0));
+         l.addElement(new Integer(var10000));
       }
    }
 
@@ -903,7 +904,7 @@ public final class ks {
       while(true) {
          int var36 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var36, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var28 = var14;
          var36 = var11++;
          long var49 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -928,7 +929,7 @@ public final class ks {
                      while(true) {
                         var36 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var28 = var6;
                         var36 = var3++;
                         var49 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -944,6 +945,7 @@ public final class ks {
                                     g = new Long[9];
                                     p = new int[]{1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144};
                                     J = new int[]{1, 3, 2, 6};
+                                    break label62;
                                  }
                                  break;
                               default:
@@ -959,7 +961,7 @@ public final class ks {
 
                            var36 = var2;
                            var2 += 8;
-                           var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+                           var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                            var28 = var6;
                            var36 = var3++;
                            var49 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -981,7 +983,7 @@ public final class ks {
 
             var36 = var10;
             var10 += 8;
-            var15 = var12.substring(var36, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var28 = var14;
             var36 = var11++;
             var49 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;

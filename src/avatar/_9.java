@@ -62,7 +62,7 @@ public class _9 {
          ud.U = System.currentTimeMillis();
       }
 
-      if ((d9.T9 || _o.K() && (_o.s || _o.W)) && System.currentTimeMillis() - d9.TC > (long)(_o.K() ? 500 : 3500) && d9.TM != null) {
+      if ((d9.T9 || _o.K_bool() && (_o.s || _o.W)) && System.currentTimeMillis() - d9.TC > (long)(_o.K_bool() ? 500 : 3500) && d9.TM != null) {
          d9.c(_o.s ? 100 : 101);
          d9.TC = System.currentTimeMillis();
       }
@@ -118,7 +118,7 @@ public class _9 {
             }
          }
 
-         if (vo.Z()) {
+         if (vo.Z_bool()) {
             if (vo.S(0, 0, 50 * j, 50 * j)) {
                label120: {
                   if (!_v.P) {
@@ -147,7 +147,7 @@ public class _9 {
                label109: {
                   if (!_v.P) {
                      _v.P = true;
-                     _v.i().O[4] = 1;
+                     _v.i_v().O[4] = 1;
                      vo.n.f();
                      vo.g.o = true;
                      if (vo.GB != d9.d9_P()) {
@@ -162,7 +162,7 @@ public class _9 {
                   }
 
                   _v.P = false;
-                  _v.i().O[4] = 0;
+                  _v.i_v().O[4] = 0;
                   vo.n.f();
                   if (vo.GB == d9.d9_P()) {
                      dj.k = false;
@@ -236,7 +236,7 @@ public class _9 {
       ab = var7;
       long var0 = 811618938199222599L;
       long var16 = 811618938199307991L ^ var0;
-      var12 = true;
+      var12 = 1;
       kb = var16;
       j = 1;
       F = false;

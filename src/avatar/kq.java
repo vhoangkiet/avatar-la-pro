@@ -161,10 +161,9 @@ public final class kq implements mx {
 
    public final void q(Graphics var1, int var2, int var3, int var4, int var5, int var6, int var7, int var8, int var9, int var10, int var11, int var12, int[] var13, int[] var14, String var15) {
       vo.U(var1);
-      int var10000 = _j.R();
       this.M(var1, var2, var3, var5, var4, w1.H[0], w1.H[1], 0);
       int var17 = var7;
-      boolean var16 = (boolean)var10000;
+      boolean var16 = _j.R();
 
       while(true) {
          if (var17 < var6) {
@@ -208,12 +207,11 @@ public final class kq implements mx {
       while(true) {
          if (var21 >= var6) {
             int var24 = var13[var21]++;
-            var10000 = var13[var21];
             if (var16) {
                break;
             }
 
-            if (var10000 > 20) {
+            if (var13[var21] > 20) {
                var13[var21] = 0;
             }
 
@@ -240,11 +238,10 @@ public final class kq implements mx {
          }
 
          this.M(var1, var2 + 3, var3 + var10, var5 - 6, var4 - var10 - 3, w1.H[2], w1.H[3], 1);
-         var10000 = var2 + 4 + (var6 - var7) * var8;
          break;
       }
 
-      w1.f(var10000, var3 + var10 / 2, var9 - 2, var10, w1.H[2], var1);
+      w1.f(var2 + 4 + (var6 - var7) * var8, var3 + var10 / 2, var9 - 2, var10, w1.H[2], var1);
       vo.S.R(var1, var15, var2 + 3 + var9 / 2 + (var6 - var7) * var8, var3 + var10 / 2 - _9.U / 2, 2);
    }
 
@@ -411,7 +408,7 @@ public final class kq implements mx {
          vo.GA.R(var1, "" + _j.D, vo.N - 16 * _9.j - 4, 1 + 6 * _9.j - _9.C / 2 + var2, 1);
       }
 
-      if (_j.n != null && vo.Z()) {
+      if (_j.n != null && vo.Z_bool()) {
          var1.drawImage(_j.n, 25, 25, 3);
          if (GameMidlet.a_int == 9) {
             var1.drawImage(_j.R, 75, 25, 3);
@@ -842,7 +839,7 @@ public final class kq implements mx {
 
    public final void A(li var1, li var2, li var3) {
       if (vo.r) {
-         switch (A(var1, var2, var3)) {
+         switch (A_int(var1, var2, var3)) {
             case 1:
                this.z = 1;
                vo.r = false;
@@ -858,7 +855,7 @@ public final class kq implements mx {
       }
 
       if (vo.W) {
-         switch (A(var1, var2, var3)) {
+         switch (A_int(var1, var2, var3)) {
             case 1:
                this.p = this.J = 0;
                break;
@@ -874,7 +871,7 @@ public final class kq implements mx {
       }
 
       if (vo.G8) {
-         switch (A(var1, var2, var3)) {
+         switch (A_int(var1, var2, var3)) {
             case 1:
                if (this.z == 1) {
                   var1.r();
@@ -902,7 +899,7 @@ public final class kq implements mx {
 
    }
 
-   private static int A(li var0, li var1, li var2) {
+   private static int A_int(li var0, li var1, li var2) {
       if (var0 != null && !var0.R.equals("") && vo.S(0, vo.T - vo.y, 95, vo.y)) {
          return 1;
       } else if (var1 != null && !var1.R.equals("") && vo.S(vo.N / 2 - 43 - 8, vo.T - vo.y, 95, vo.y)) {
@@ -1022,7 +1019,7 @@ public final class kq implements mx {
       while(true) {
          int var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var19 = var6;
          var26 = var3++;
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1054,7 +1051,7 @@ public final class kq implements mx {
 
             var26 = var2;
             var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var19 = var6;
             var26 = var3++;
             var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1063,8 +1060,8 @@ public final class kq implements mx {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int a(int var0, long var1) {

@@ -11,7 +11,6 @@ final class ma implements Runnable {
          if (m9.r == 24) {
             r.c().r().X(r.I);
          }
-      } catch (InterruptedException var1) {
       } catch (kd var2) {
       }
    }

@@ -10,13 +10,8 @@ final class d8 implements Runnable {
     public final void run() {
         block13: {
             boolean bl = _j.c();
-            try {
-                if (!_h.mh) {
-                    _h.mB.l();
-                }
-            }
-            catch (InterruptedException interruptedException) {
-                throw d8.a(interruptedException);
+            if (!_h.mh) {
+                _h.mB.l();
             }
             while (_h.L) {
                 try {
@@ -31,21 +26,16 @@ final class d8 implements Runnable {
                         }
                         _h.L = false;
                     }
-                    catch (InterruptedException interruptedException) {
-                        throw d8.a(interruptedException);
+                    catch (RuntimeException interruptedException) {
+                        throw new RuntimeException(interruptedException);
                     }
                 }
                 catch (InterruptedException interruptedException) {
                     if (bl) continue;
                 }
             }
-            try {
-                if (!_h.mh) {
-                    _h.mB.l();
-                }
-            }
-            catch (InterruptedException interruptedException) {
-                throw d8.a(interruptedException);
+            if (!_h.mh) {
+                _h.mB.l();
             }
         }
     }

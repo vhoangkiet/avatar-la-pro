@@ -7,8 +7,8 @@ import java.util.Vector;
 public final class e3 {
    private static final String[] a;
    private static final long b;
-   private static final long[] c;
-   private static final Long[] d;
+   private static long[] c;
+   private static Long[] d;
 
     public final void L(t6 var1_1) {
         /*
@@ -41,14 +41,14 @@ public final class e3 {
       _6.W();
       Vector var4 = new Vector();
       this.d(var4);
-      Thread.sleep(a(28827, 461252902615004067L));
+      sleep(a(28827, 461252902615004067L));
       _6.w().M();
       qz.D(25, a(4007, 6914711584319622302L));
-      Thread.sleep(a(22662, 4418486938804100022L));
+      sleep(a(22662, 4418486938804100022L));
 
       for(int var2 = 0; var2 < var4.size(); ++var2) {
          s(((mq)var4.elementAt(var2)).A);
-         Thread.sleep(a(3105, 7708531112431996698L));
+         sleep(a(3105, 7708531112431996698L));
       }
 
       vo.I(a[4]);
@@ -66,7 +66,7 @@ public final class e3 {
       sr.S().C(Integer.parseInt(var1.P(0)), Integer.parseInt(var1.P(1)), Integer.parseInt(var1.P(2)));
       ep.u().U(_6._v, 0, 100);
       _6.w().j(12, -1);
-      Thread.sleep(a(23483, 4790496244120131727L));
+      sleep(a(23483, 4790496244120131727L));
    }
 
    public static void s(int var0) {
@@ -85,7 +85,7 @@ public final class e3 {
                   return;
                }
 
-               Thread.sleep(a(26427, 7260813240012022798L));
+               sleep(a(26427, 7260813240012022798L));
             } while(System.currentTimeMillis() - var1 <= a(9699, 3554397180275877598L));
          } catch (NumberFormatException var4) {
             throw a(var4);
@@ -192,7 +192,7 @@ public final class e3 {
         short s10 = _6.q;
         if (_6._U == 0) {
             _6.w().d(2);
-            Thread.sleep(e3.a(28827, 461252902615004067L));
+            sleep(e3.a(28827, 461252902615004067L));
             l l10 = t1.C(s10);
             int n2 = 0;
             while (true) {
@@ -250,7 +250,7 @@ public final class e3 {
                         }
                         sa.r().D(8);
                         qz.D(-1, e3.a(16165, 2151080270122613785L));
-                        Thread.sleep(e3.a(13531, 7190923763054508008L));
+                        sleep(e3.a(13531, 7190923763054508008L));
                     }
                     catch (Exception exception) {
                         throw e3.a(exception);
@@ -262,7 +262,7 @@ public final class e3 {
                         sa.r().D(10);
                         vo.a(a[10]);
                         qz.D(25, e3.a(4007, 6914711584319622302L));
-                        Thread.sleep(e3.a(18119, 5979063544728651253L));
+                        sleep(e3.a(18119, 5979063544728651253L));
                     }
                 }
                 catch (Exception exception) {
@@ -290,7 +290,7 @@ public final class e3 {
                 catch (Exception exception) {}
             }
             qz.D(24, e3.a(4007, 6914711584319622302L));
-            Thread.sleep(e3.a(13127, 1984806923401490553L));
+            sleep(e3.a(13127, 1984806923401490553L));
         }
     }
 
@@ -307,7 +307,7 @@ public final class e3 {
                   return;
                }
 
-               Thread.sleep(a(26427, 7260813240012022798L));
+               sleep(a(26427, 7260813240012022798L));
             } while(System.currentTimeMillis() - var1 <= a(9699, 3554397180275877598L));
          } catch (NumberFormatException var3) {
             throw a(var3);
@@ -443,7 +443,7 @@ public final class e3 {
             try {
                if (!var5) {
                   w(var4);
-                  Thread.sleep(a(5233, 8710926466050709323L));
+                  sleep(a(5233, 8710926466050709323L));
                }
             } catch (NumberFormatException var7) {
                throw a(var7);
@@ -486,7 +486,7 @@ public final class e3 {
                         throw e3.a(numberFormatException);
                     }
                     e3.s(nArray[i2][0]);
-                    Thread.sleep(e3.a(3105, 7708531112431996698L));
+                    sleep(e3.a(3105, 7708531112431996698L));
                     ++n5;
                     ++n6;
                 }
@@ -524,13 +524,13 @@ public final class e3 {
                         catch (NumberFormatException numberFormatException) {
                             throw e3.a(numberFormatException);
                         }
-                        if (n4 - _6.t() - n5 * n3 < n3) continue block8;
+                        if (n4 - _6.t_int() - n5 * n3 < n3) continue block8;
                     }
                     catch (NumberFormatException numberFormatException) {
                         throw e3.a(numberFormatException);
                     }
                     e3.s(nArray[i2][0]);
-                    Thread.sleep(e3.a(3105, 7708531112431996698L));
+                    sleep(e3.a(3105, 7708531112431996698L));
                     ++n5;
                     ++n6;
                 }
@@ -541,8 +541,8 @@ public final class e3 {
         }
     }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {
@@ -575,7 +575,7 @@ public final class e3 {
       while(true) {
          var28 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var28, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var28, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var21 = var6;
          var28 = var3++;
          var39 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -589,6 +589,7 @@ public final class e3 {
                   if (var2 >= var5) {
                      c = var6;
                      d = new Long[16];
+                     break label47;
                   }
                   break;
                default:
@@ -604,7 +605,7 @@ public final class e3 {
 
             var28 = var2;
             var2 += 8;
-            var7 = var4.substring(var28, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var28, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var21 = var6;
             var28 = var3++;
             var39 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -621,4 +622,13 @@ public final class e3 {
 
       return d[var3];
    }
+
+   private static void sleep(long var0) {
+      try {
+         Thread.sleep(var0);
+      } catch (InterruptedException var2) {
+      }
+   }
+
+
 }

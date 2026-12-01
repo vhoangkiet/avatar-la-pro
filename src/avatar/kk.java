@@ -120,6 +120,7 @@ public final class kk extends ko {
 
    public final int P(byte[] param1, int param2) {
       // $FF: Couldn't be decompiled
+      return 0;
    }
 
    private static IllegalArgumentException b(IllegalArgumentException var0) {

@@ -32,6 +32,7 @@ public class ms extends mq {
       } else {
          label62: {
             ta var2 = new ta();
+            byte var10000 = 0;
             if (super.T && _6._E[this.v].size() > 0) {
                mg var6;
                if ((var6 = (mg)_6._E[this.v].elementAt(tn.W(_6._E[this.v].size()))) == null) {
@@ -49,16 +50,16 @@ public class ms extends mq {
                int var3 = m9.K.size();
                int var4 = 0;
 
-               byte var10000;
+               boolean var10001;
                label42: {
                   while(var4 < var3) {
                      m8 var5;
-                     var10000 = (var5 = (m8)m9.K.elementAt(var4)) instanceof ms;
+                     var10001 = (var5 = (m8)m9.K.elementAt(var4)) instanceof ms;
                      if (var1) {
                         break label42;
                      }
 
-                     if (var10000 != 0 && var5.Y == this.g) {
+                     if (var10001 && var5.Y == this.g) {
                         var2 = new ta(var5.H, var5.G);
                         if (!var1) {
                            break;
@@ -136,7 +137,7 @@ public class ms extends mq {
       do {
          int var10001 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var10001 = var3++;
          long var10004 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
          boolean var10003 = true;

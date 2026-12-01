@@ -7,7 +7,7 @@ public final class a implements tt {
       // $FF: Couldn't be decompiled
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

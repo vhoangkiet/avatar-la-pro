@@ -21,7 +21,7 @@ public final class _f extends _j {
    private static final long[] c;
    private static final Integer[] d;
 
-   public static _f l() {
+   public static _f _f_l() {
       if (S == null) {
          S = new _f();
       }
@@ -32,10 +32,10 @@ public final class _f extends _j {
    public final void x(_j var1) {
       this.f = var1;
       _j.D = 0;
-      l().b = l().u.size() - 1;
+      this.b = this.u.size() - 1;
       this.k();
       w1.W().Z = this.b;
-      l().y();
+      this.y();
       this.I = this.I(this.b).I;
       this.g();
       w1.W().F(this.I(this.b).k, this.b);
@@ -161,8 +161,8 @@ public final class _f extends _j {
    }
 
    public _f() {
+      super();
       label11: {
-         super();
          boolean var10000 = _j.R();
          this.u = new Vector();
          boolean var1 = var10000;
@@ -316,7 +316,7 @@ public final class _f extends _j {
       super.A(var1);
    }
 
-   public final void l() {
+   public final void l_void() {
       if (_l.l && vo.O != 0) {
          vo.GU.A(super.X, super.g, super.J);
       } else {
@@ -397,7 +397,7 @@ public final class _f extends _j {
       do {
          int var24 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var24, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var24, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var24 = var3++;
          long var47 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
          boolean var39 = true;

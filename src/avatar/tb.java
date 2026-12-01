@@ -96,7 +96,6 @@ public final class tb implements CommandListener, hm {
             if (var3 < uu.J()) {
                ki var4;
                boolean var5 = (var4 = uu.m(var3)).C(var2);
-               var10 = this;
                if (!var1) {
                   break;
                }
@@ -129,11 +128,10 @@ public final class tb implements CommandListener, hm {
             this.W.addCommand(this.Z);
             this.W.setSelectedIndex(this.P, true);
             this.W.setCommandListener(this);
-            var10 = this;
             break;
          }
 
-         E(var10.W);
+         E(this.W);
       }
    }
 

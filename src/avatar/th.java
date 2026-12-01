@@ -125,7 +125,6 @@ public final class th {
       a = var7;
       long var0 = 6762255019372893500L;
       long var16 = 842728842015724852L ^ var0;
-      var12 = true;
       b = var16;
       i = false;
       Q = false;

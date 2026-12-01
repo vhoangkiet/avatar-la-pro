@@ -1,5 +1,6 @@
 package avatar;
 
+import java.io.UnsupportedEncodingException;
 import java.util.Vector;
 import javax.microedition.lcdui.Command;
 import javax.microedition.lcdui.CommandListener;
@@ -95,7 +96,7 @@ public final class vo extends vs implements Runnable, CommandListener {
       qu.I();
       new cx();
       _9.j = 1;
-      if (tn.R(GameMidlet.b_int) == null) {
+      if (tn.R(GameMidlet.b_str) == null) {
          t1.R();
       }
 
@@ -162,7 +163,7 @@ public final class vo extends vs implements Runnable, CommandListener {
       J = new d_();
       q = new m9();
       G0 = new uc();
-      _v.i().L();
+      _v.i_v().L();
       GU.m();
       if (this.hasPointerEvents()) {
          A = new Vector();
@@ -283,11 +284,11 @@ public final class vo extends vs implements Runnable, CommandListener {
          }
 
          if (GB == _v.G) {
-            _v.i().L();
+            _v.i_v().L();
          }
 
-         if (GB == _c.R()) {
-            _c.R().t();
+         if (GB == _c._c_R()) {
+            _c._c_R().t();
          }
 
          if (GB == _y.d()) {
@@ -312,13 +313,13 @@ public final class vo extends vs implements Runnable, CommandListener {
 
          if (var0.indexOf(ab[4]) != -1 && !ti.I) {
             int var2 = Integer.parseInt(qu.R(var0));
-            if (GameMidlet.a_m6.a != null) {
-               GameMidlet.a_m6.a.interrupt();
-               GameMidlet.a_m6.a = null;
+            if (GameMidlet.a_midlet.a_thread != null) {
+               GameMidlet.a_midlet.a_thread.interrupt();
+               GameMidlet.a_midlet.a_thread = null;
             }
 
-            GameMidlet.a_m6.a = new sk(var2);
-            GameMidlet.a_m6.a.start();
+            GameMidlet.a_midlet.a_thread = new sk(var2);
+            GameMidlet.a_midlet.a_thread.start();
          }
       }
 
@@ -333,7 +334,7 @@ public final class vo extends vs implements Runnable, CommandListener {
 
          StringBuffer var10000 = new StringBuffer();
          String[] var1 = ab;
-         String var2 = var10000.append(var1[7]).append(GameMidlet.b_str3[_v.i().O[4]][_r.E().e][var0]).append(":").append(GameMidlet.a_str2[_v.i().O[4]][_r.E().e][var0]).toString();
+         String var2 = var10000.append(var1[7]).append(GameMidlet.b_str3[_v.i_v().O[4]][_r.E().e][var0]).append(":").append(GameMidlet.a_int3[_v.i_v().O[4]][_r.E().e][var0]).toString();
          if (F) {
             var2 = _v.c ? var2 + var1[2] : var2 + ab[10];
          }
@@ -720,6 +721,15 @@ public final class vo extends vs implements Runnable, CommandListener {
 
    protected final void paint(Graphics var1) {
       boolean var2 = _j.c();
+      h4 var17;
+      Graphics var18;
+      int var31;
+      int var10002;
+      int var10003;
+      Graphics var28;
+      Graphics var29;
+      h4 var33;
+      h4 var35;
       var1.translate(0, 0);
       if (tr.d()) {
          var1.setClip(0, 0, N, m);
@@ -895,12 +905,7 @@ public final class vo extends vs implements Runnable, CommandListener {
 
             if (g != null) {
                label325: {
-                  h4 var17;
-                  Graphics var18;
-                  int var31;
                   label232: {
-                     int var10002;
-                     int var10003;
                      label231: {
                         label230: {
                            label229: {
@@ -1290,7 +1295,7 @@ public final class vo extends vs implements Runnable, CommandListener {
             this.setFullScreenMode(true);
          }
       } else {
-         if (null.getSelectedIndex() != 0) {
+         if (((List)var2).getSelectedIndex() != 0) {
             _l.l = true;
             _l.X().P();
          }
@@ -1368,11 +1373,6 @@ public final class vo extends vs implements Runnable, CommandListener {
    }
 
    static {
-      int var28 = 0;
-      int var29 = 0;
-      int var33 = 0;
-      int var35 = 0;
-
       String[] var21 = new String[]{
          ".00", // [0]
          "NX", // [1]
@@ -1408,7 +1408,7 @@ public final class vo extends vs implements Runnable, CommandListener {
       while(true) {
          int var36 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var36, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var28 = var14;
          var36 = var11++;
          long var49 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -1433,7 +1433,7 @@ public final class vo extends vs implements Runnable, CommandListener {
                      while(true) {
                         var36 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var28 = var6;
                         var36 = var3++;
                         var49 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1464,6 +1464,7 @@ public final class vo extends vs implements Runnable, CommandListener {
                                     H = 0;
                                     Q = new Vector();
                                     l = new ta[3];
+                                    break label62;
                                  }
                                  break;
                               default:
@@ -1479,7 +1480,7 @@ public final class vo extends vs implements Runnable, CommandListener {
 
                            var36 = var2;
                            var2 += 8;
-                           var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+                           var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                            var28 = var6;
                            var36 = var3++;
                            var49 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -1501,7 +1502,7 @@ public final class vo extends vs implements Runnable, CommandListener {
 
             var36 = var10;
             var10 += 8;
-            var15 = var12.substring(var36, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var28 = var14;
             var36 = var11++;
             var49 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;

@@ -7,213 +7,96 @@ public final class eh {
 
    public static char[] V(byte[] var0) {
       int var1 = var0.length;
-      var0 = var0;
       int var2 = ((var1 << 2) + 2) / 3;
       char[] var3 = new char[(var1 + 2) / 3 << 2];
       int var4 = 0;
 
       for(int var5 = 0; var4 < var1; ++var5) {
          int var6 = var0[var4++] & 255;
-
-         int var10000;
-         label63: {
-            try {
-               if (var4 < var1) {
-                  var10000 = var0[var4++] & 255;
-                  break label63;
-               }
-            } catch (IllegalArgumentException var13) {
-               throw a(var13);
-            }
-
-            var10000 = 0;
+         int var7 = 0;
+         if (var4 < var1) {
+            var7 = var0[var4++] & 255;
          }
 
-         int var7 = var10000;
-
-         label55: {
-            try {
-               if (var4 < var1) {
-                  var10000 = var0[var4++] & 255;
-                  break label55;
-               }
-            } catch (IllegalArgumentException var12) {
-               throw a(var12);
-            }
-
-            var10000 = 0;
+         int var8 = 0;
+         if (var4 < var1) {
+            var8 = var0[var4++] & 255;
          }
 
-         int var8 = var10000;
          int var9 = var6 >>> 2;
          var6 = (var6 & 3) << 4 | var7 >>> 4;
          var7 = (var7 & 15) << 2 | var8 >>> 6;
          var8 &= 63;
-
-         int var28;
-         char var10002;
-         label47: {
-            try {
-               var3[var5++] = E[var9];
-               var3[var5++] = E[var6];
-               var22 = var3;
-               var28 = var5;
-               if (var5 < var2) {
-                  var10002 = E[var7];
-                  break label47;
-               }
-            } catch (IllegalArgumentException var11) {
-               throw a(var11);
-            }
-
-            var10002 = '=';
-         }
-
-         label40: {
-            try {
-               var22[var28] = var10002;
-               var23 = var3;
-               ++var5;
-               var28 = var5;
-               if (var5 < var2) {
-                  var10002 = E[var8];
-                  break label40;
-               }
-            } catch (IllegalArgumentException var10) {
-               throw a(var10);
-            }
-
-            var10002 = '=';
-         }
-
-         var23[var28] = var10002;
+         var3[var5++] = E[var9];
+         var3[var5++] = E[var6];
+         int var10 = var5;
+         char var11 = var5 < var2 ? E[var7] : '=';
+         var3[var10] = var11;
+         int var12 = ++var5;
+         char var13 = var5 < var2 ? E[var8] : '=';
+         var3[var12] = var13;
+         ++var5;
       }
 
       return var3;
    }
 
     public static byte[] O(String object) {
-        Object object2;
-        int n2;
-        boolean bl;
-        block29: {
-            bl = _j.c();
-            object = ((String)object).toCharArray();
-            try {
-                if (n2 % 4 != 0) {
-                    throw new IllegalArgumentException(a[1]);
-                }
+        boolean var1 = _j.c();
+        char[] var2 = object.toCharArray();
+        int var3;
+        try {
+            var3 = var2.length;
+            if (var3 % 4 != 0) {
+                throw new IllegalArgumentException(a[1]);
             }
-            catch (IllegalArgumentException illegalArgumentException) {
-                throw eh.a(illegalArgumentException);
-            }
-            for (n2 = (v277574).length; n2 > 0; --n2) {
-                try {
-                    try {
-                        object2 = object[n2 - 1];
-                        if (bl) {
-                            if (object2 != 61) break;
-                            continue;
-                        }
-                        break block29;
-                    }
-                    catch (IllegalArgumentException illegalArgumentException) {
-                        throw eh.a(illegalArgumentException);
-                    }
-                }
-                catch (IllegalArgumentException illegalArgumentException) {
-                    throw eh.a(illegalArgumentException);
-                }
-            }
-            object2 = n2 * 3 / 4;
         }
-        int n3 = object2;
-        byte[] byArray = new byte[object2];
-        int n4 = 0;
-        int n5 = 0;
-        while (n4 < n2) {
-            block30: {
-                block31: {
-                    Object object3;
-                    Object object4;
-                    Object object5 = object[n4++];
-                    Object object6 = object[n4++];
-                    try {
-                        object4 = n4 < n2 ? (Object)object[n4++] : 65;
-                    }
-                    catch (IllegalArgumentException illegalArgumentException) {
-                        throw eh.a(illegalArgumentException);
-                    }
-                    int n6 = object4;
-                    try {
-                        object3 = n4 < n2 ? (Object)object[n4++] : 65;
-                    }
-                    catch (IllegalArgumentException illegalArgumentException) {
-                        throw eh.a(illegalArgumentException);
-                    }
-                    int n7 = object3;
-                    try {
-                        try {
-                            try {
-                                if (object5 > 127 || object6 > 127) break block30;
-                            }
-                            catch (IllegalArgumentException illegalArgumentException) {
-                                throw eh.a(illegalArgumentException);
-                            }
-                            if (n6 > 127) break block30;
-                        }
-                        catch (IllegalArgumentException illegalArgumentException) {
-                            throw eh.a(illegalArgumentException);
-                        }
-                        if (n7 > 127) break block30;
-                    }
-                    catch (IllegalArgumentException illegalArgumentException) {
-                        throw eh.a(illegalArgumentException);
-                    }
-                    object5 = g[object5];
-                    object6 = g[object6];
-                    n6 = g[n6];
-                    n7 = g[n7];
-                    try {
-                        try {
-                            try {
-                                if (object5 < 0 || object6 < 0) break block31;
-                            }
-                            catch (IllegalArgumentException illegalArgumentException) {
-                                throw eh.a(illegalArgumentException);
-                            }
-                            if (n6 < 0) break block31;
-                        }
-                        catch (IllegalArgumentException illegalArgumentException) {
-                            throw eh.a(illegalArgumentException);
-                        }
-                        if (n7 < 0) break block31;
-                    }
-                    catch (IllegalArgumentException illegalArgumentException) {
-                        throw eh.a(illegalArgumentException);
-                    }
-                    object5 = object5 << 2 | object6 >>> 4;
-                    object6 = (object6 & 0xF) << 4 | n6 >>> 2;
-                    n6 = (n6 & 3) << 6 | n7;
-                    try {
-                        byArray[n5++] = (byte)object5;
-                        if (n5 < n3) {
-                            byArray[n5++] = (byte)object6;
-                        }
-                    }
-                    catch (IllegalArgumentException illegalArgumentException) {
-                        throw eh.a(illegalArgumentException);
-                    }
-                    if (n5 >= n3) continue;
-                    byArray[n5++] = (byte)n6;
-                    if (bl) continue;
-                }
-                String[] stringArray = a;
-                throw new IllegalArgumentException(stringArray[2]);
-            }
-            throw new IllegalArgumentException(a[0]);
+        catch (IllegalArgumentException var4) {
+            throw a(var4);
         }
-        return byArray;
+        for (var3 = var2.length; var3 > 0; --var3) {
+            if (!var1) {
+                break;
+            }
+            if (var2[var3 - 1] != '=') {
+                break;
+            }
+        }
+        int var5 = var3 * 3 / 4;
+        byte[] var6 = new byte[var5];
+        int var7 = 0;
+        int var8 = 0;
+        while (var7 < var3) {
+            int var9 = var2[var7++];
+            int var10 = var2[var7++];
+            int var11 = var7 < var3 ? var2[var7++] : 65;
+            int var12 = var7 < var3 ? var2[var7++] : 65;
+            if (var9 > 127 || var10 > 127 || var11 > 127 || var12 > 127) {
+                throw new IllegalArgumentException(a[0]);
+            }
+            var9 = g[var9];
+            var10 = g[var10];
+            var11 = g[var11];
+            var12 = g[var12];
+            if (var9 < 0 || var10 < 0 || var11 < 0 || var12 < 0) {
+                throw new IllegalArgumentException(a[2]);
+            }
+            var9 = var9 << 2 | var10 >>> 4;
+            var10 = (var10 & 15) << 4 | var11 >>> 2;
+            var11 = (var11 & 3) << 6 | var12;
+            var6[var8++] = (byte)var9;
+            if (var8 < var5) {
+                var6[var8++] = (byte)var10;
+            }
+            if (var8 >= var5) {
+                continue;
+            }
+            var6[var8++] = (byte)var11;
+            if (!var1) {
+                throw new IllegalArgumentException(a[2]);
+            }
+        }
+        return var6;
     }
 
    private eh() {

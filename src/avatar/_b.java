@@ -266,7 +266,7 @@ public final class _b extends _j {
                             catch (Exception exception) {
                                 throw _b.a(exception);
                             }
-                            ((_z)_b2.Q).c();
+                            ((_z)_b2.Q).c_void();
                             break block24;
                         }
                         catch (Exception exception) {
@@ -294,7 +294,7 @@ public final class _b extends _j {
       return this.b >= 0 && this.b < this.O.size() ? (wg)this.O.elementAt(this.b) : null;
    }
 
-   private void Z() {
+   private void Z_void() {
       for(int var1 = 0; var1 < this.O.size(); ++var1) {
          wg var2;
          if ((var2 = (wg)this.O.elementAt(var1)).N() && var2.e()) {
@@ -434,8 +434,8 @@ public final class _b extends _j {
    public final void A(int var1) {
       for(int var2 = 0; var2 < this.O.size(); ++var2) {
          wg var3;
-         if ((var3 = (wg)this.O.elementAt(var2)) instanceof wq && ((wg)var3).N() && (var3 = var3).P.m()) {
-            var3.P.f(var1);
+         if ((var3 = (wg)this.O.elementAt(var2)) instanceof wq && ((wq)var3).N() && ((wq)var3).P.m()) {
+            ((wq)var3).P.f(var1);
          }
       }
 
@@ -486,7 +486,7 @@ public final class _b extends _j {
 
    }
 
-   private static int F() {
+   private static int F_int() {
       int var0;
       if ((var0 = 3 * _9.j) < 2) {
          var0 = 2;
@@ -516,6 +516,7 @@ public final class _b extends _j {
          if (var5 < var13) {
             Object var10000 = this.O.elementAt(var5);
 
+            boolean var33;
             label171: {
                label170:
                while(true) {
@@ -621,17 +622,17 @@ public final class _b extends _j {
       int var10 = 0;
       int var30 = 0;
 
-      int var10001;
+      int var10001 = 0;
       while(true) {
          if (var30 < var28.O.size()) {
             wg var12;
-            var10001 = (var12 = (wg)var28.O.elementAt(var30)).N();
+            boolean var35 = (var12 = (wg)var28.O.elementAt(var30)).N();
             if (var1) {
                break;
             }
 
             int var31;
-            if (var10001 != 0 && (var31 = var12.j()) > var10) {
+            if (var35 && (var31 = var12.j()) > var10) {
                var10 = var31;
             }
 
@@ -693,7 +694,7 @@ public final class _b extends _j {
       this.W();
       this.I = 0;
       if (this.S() > 0 && this.A > 0) {
-         this.I = F() + 2;
+         this.I = F_int() + 2;
          if (this.I >= this.m) {
             this.I = 0;
          }
@@ -756,7 +757,7 @@ public final class _b extends _j {
 
       int var8;
       if ((var8 = this.S()) > 0 && this.A > 0) {
-         int var9 = F();
+         int var9 = F_int();
          int var10 = this.f + this.m - var9;
          var1.setColor(b(13727, 3040158384829783160L));
          var1.fillRect(var10, this.o, var9, this.A);
@@ -781,8 +782,8 @@ public final class _b extends _j {
       super.y(var1);
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {
@@ -799,7 +800,7 @@ public final class _b extends _j {
       while(true) {
          int var10001 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var6;
          var10001 = var3++;
          long var10002 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -813,6 +814,7 @@ public final class _b extends _j {
                   if (var2 >= var5) {
                      a = var6;
                      d = new Integer[7];
+                     break label20;
                   }
                   break;
                default:
@@ -828,7 +830,7 @@ public final class _b extends _j {
 
             var10001 = var2;
             var2 += 8;
-            var7 = var4.substring(var10001, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var6;
             var10001 = var3++;
             var10002 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

@@ -84,9 +84,13 @@ public final class sx extends el {
    }
 
    public final void s(byte var1) {
-      super.W(var1);
-      super.R.r.writeByte(_u.u);
-      super.R.r.writeByte(_u.Z);
+      try {
+         super.W(var1);
+         super.R.r.writeByte(_u.u);
+         super.R.r.writeByte(_u.Z);
+      } catch (IOException var2) {
+         throw new RuntimeException(var2);
+      }
    }
 
    public final void c(byte var1) {
@@ -240,11 +244,11 @@ public final class sx extends el {
 
          label38:
          do {
-            int var10000 = var3;
+            boolean var10000 = var3 >= 8;
 
             label35:
             while(true) {
-               if (var10000 >= 8) {
+               if (var10000) {
                   break label38;
                }
 
@@ -260,7 +264,7 @@ public final class sx extends el {
                      break;
                   }
 
-                  if (var10000 != 0) {
+                  if (var10000) {
                      var1[var3][var4].j = false;
                      super.R.r.writeByte((var3 << 3) + var4);
                   }
@@ -296,7 +300,7 @@ public final class sx extends el {
    public final void E() {
       try {
          this.s((byte)24);
-      } catch (IOException var2) {
+      } catch (RuntimeException var2) {
          var2.printStackTrace();
       }
 
@@ -330,8 +334,8 @@ public final class sx extends el {
       this.U();
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

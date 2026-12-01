@@ -68,7 +68,7 @@ public final class _y extends _j {
       }
 
       this.S = w1.W().R;
-      this.J();
+      this.J_void();
    }
 
    public final void Z(int var1, boolean var2) {
@@ -243,7 +243,7 @@ public final class _y extends _j {
 
                vo.GO.R(var1, GameMidlet.a_m6.kQ[2] + cx.Ji, this.w + this.o / 2, var3 / 2 + (var3 << 1), 2);
                if (_6._e) {
-                  vo.GO.R(var1, d9.J(), this.w + this.o / 2, var3 / 2 + var3 * 3, 2);
+                  vo.GO.R(var1, d9.J_str(), this.w + this.o / 2, var3 / 2 + var3 * 3, 2);
                }
 
                if (var2) {
@@ -274,11 +274,11 @@ public final class _y extends _j {
    public final void u(Vector var1) {
       this.u();
       this.W = var1;
-      this.J();
+      this.J_void();
       this.L = 0;
    }
 
-   private void J() {
+   private void J_void() {
       if (this.W != null) {
          this.W.size();
          int var1 = this.W.size() * this.x;
@@ -419,8 +419,8 @@ public final class _y extends _j {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {

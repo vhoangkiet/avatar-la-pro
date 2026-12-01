@@ -135,7 +135,11 @@ public final class ez extends el implements tt {
                      }
                   }
 
-                  var34 = s9.B(var1);
+                  try {
+                     var34 = s9.B(var1);
+                  } catch (Exception var13) {
+                     throw a(var13);
+                  }
                   break;
                }
 
@@ -179,7 +183,7 @@ public final class ez extends el implements tt {
                d9.z(s1.s(var1));
                return;
             case 76:
-               s9.F(var1);
+               s9.F_void(var1);
                return;
             case 77:
                s9.W(var1);
@@ -189,7 +193,7 @@ public final class ez extends el implements tt {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

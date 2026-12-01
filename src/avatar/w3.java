@@ -26,8 +26,8 @@ final class w3 implements hm {
       d5.o = (var1 = this.K.p(var2[1], 0)) < 0 ? 0 : var1;
       var2 = a;
       d5.M = (var1 = this.K.p(var2[4], 200)) < 100 ? 100 : (var1 > 1000 ? 1000 : var1);
-      var1 = d5.t;
-      if ((d5.t = this.K.p(a[5], var1 ? 1 : 0) != 0) && !var1) {
+      boolean var3 = d5.t;
+      if ((d5.t = this.K.p(a[5], var3 ? 1 : 0) != 0) && !var3) {
          ks.F();
       }
 

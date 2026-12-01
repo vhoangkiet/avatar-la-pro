@@ -106,7 +106,7 @@ public final class k9 {
       }
    }
 
-   private static boolean c() {
+   private static boolean c_bool() {
       String[] var5 = a;
       DataInputStream var0 = E(var5[20]);
       String var1;
@@ -235,7 +235,7 @@ public final class k9 {
       H();
    }
 
-   private static boolean K() {
+   private static boolean K_bool() {
       byte[] var0 = tn.X(a[16]);
       if (h == null) {
          char[] var1 = R.toCharArray();
@@ -343,7 +343,7 @@ public final class k9 {
 
    public static void A() {
       tn.b(w1.U, GameMidlet.c + _6._4);
-      tn.b(GameMidlet.b_int, tn.S + d9.t);
+      tn.b(GameMidlet.b_str, tn.S + d9.t);
       tn.b(tn.S, GameMidlet.b_int + _w.c);
    }
 
@@ -609,19 +609,19 @@ public final class k9 {
       DataOutputStream var1 = new DataOutputStream(var0);
 
       try {
-         var1.writeByte(_v.i().O[4]);
-         var1.writeByte(GameMidlet.b_str3[_v.i().O[4]].length);
+         var1.writeByte(_v.i_v().O[4]);
+         var1.writeByte(GameMidlet.b_str3[_v.i_v().O[4]].length);
 
-         for(int var2 = 0; var2 < GameMidlet.b_str3[_v.i().O[4]].length; ++var2) {
-            var1.writeByte(GameMidlet.b_str3[_v.i().O[4]][var2].length);
-            var1.writeUTF(GameMidlet.a_str2[_v.i().O[4]][var2][0]);
+         for(int var2 = 0; var2 < GameMidlet.b_str3[_v.i_v().O[4]].length; ++var2) {
+            var1.writeByte(GameMidlet.b_str3[_v.i_v().O[4]][var2].length);
+            var1.writeUTF(GameMidlet.a_str3[_v.i_v().O[4]][var2][0]);
             int var3 = 0;
 
             try {
-               while(var3 < GameMidlet.b_str3[_v.i().O[4]][var2].length) {
-                  var1.writeUTF(GameMidlet.a_str2[_v.i().O[4]][var2][var3 + 1]);
-                  var1.writeUTF(GameMidlet.b_str3[_v.i().O[4]][var2][var3]);
-                  var1.writeInt(GameMidlet.a_str2[_v.i().O[4]][var2][var3]);
+               while(var3 < GameMidlet.b_str3[_v.i_v().O[4]][var2].length) {
+                  var1.writeUTF(GameMidlet.a_str3[_v.i_v().O[4]][var2][var3 + 1]);
+                  var1.writeUTF(GameMidlet.b_str3[_v.i_v().O[4]][var2][var3]);
+                  var1.writeInt(GameMidlet.a_int3[_v.i_v().O[4]][var2][var3]);
                   ++var3;
                }
             } catch (Exception var4) {
@@ -641,7 +641,7 @@ public final class k9 {
       DataInputStream var0;
       if ((var0 = E(var5[13])) != null) {
          try {
-            if (var0.readByte() == _v.i().O[4]) {
+            if (var0.readByte() == _v.i_v().O[4]) {
                byte var1;
                byte var10000 = var1 = var0.readByte();
 
@@ -655,22 +655,22 @@ public final class k9 {
                }
 
                GameMidlet.a_str3 = new String[2][var1][];
-               GameMidlet.b_int = new String[2][var1][];
+               GameMidlet.b_str3 = new String[2][var1][];
                GameMidlet.a_int3 = new int[2][var1][];
 
                for(int var2 = 0; var2 < var1; ++var2) {
                   byte var3 = var0.readByte();
-                  GameMidlet.a_str2[_v.i().O[4]][var2] = new String[var3 + 1];
-                  GameMidlet.a_str2[_v.i().O[4]][var2][0] = var0.readUTF();
-                  GameMidlet.b_str3[_v.i().O[4]][var2] = new String[var3];
-                  GameMidlet.a_str2[_v.i().O[4]][var2] = new int[var3];
+                  GameMidlet.a_str3[_v.i_v().O[4]][var2] = new String[var3 + 1];
+                  GameMidlet.a_str3[_v.i_v().O[4]][var2][0] = var0.readUTF();
+                  GameMidlet.b_str3[_v.i_v().O[4]][var2] = new String[var3];
+                  GameMidlet.a_int3[_v.i_v().O[4]][var2] = new int[var3];
                   int var4 = 0;
 
                   try {
                      while(var4 < var3) {
-                        GameMidlet.a_str2[_v.i().O[4]][var2][var4 + 1] = var0.readUTF();
-                        GameMidlet.b_str3[_v.i().O[4]][var2][var4] = var0.readUTF();
-                        GameMidlet.a_str2[_v.i().O[4]][var2][var4] = var0.readInt();
+                        GameMidlet.a_str3[_v.i_v().O[4]][var2][var4 + 1] = var0.readUTF();
+                        GameMidlet.b_str3[_v.i_v().O[4]][var2][var4] = var0.readUTF();
+                        GameMidlet.a_int3[_v.i_v().O[4]][var2][var4] = var0.readInt();
                         ++var4;
                      }
                   } catch (IOException var6) {
@@ -911,7 +911,7 @@ public final class k9 {
       do {
          int var34 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var34 = var11++;
          long var64 = (((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L) ^ var8;
          boolean var54 = true;
@@ -931,7 +931,7 @@ public final class k9 {
       while(true) {
          int var36 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var27 = var6;
          var36 = var3++;
          long var46 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -969,7 +969,7 @@ public final class k9 {
 
             var36 = var2;
             var2 += 8;
-            var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var27 = var6;
             var36 = var3++;
             var46 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -978,8 +978,8 @@ public final class k9 {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int a(int var0, long var1) {

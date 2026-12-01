@@ -61,7 +61,7 @@ public final class _l extends _j {
       if (d == null) {
          String[] var2 = c;
          cs.F(var2[1]);
-         t.j(var2[0], 13 * _9.j, 11 * _9.j);
+         avatar.t.j(var2[0], 13 * _9.j, 11 * _9.j);
          cs.V();
 
          try {
@@ -464,7 +464,7 @@ public final class _l extends _j {
    public static void G() {
       if (l && _v.P) {
          _v.P = false;
-         _v.i().O[4] = 0;
+         _v.i_v().O[4] = 0;
          vo.n.f();
          x();
       }
@@ -492,7 +492,7 @@ public final class _l extends _j {
       while(true) {
          int var26 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var19 = var6;
          var26 = var3++;
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -523,7 +523,7 @@ public final class _l extends _j {
 
             var26 = var2;
             var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var19 = var6;
             var26 = var3++;
             var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -532,8 +532,8 @@ public final class _l extends _j {
       }
    }
 
-   private static IOException a(IOException var0) {
-      return var0;
+   private static RuntimeException a(IOException var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

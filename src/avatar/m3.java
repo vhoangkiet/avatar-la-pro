@@ -26,7 +26,7 @@ public final class m3 extends mf {
    }
 
    public final void V(Graphics var1) {
-      if (_v.i().O[1] != 1 && vo.Gx == null && super.H * mb.P >= qq.W().u && super.H * mb.P <= qq.W().u + vo.N && super.G * mb.P >= qq.W().g && super.G * mb.P <= qq.W().g + vo.m + 10 && vo.GB != _k.D()) {
+      if (_v.i_v().O[1] != 1 && vo.Gx == null && super.H * mb.P >= qq.W().u && super.H * mb.P <= qq.W().u + vo.N && super.G * mb.P >= qq.W().g && super.G * mb.P <= qq.W().g + vo.m + 10 && vo.GB != _k.D()) {
          var1.drawImage(m9.v, super.H * mb.P, super.G * mb.P, 3);
          if (_w.S().wt != null) {
             int var2 = super.H * mb.P;

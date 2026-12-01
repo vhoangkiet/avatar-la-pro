@@ -31,7 +31,7 @@ public final class s_ extends el implements tt {
       w = new s_();
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

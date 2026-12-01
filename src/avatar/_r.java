@@ -65,7 +65,7 @@ public final class _r extends _j {
                if (!this.O) {
                   this.O = true;
                   this.G();
-                  super.K = 1 + tn.W(GameMidlet.a_str2[_v.i().O[4]][this.e].length - 1);
+                  super.K = 1 + tn.W(GameMidlet.a_str3[_v.i_v().O[4]][this.e].length - 1);
                   this.w();
                   return;
                }
@@ -78,32 +78,32 @@ public final class _r extends _j {
 
             while(true) {
                vo.k(cx.p);
-               if (var7.q >= GameMidlet.a_str2[_v.i().O[4]].length) {
+               if (var7.q >= GameMidlet.a_str2[_v.i_v().O[4]].length) {
                   vo.I(cx.Gh);
                   var7.q = 0;
                   return;
                }
 
                String var8;
-               if ((var8 = GameMidlet.a_get(GameMidlet.a_str2[_v.i().O[4]][var7.q])) != null) {
-                  var8 = vo.S.d(var8, "*");
-                  GameMidlet.a_str2[_v.i().O[4]] = new int[var8.length - 1][];
-                  GameMidlet.b_str3[_v.i().O[4]] = new String[var8.length - 1][];
-                  GameMidlet.a_str2[_v.i().O[4]] = new String[var8.length - 1][];
+               if ((var8 = GameMidlet.a_get(GameMidlet.a_str2[_v.i_v().O[4]][var7.q])) != null) {
+                  String[] var9 = vo.S.d(var8, "*");
+                  GameMidlet.a_int3[_v.i_v().O[4]] = new int[var9.length - 1][];
+                  GameMidlet.b_str3[_v.i_v().O[4]] = new String[var9.length - 1][];
+                  GameMidlet.a_str3[_v.i_v().O[4]] = new String[var9.length - 1][];
 
-                  for(int var3 = 1; var3 < var8.length; ++var3) {
-                     String[] var4 = vo.S.d(var8[var3], "\n");
-                     GameMidlet.a_str2[_v.i().O[4]][var3 - 1] = new String[var4.length - 1];
-                     GameMidlet.b_str3[_v.i().O[4]][var3 - 1] = new String[var4.length - 2];
-                     GameMidlet.a_str2[_v.i().O[4]][var3 - 1] = new int[var4.length - 2];
-                     GameMidlet.a_str2[_v.i().O[4]][var3 - 1][0] = var4[0];
+                  for(int var3 = 1; var3 < var9.length; ++var3) {
+                     String[] var4 = vo.S.d(var9[var3], "\n");
+                     GameMidlet.a_str3[_v.i_v().O[4]][var3 - 1] = new String[var4.length - 1];
+                     GameMidlet.b_str3[_v.i_v().O[4]][var3 - 1] = new String[var4.length - 2];
+                     GameMidlet.a_int3[_v.i_v().O[4]][var3 - 1] = new int[var4.length - 2];
+                     GameMidlet.a_str3[_v.i_v().O[4]][var3 - 1][0] = var4[0];
 
                      for(int var5 = 1; var5 < var4.length - 1; ++var5) {
                         String[] var6 = vo.S.d(var4[var5], ":");
-                        GameMidlet.a_str2[_v.i().O[4]][var3 - 1][var5] = var6[0];
-                        GameMidlet.b_str3[_v.i().O[4]][var3 - 1][var5 - 1] = var6[1];
+                        GameMidlet.a_str3[_v.i_v().O[4]][var3 - 1][var5] = var6[0];
+                        GameMidlet.b_str3[_v.i_v().O[4]][var3 - 1][var5 - 1] = var6[1];
                         var6[2] = var6[2].substring(0, var6[2].length() - 1);
-                        GameMidlet.a_str2[_v.i().O[4]][var3 - 1][var5 - 1] = Integer.parseInt(var6[2]);
+                        GameMidlet.a_int3[_v.i_v().O[4]][var3 - 1][var5 - 1] = Integer.parseInt(var6[2]);
                      }
                   }
 
@@ -153,7 +153,7 @@ public final class _r extends _j {
       u = w1.W().T + 4;
       S = w1.W().R + w1.o + _9.M;
       I = w1.W().V - (w1.o + (_9.M << 1));
-      l = GameMidlet.a_str2[_v.i().O[4]].length * _j.i + (this.O ? GameMidlet.a_str2[_v.i().O[4]][this.e].length * _j.i : 0) - I;
+      l = GameMidlet.a_str3[_v.i_v().O[4]].length * _j.i + (this.O ? GameMidlet.a_str3[_v.i_v().O[4]][this.e].length * _j.i : 0) - I;
       L = 0;
       a = 0;
       if (l < 0) {
@@ -211,19 +211,19 @@ public final class _r extends _j {
 
    private void v(int var1) {
       this.e = var1;
-      if (this.e >= GameMidlet.a_str2[_v.i().O[4]].length) {
+      if (this.e >= GameMidlet.a_str3[_v.i_v().O[4]].length) {
          this.e = 0;
       }
 
       if (this.e < 0) {
-         this.e = GameMidlet.a_str2[_v.i().O[4]].length - 1;
+         this.e = GameMidlet.a_str3[_v.i_v().O[4]].length - 1;
       }
 
    }
 
    public final void Z(int var1, boolean var2) {
       super.K = var1;
-      if (super.K >= GameMidlet.a_str2[_v.i().O[4]][this.e].length || super.K <= 0) {
+      if (super.K >= GameMidlet.a_str3[_v.i_v().O[4]][this.e].length || super.K <= 0) {
          super.K = 0;
          if (var2) {
             this.O = false;
@@ -297,7 +297,7 @@ public final class _r extends _j {
                   }
                }
 
-               if (var6 >= 0 && var6 < GameMidlet.a_str2[_v.i().O[4]].length) {
+               if (var6 >= 0 && var6 < GameMidlet.a_str3[_v.i_v().O[4]].length) {
                   this.e = var6;
                }
             }
@@ -339,7 +339,7 @@ public final class _r extends _j {
                   label92: {
                      int var8 = (L + vo.D - S) / _j.i;
                      if (this.O) {
-                        if (var8 - this.e > 0 && var8 - this.e < GameMidlet.a_str2[_v.i().O[4]][this.e].length) {
+                        if (var8 - this.e > 0 && var8 - this.e < GameMidlet.a_str3[_v.i_v().O[4]][this.e].length) {
                            super.K = var8 - this.e;
                            this.K(0, -1);
                            if (!var1) {
@@ -354,20 +354,20 @@ public final class _r extends _j {
                            var2 = true;
                         }
 
-                        if (var8 < GameMidlet.a_str2[_v.i().O[4]][this.e].length - this.e || var8 >= GameMidlet.a_str2[_v.i().O[4]][this.e].length - 1 + GameMidlet.a_str2[_v.i().O[4]].length) {
+                        if (var8 < GameMidlet.a_str3[_v.i_v().O[4]][this.e].length - this.e || var8 >= GameMidlet.a_str3[_v.i_v().O[4]][this.e].length - 1 + GameMidlet.a_str3[_v.i_v().O[4]].length) {
                            break label92;
                         }
 
                         this.O = false;
                         super.K = 0;
-                        this.e = var8 - GameMidlet.a_str2[_v.i().O[4]][this.e].length + 1;
+                        this.e = var8 - GameMidlet.a_str3[_v.i_v().O[4]][this.e].length + 1;
                         var2 = true;
                         if (!var1) {
                            break label92;
                         }
                      }
 
-                     if (var8 >= 0 && var8 < GameMidlet.a_str2[_v.i().O[4]].length) {
+                     if (var8 >= 0 && var8 < GameMidlet.a_str3[_v.i_v().O[4]].length) {
                         this.e = var8;
                         this.K(0, -1);
                      }
@@ -417,12 +417,12 @@ public final class _r extends _j {
 
       int var2 = (_j.i - _9.U) / 2;
 
-      for(int var3 = 0; var3 < GameMidlet.a_str2[_v.i().O[4]].length; ++var3) {
-         vo.S.R(var1, GameMidlet.a_str2[_v.i().O[4]][var3][0], 24 * _9.j, var2, 0);
+      for(int var3 = 0; var3 < GameMidlet.a_str3[_v.i_v().O[4]].length; ++var3) {
+         vo.S.R(var1, GameMidlet.a_str3[_v.i_v().O[4]][var3][0], 24 * _9.j, var2, 0);
          var2 += _j.i;
          if (this.O && this.e == var3) {
-            for(int var4 = 1; var4 < GameMidlet.a_str2[_v.i().O[4]][var3].length; ++var4) {
-               vo.S.R(var1, GameMidlet.a_str2[_v.i().O[4]][var3][var4], 36 * _9.j, var2, 0);
+            for(int var4 = 1; var4 < GameMidlet.a_str3[_v.i_v().O[4]][var3].length; ++var4) {
+               vo.S.R(var1, GameMidlet.a_str3[_v.i_v().O[4]][var3][var4], 36 * _9.j, var2, 0);
                var1.drawImage(this.Z, 24 * _9.j, var2 + _9.U / 2, 3);
                var2 += _j.i;
             }
@@ -453,7 +453,7 @@ public final class _r extends _j {
       while(true) {
          var19 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var6;
          var19 = var3++;
          long var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -482,7 +482,7 @@ public final class _r extends _j {
 
             var19 = var2;
             var2 += 8;
-            var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var6;
             var19 = var3++;
             var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

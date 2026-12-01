@@ -10,7 +10,7 @@ public final class sm extends el implements tt {
    public static void y() {
       _u.q = (int)c;
       _g.P = 1;
-      _i.C(0, _3.f());
+      _i.C(0, _3.f_static());
       s7.g.C = L;
    }
 
@@ -44,7 +44,7 @@ public final class sm extends el implements tt {
                      var32 = var1.A.readInt();
                      vo.p();
                      _u.a();
-                     _3.f().p(var32, var3, var27);
+                     _3.f_static().p(var32, (byte)var3, var27);
                      break;
                   }
 
@@ -85,8 +85,8 @@ public final class sm extends el implements tt {
 
                      var35 = var1.A.readInt();
                      _u.Q3 = true;
-                     _3.f().Y(var3, var31, var35);
-                     _3.f().O();
+                     _3.f_static().Y(var3, var31, var35);
+                     _3.f_static().O();
                      break;
                   }
 
@@ -95,11 +95,11 @@ public final class sm extends el implements tt {
                   var3 = var1.A.readInt();
                   var4 = var1.A.readInt();
                   boolean var30 = var1.A.readBoolean();
-                  _3.f().D(var3, var4, var30);
+                  _3.f_static().D(var3, var4, var30);
                   return;
                case 50:
-                  _3.f().Rp = false;
-                  _3.f();
+                  _3.f_static().Rp = false;
+                  _3.f_static();
                   _3.y();
                   if (var1.A.available() <= 0) {
                      return;
@@ -129,7 +129,7 @@ public final class sm extends el implements tt {
                            }
                         }
 
-                        _3.f().p(var3, var29);
+                        _3.f_static().p(var3, var29);
                         break;
                      }
 
@@ -140,7 +140,7 @@ public final class sm extends el implements tt {
                   var4 = var1.A.readByte();
                   int var28 = var1.A.readInt();
                   int var6 = var1.A.readInt();
-                  _3.f();
+                  _3.f_static();
                   _3.w(var3, (byte)var4, var28, var6);
                   return;
                case 53:
@@ -175,13 +175,13 @@ public final class sm extends el implements tt {
                      }
 
                      vo.p();
-                     _3.f();
+                     _3.f_static();
                      _3.y();
                   }
 
                   try {
                      if (var22 != null) {
-                        _3.f().p(var3, var22);
+                        _3.f_static().p(var3, var22);
                      }
                   } catch (Exception var9) {
                      throw a(var9);
@@ -191,7 +191,7 @@ public final class sm extends el implements tt {
                   return;
                case 54:
                   String var15 = var1.A.readUTF();
-                  _3.f().c(var15);
+                  _3.f_static().c(var15);
                default:
             }
          }
@@ -211,7 +211,7 @@ public final class sm extends el implements tt {
                      L = new sm();
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

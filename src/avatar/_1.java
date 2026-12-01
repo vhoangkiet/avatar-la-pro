@@ -123,19 +123,20 @@ public final class _1 extends _4 {
 
    private void N(String var1, String var2, int var3) {
       boolean var4 = false;
+      String[] var1arr;
       if (((String)var1).indexOf(c) != -1) {
          var4 = true;
-         var1 = vo.GO.K(var1, this.q - 30 - 8 * _9.j);
+         var1arr = vo.GO.K(var1, this.q - 30 - 8 * _9.j);
       } else {
-         var1 = vo.S.K(var1, this.q - 30 - 8 * _9.j);
+         var1arr = vo.S.K(var1, this.q - 30 - 8 * _9.j);
       }
 
-      for(int var5 = 0; var5 < var1.length; ++var5) {
+      for(int var5 = 0; var5 < var1arr.length; ++var5) {
          int var6;
          if (var4) {
-            var6 = vo.GO.Q(var1[var5]);
+            var6 = vo.GO.Q(var1arr[var5]);
          } else {
-            var6 = vo.S.Q(var1[var5]);
+            var6 = vo.S.Q(var1arr[var5]);
          }
 
          if (var6 > this.L) {
@@ -143,7 +144,7 @@ public final class _1 extends _4 {
          }
 
          mh var8;
-         (var8 = new mh(this.y, this.p += b, var2 + var1[var5])).T = var3;
+         (var8 = new mh(this.y, this.p += b, var2 + var1arr[var5])).T = var3;
          this.r.addElement(var8);
       }
 
@@ -331,7 +332,7 @@ public final class _1 extends _4 {
                      while(true) {
                         var22 = var4;
                         var4 += 8;
-                        byte[] var9 = var6.substring(var22, var4).getBytes("ISO-8859-1");
+                        byte[] var9 = var6.substring(var22, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         long[] var10000 = var8;
                         var22 = var5++;
                         long var35 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -365,7 +366,7 @@ public final class _1 extends _4 {
 
                            var22 = var4;
                            var4 += 8;
-                           var9 = var6.substring(var22, var4).getBytes("ISO-8859-1");
+                           var9 = var6.substring(var22, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                            var10000 = var8;
                            var22 = var5++;
                            var35 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
@@ -374,8 +375,8 @@ public final class _1 extends _4 {
                      }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int a(int var0, long var1) {

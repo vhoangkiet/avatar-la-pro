@@ -140,7 +140,7 @@ public final class tn {
 
    public static void A() {
       GameMidlet.c = R(w1.U);
-      _z.Q = R(GameMidlet.b_int);
+      _z.Q = R(GameMidlet.b_str);
       d9.t = R(S);
    }
 
@@ -195,6 +195,7 @@ public final class tn {
    }
 
    public static byte[] X(String var0) {
+      byte[] var3 = null;
       try {
          RecordStore var1;
          var3 = (var1 = RecordStore.openRecordStore(a[1] + var0, false)).getRecord(1);
@@ -291,7 +292,7 @@ public final class tn {
       do {
          int var24 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var24, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var24, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var24 = var3++;
          long var47 = (((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L) ^ var0;
          boolean var39 = true;
@@ -304,8 +305,8 @@ public final class tn {
       b = new short[]{0, 18, 36, 54, 71, 89, 107, 125, 143, 160, 178, 195, 213, 230, 248, 265, 282, 299, 316, 333, 350, 367, 384, 400, 416, 433, 449, 465, 481, 496, 512, 527, 543, 558, 573, 587, 602, 616, 630, 644, 658, 672, 685, 698, 711, 724, 737, 749, 761, 773, 784, 796, 807, 818, 828, 839, 849, 859, 868, 878, 887, 896, 904, 912, 920, 928, 935, 943, 949, 956, 962, 968, 974, 979, 984, 989, 994, 998, 1002, 1005, 1008, 1011, 1014, 1016, 1018, 1020, 1022, 1023, 1023, 1024, 1024};
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int a(int var0, long var1) {

@@ -15,17 +15,17 @@ public final class kb {
 
       while(m9.r != 23) {
          vo.p();
-         Thread.sleep(b(11823, 965945678491602413L));
+         sleep(b(11823, 965945678491602413L));
          e7.R = null;
          e7.m = true;
          sr.S().S((byte)23);
-         Thread.sleep(b(20869, 1049116179195474501L));
+         sleep(b(20869, 1049116179195474501L));
          e7.m = false;
          sr var10000 = sr.S();
          byte var4 = 89;
          int[] var5;
          var10000.B(23, (var5 = h_.v(e7.R, var1)).length > 0 ? var5[c2.X().e(0, var5.length - 1)] : c2.X().e(var1, var4));
-         Thread.sleep(b(14228, 675446639116244050L));
+         sleep(b(14228, 675446639116244050L));
          if (var3) {
             break;
          }
@@ -34,18 +34,19 @@ public final class kb {
    }
 
    public void P() {
-      Thread.sleep(b(30436, 2067146068284020001L));
+      sleep(b(30436, 2067146068284020001L));
       GameMidlet.a_m6.H = a(16384, 6016551064290939494L);
       GameMidlet.a_m6.G = a(4767, 7761334366502027512L);
       d9.d9_P();
       d9.s();
-      Thread.sleep(b(17424, 1469248837424588759L));
+      sleep(b(17424, 1469248837424588759L));
       String[] var6 = a;
       String var2 = var6[3];
       boolean var10000 = _j.c();
       Vector var3 = m9.K;
       boolean var1 = var10000;
       int var4 = 0;
+      m6 var10;
 
       while(true) {
          if (var4 < var3.size()) {
@@ -79,7 +80,7 @@ public final class kb {
          this.p(var8, 8, 2136, e7.G);
       }
 
-      Thread.sleep(b(3373, 3312842549733388014L));
+      sleep(b(3373, 3312842549733388014L));
    }
 
    private void p(int var1, int var2, int var3, boolean var4) {
@@ -105,7 +106,7 @@ public final class kb {
                }
 
                sr.S().n(var1, 0, var2);
-               Thread.sleep(b(2962, 2775005976329480275L));
+               sleep(b(2962, 2775005976329480275L));
                if (!var5) {
                   continue;
                }
@@ -122,7 +123,7 @@ public final class kb {
 
          while(var2 < 50) {
             sa.r().f(var1, 1);
-            Thread.sleep(b(30032, 4026671570026534548L));
+            sleep(b(30032, 4026671570026534548L));
             ++var2;
             if (var5) {
                break;
@@ -154,7 +155,7 @@ public final class kb {
       do {
          int var34 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var34, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          var34 = var11++;
          long var64 = (((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L) ^ var8;
          boolean var54 = true;
@@ -174,7 +175,7 @@ public final class kb {
       while(true) {
          int var36 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var27 = var6;
          var36 = var3++;
          long var46 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -188,6 +189,7 @@ public final class kb {
                   if (var2 >= var5) {
                      d = var6;
                      e = new Long[8];
+                     break label49;
                   }
                   break;
                default:
@@ -203,7 +205,7 @@ public final class kb {
 
             var36 = var2;
             var2 += 8;
-            var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var27 = var6;
             var36 = var3++;
             var46 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -228,5 +230,13 @@ public final class kb {
       }
 
       return e[var3];
+   }
+
+   private static void sleep(long var0) {
+      try {
+         Thread.sleep(var0);
+      } catch (InterruptedException var2) {
+         throw new RuntimeException(var2);
+      }
    }
 }

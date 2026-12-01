@@ -186,11 +186,11 @@ public final class t6 {
       } else if (var2 instanceof Integer) {
          return (Integer)var2;
       } else if (var2 instanceof Long) {
-         return (int)(Long)var2;
+         return ((Long)var2).intValue();
       } else if (var2 instanceof Float) {
-         return (int)(Float)var2;
+         return ((Float)var2).intValue();
       } else if (var2 instanceof Double) {
-         return (int)(Double)var2;
+         return ((Double)var2).intValue();
       } else if (var2 instanceof String) {
          return (int)this.y(var1);
       } else {
@@ -233,9 +233,9 @@ public final class t6 {
       } else if (var2 instanceof Long) {
          return (Long)var2;
       } else if (var2 instanceof Float) {
-         return (long)(Float)var2;
+         return ((Float)var2).longValue();
       } else if (var2 instanceof Double) {
-         return (long)(Double)var2;
+         return ((Double)var2).longValue();
       } else if (var2 instanceof String) {
          return (long)this.y(var1);
       } else {
@@ -321,7 +321,7 @@ public final class t6 {
       }
    }
 
-   private static String O(String var0) {
+   private static String O_str(String var0) {
       if (var0 != null && var0.length() != 0) {
          char var1 = 0;
          int var2 = var0.length();
@@ -398,8 +398,7 @@ public final class t6 {
 
     public final String toString() {
         try {
-            Object object = this;
-            object = ((t6)object).Y.keys();
+            Enumeration object = this.Y.keys();
             StringBuffer stringBuffer = new StringBuffer("{");
             while (true) {
                 block7: {
@@ -416,7 +415,7 @@ public final class t6 {
                     }
                 }
                 Object e10 = object.nextElement();
-                stringBuffer.append((String)t6.O_obj(e10.toString()));
+                stringBuffer.append((String)t6.O_str(e10.toString()));
                 stringBuffer.append(':');
                 stringBuffer.append(t6.y(this.Y.get(e10)));
             }
@@ -479,68 +478,66 @@ public final class t6 {
          return var5.toString();
       }
    }
-
-    private double y(String string) {
-        Object object = this.O_obj(string);
-        try {
-            if (object instanceof Byte) {
-                return ((Byte)object).byteValue();
+    static String y(Object object) {
+        block24: {
+            block23: {
+                if (object == null) return a[10];
+                try {
+                    if (!object.equals(null)) break block23;
+                    return a[10];
+                } catch (Exception exception) {
+                    throw t6.a(exception);
+                }
             }
-        }
-        catch (Exception exception) {
-            throw t6.a(exception);
-        }
-        try {
-            if (object instanceof Short) {
-                return ((Short)object).shortValue();
+            if (object instanceof ml) {
+                try {
+                    object = ((ml)object).X();
+                } catch (Exception exception) {
+                    throw new kd(exception);
+                }
+                try {
+                    if (!(object instanceof String)) throw new kd(a[29] + object);
+                    return (String)object;
+                } catch (Exception exception) {
+                    throw t6.a(exception);
+                }
             }
-        }
-        catch (Exception exception) {
-            throw t6.a(exception);
-        }
-        try {
-            if (object instanceof Integer) {
-                return ((Integer)object).intValue();
-            }
-        }
-        catch (Exception exception) {
-            throw t6.a(exception);
-        }
-        try {
-            if (object instanceof Long) {
-                return ((Long)object).longValue();
-            }
-        }
-        catch (Exception exception) {
-            throw t6.a(exception);
-        }
-        try {
-            if (object instanceof Float) {
-                return ((Float)object).floatValue();
-            }
-        }
-        catch (Exception exception) {
-            throw t6.a(exception);
-        }
-        try {
-            if (object instanceof Double) {
-                return (Double)object;
-            }
-        }
-        catch (Exception exception) {
-            throw t6.a(exception);
-        }
-        if (object instanceof String) {
             try {
-                return Double.valueOf((String)object);
-            }
-            catch (Exception exception) {
-                String[] stringArray = a;
-                throw new kd(stringArray[24] + (String)t6.O_obj(string) + stringArray[18]);
+                try {
+                    try {
+                        try {
+                            if (object instanceof Byte || object instanceof Short) return t6.m(object);
+                        } catch (Exception exception) {
+                            throw t6.a(exception);
+                        }
+                        if (object instanceof Integer) return t6.m(object);
+                    } catch (Exception exception) {
+                        throw t6.a(exception);
+                    }
+                    if (!(object instanceof Long)) break block24;
+                    return t6.m(object);
+                } catch (Exception exception) {
+                    throw t6.a(exception);
+                }
+            } catch (Exception exception) {
+                throw t6.a(exception);
             }
         }
-        String[] stringArray = a;
-        throw new kd(stringArray[24] + (String)t6.O_obj(string) + stringArray[18]);
+        try {
+            try {
+                try {
+                    if (object instanceof Boolean || object instanceof t6) return object.toString();
+                } catch (Exception exception) {
+                    throw t6.a(exception);
+                }
+                if (object instanceof qk) return object.toString();
+                return object.toString();
+            } catch (Exception exception) {
+                throw t6.a(exception);
+            }
+        } catch (Exception exception) {
+            throw t6.a(exception);
+        }
     }
 
     static String M(Object object, int n2, int n3) {
@@ -559,7 +556,7 @@ public final class t6 {
                     }
                     try {
                         if (object instanceof ml && (object3 = ((ml)object).X()) instanceof String) {
-                            return object3;
+                            return (String)object3;
                         }
                     }
                     catch (Exception exception) {}
@@ -699,9 +696,9 @@ public final class t6 {
                     stringBuffer.append(c10);
                     return stringBuffer2.toString();
                 }
-                object2 = t6.O_obj(object.toString());
+                object2 = t6.O_str(object.toString());
             }
-            return object2;
+            return (String)object2;
         }
         return a[22];
     }
@@ -750,7 +747,7 @@ public final class t6 {
       Z = new sh();
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

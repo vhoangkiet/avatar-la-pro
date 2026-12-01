@@ -19,7 +19,7 @@ public final class _6 extends _j {
    public static Vector W;
    public static Vector _r;
    public static Vector _S;
-   public static final Vector[] _E;
+   public static Vector[] _E;
    public static Image[] _N;
    public static String _4;
    public static Image t;
@@ -34,7 +34,7 @@ public final class _6 extends _j {
    public ta[] _C;
    public static int _K;
    public static int l;
-   private final short[] _6 = new short[]{33, 34, 35, 36, 37};
+   private final short[] _6arr = new short[]{33, 34, 35, 36, 37};
    private final short[] _T = new short[]{33, 120, 121, 122, 123};
    private final short[] _q = new short[]{33, 126, 127, 128, 129};
    private final Vector _y;
@@ -54,7 +54,7 @@ public final class _6 extends _j {
    private long b;
    private long _X;
    private static int u;
-   private static final byte[][] _B;
+   private static byte[][] _B;
    private static li _0;
    private static li e;
    private static li _p;
@@ -64,7 +64,7 @@ public final class _6 extends _j {
    public static md m;
    public final Vector _Y;
    private boolean _a;
-   private boolean _9;
+   private boolean _9b;
    public static int L;
    mq s;
    private long o;
@@ -88,8 +88,8 @@ public final class _6 extends _j {
    private static final String[] f;
    private static final long[] cb;
    private static final Integer[] db;
-   private static final long[] gb;
-   private static final Long[] hb;
+   private static long[] gb;
+   private static Long[] hb;
 
    public static _6 w() {
       try {
@@ -112,13 +112,13 @@ public final class _6 extends _j {
          String[] var1 = f;
          cs.F(var1[26]);
          t = cs.r(var1[12]);
-         _b = t.j(var1[20], 24 * _9.j, 24 * _9.j);
-         _W = t.j(var1[41], 16 * _9.j, 16 * _9.j);
+         _b = avatar.t.j(var1[20], 24 * _9.j, 24 * _9.j);
+         _W = avatar.t.j(var1[41], 16 * _9.j, 16 * _9.j);
          (_N = new Image[2])[0] = cs.r("w");
          _N[1] = cs.r("g");
-         r = t.j(var1[45], 13 * _9.j, 9 * _9.j);
-         _c = t.j("m", 27 * _9.j, 17 * _9.j);
-         _d = t.j(var1[62], 13 * _9.j, 13 * _9.j);
+         r = avatar.t.j(var1[45], 13 * _9.j, 9 * _9.j);
+         _c = avatar.t.j("m", 27 * _9.j, 17 * _9.j);
+         _d = avatar.t.j(var1[62], 13 * _9.j, 13 * _9.j);
          d = cs.r(var1[35]);
          cs.V();
       }
@@ -138,7 +138,7 @@ public final class _6 extends _j {
       this._y = new Vector();
       this._Y = new Vector();
       this._a = false;
-      this._9 = false;
+      this._9b = false;
       this.o = c(28571, 3373068209678235479L);
       this._R = new Vector();
       this._P = false;
@@ -151,7 +151,7 @@ public final class _6 extends _j {
       String[] var1 = f;
       cs.F(var1[50]);
       _Q = cs.r(var1[57]);
-      G = t.j(var1[0], 9 * _9.j, 13 * _9.j);
+      G = avatar.t.j(var1[0], 9 * _9.j, 13 * _9.j);
       cs.V();
       this.g();
       T();
@@ -187,7 +187,7 @@ public final class _6 extends _j {
     private void v() {
         Vector<l0> vector = new Vector<l0>();
         for (int i2 = 0; i2 < _2.size(); ++i2) {
-            y y2 = (y)_2.elementAt(i2);
+            avatar.y y2 = (avatar.y)_2.elementAt(i2);
             e6 e62 = _6.i(y2.B);
             try {
                 block7: {
@@ -225,8 +225,8 @@ public final class _6 extends _j {
       Vector var1 = new Vector();
 
       for(int var2 = 0; var2 < _n.size(); ++var2) {
-         y var3;
-         y var10000 = var3 = (y)_n.elementAt(var2);
+         avatar.y var3;
+         avatar.y var10000 = var3 = (avatar.y)_n.elementAt(var2);
 
          try {
             if (t1.q(var10000.B) != null) {
@@ -296,7 +296,7 @@ public final class _6 extends _j {
                                                                     catch (NumberFormatException numberFormatException) {
                                                                         throw numberFormatException;
                                                                     }
-                                                                    if (((mu)object).f == this._6[1]) break block41;
+                                                                    if (((mu)object).f == this._6arr[1]) break block41;
                                                                 }
                                                                 catch (NumberFormatException numberFormatException) {
                                                                     throw numberFormatException;
@@ -342,7 +342,7 @@ public final class _6 extends _j {
                                 mu3 = (mu)_h.elementAt(n3 - 1);
                             }
                             for (int i2 = 0; i2 < _n.size(); ++i2) {
-                                y y2 = (y)_n.elementAt(i2);
+                                avatar.y y2 = (avatar.y)_n.elementAt(i2);
                                 try {
                                     if (t1.q(y2.B) == null) continue;
                                     ((Vector)object).addElement(new ls(y2.C + "(" + y2.c + ")", i2, y2));
@@ -426,7 +426,7 @@ public final class _6 extends _j {
 
       while(var4 < _2.size()) {
          e6 var5;
-         e6 var10000 = var5 = i(((y)_2.elementAt(var4)).B);
+         e6 var10000 = var5 = i(((avatar.y)_2.elementAt(var4)).B);
 
          label34: {
             try {
@@ -460,7 +460,7 @@ public final class _6 extends _j {
     private void p(mu mu2) {
         Object object;
         Object object2;
-        Vector<li> vector;
+        Object vector;
         block58: {
             int n2;
             block60: {
@@ -595,9 +595,9 @@ public final class _6 extends _j {
             vector = new Vector<li>();
             u6 u62 = new u6(cx.Gz);
             try {
-                vector.addElement(u62);
+                ((Vector)vector).addElement(u62);
                 if (_v == GameMidlet.a_m6.Y) {
-                    vector.addElement(new ll(cx.BB, new q9(this, mu2)));
+                    ((Vector)vector).addElement(new ll(cx.BB, new q9(this, mu2)));
                 }
             }
             catch (NumberFormatException numberFormatException) {
@@ -605,7 +605,7 @@ public final class _6 extends _j {
             }
             try {
                 if (object != null) {
-                    vector.addElement((li)object);
+                    ((Vector)vector).addElement((li)object);
                 }
             }
             catch (NumberFormatException numberFormatException) {
@@ -613,8 +613,8 @@ public final class _6 extends _j {
             }
             for (int i2 = 0; i2 < _2.size(); ++i2) {
                 block62: {
-                    object2 = (y)_2.elementAt(i2);
-                    object = _6.i(((y)object2).B);
+                    object2 = (avatar.y)_2.elementAt(i2);
+                    object = _6.i(((avatar.y)object2).B);
                     try {
                         try {
                             block63: {
@@ -657,10 +657,10 @@ public final class _6 extends _j {
                         throw numberFormatException;
                     }
                 }
-                object2 = ((e6)object).w + "(" + ((y)object2).c + ")";
-                vector.addElement(new l0((String)object2, i2, (e6)object));
+                object2 = ((e6)object).w + "(" + ((avatar.y)object2).c + ")";
+                ((Vector)vector).addElement(new l0((String)object2, i2, (e6)object));
             }
-            _6.i(vector);
+            _6.i((Vector)vector);
         }
     }
 
@@ -670,7 +670,7 @@ public final class _6 extends _j {
          var1 += var1 / 3;
       }
 
-      __.G().p(var0, vo.f, var1, var1);
+      avatar.__.G().p(var0, vo.f, var1, var1);
    }
 
    public final void d(int var1) {
@@ -751,7 +751,7 @@ public final class _6 extends _j {
                                                                         throw a(var2);
                                                                      }
 
-                                                                     _z.C().h();
+                                                                     avatar._z.C().h();
                                                                      if (_U == 0) {
                                                                         ep var5;
                                                                         (var5 = ep.u()).W((byte)92);
@@ -767,7 +767,7 @@ public final class _6 extends _j {
                                                                   return;
                                                                }
 
-                                                               r.c().A(false);
+                                                               avatar.r.c().A(false);
                                                                return;
                                                             }
 
@@ -795,7 +795,7 @@ public final class _6 extends _j {
                                                 return;
                                              }
 
-                                             _c.R().A(true);
+                                             avatar._c._c_R().A(true);
                                              return;
                                           }
 
@@ -848,7 +848,7 @@ public final class _6 extends _j {
       }
 
       ep.u().G((short)-1);
-      _z.C().h();
+      avatar._z.C().h();
    }
 
     public final void j(int var1_1, int var2_7) {
@@ -882,7 +882,7 @@ public final class _6 extends _j {
         while (true) {
             boolean bl = false;
             for (int i2 = 0; i2 < _2.size(); ++i2) {
-                y y2 = (y)_2.elementAt(i2);
+                avatar.y y2 = (avatar.y)_2.elementAt(i2);
                 _6.i(y2.B);
                 if (y2.B != n2) continue;
                 de.Y = true;
@@ -951,8 +951,8 @@ public final class _6 extends _j {
       Vector var1 = new Vector();
 
       for(int var2 = 0; var2 < _n.size(); ++var2) {
-         y var3;
-         y var10000 = var3 = (y)_n.elementAt(var2);
+         avatar.y var3;
+         avatar.y var10000 = var3 = (avatar.y)_n.elementAt(var2);
 
          try {
             if (t1.q(var10000.B) != null) {
@@ -970,7 +970,7 @@ public final class _6 extends _j {
         block12: {
             int n3;
             int n4;
-            y y2 = y.w(_n, s10);
+            avatar.y y2 = avatar.y.w(_n, s10);
             try {
                 n3 = n4 = y2 != null ? y2.c : 0;
             }
@@ -1099,7 +1099,7 @@ public final class _6 extends _j {
         }
     }
 
-    public static int int_Q(int n2) {
+    public static int int_Q2(int n2) {
         int n3 = 1;
         while (true) {
             block5: {
@@ -1137,9 +1137,9 @@ public final class _6 extends _j {
                 }
                 try {
                     String[] stringArray = f;
-                    object = r.I.V(stringArray[14]);
+                    object = avatar.r.I.V(stringArray[14]);
                     sa.r().F(Integer.parseInt(((qk)object).P(0)), (byte)Integer.parseInt(((qk)object).P(1)), Integer.parseInt(((qk)object).P(2)));
-                    object = r.I.V(stringArray[22]);
+                    object = avatar.r.I.V(stringArray[22]);
                     sr.S().C(Integer.parseInt(((qk)object).P(0)), Integer.parseInt(((qk)object).P(1)), Integer.parseInt(((qk)object).P(2)));
                 }
                 catch (NumberFormatException numberFormatException) {
@@ -1201,7 +1201,7 @@ public final class _6 extends _j {
                     throw numberFormatException;
                 }
             }
-            _z.C().h();
+            avatar._z.C().h();
         }
         _6.W();
         _6.H(1000);
@@ -1209,7 +1209,6 @@ public final class _6 extends _j {
     }
 
    static void Z(_6 var0, int var1) {
-      Q(var1);
    }
 
     static void J(_6 _62, int n2, int n3) {
@@ -1271,7 +1270,7 @@ public final class _6 extends _j {
         catch (NumberFormatException numberFormatException) {
             throw numberFormatException;
         }
-        y y2 = (y)_n.elementAt(n2);
+        avatar.y y2 = (avatar.y)_n.elementAt(n2);
         try {
             if (!_6.F(y2.B, _h.size())) {
                 vo.I(f[61]);
@@ -1325,7 +1324,7 @@ public final class _6 extends _j {
                             throw numberFormatException;
                         }
                     }
-                    mu2.V = -1;
+                    ((mu)_h.elementAt(n5)).V = -1;
                     bl = true;
                     ep.u().B(_v, n5, y2.B);
                 }
@@ -1492,7 +1491,7 @@ public final class _6 extends _j {
          throw a(var2);
       }
 
-      y var3 = (y)_n.elementAt(var0);
+      avatar.y var3 = (avatar.y)_n.elementAt(var0);
       ep.u().B(_v, var1, var3.B);
    }
 
@@ -1541,7 +1540,7 @@ public final class _6 extends _j {
       GameMidlet.a_m6.V = this.P.e * m9.z;
       if (GameMidlet.a_m6.r == 2) {
          m6 var4;
-         (var4 = GameMidlet.a).V = var4.V + m9.z;
+         (var4 = GameMidlet.a_m6).V = var4.V + m9.z;
       }
 
    }
@@ -1574,7 +1573,7 @@ public final class _6 extends _j {
                     throw numberFormatException;
                 }
                 try {
-                    if (m9.d[n3 * m9.h + n2] == this._6[0]) {
+                    if (m9.d[n3 * m9.h + n2] == this._6arr[0]) {
                         m9.c(m9.i);
                         return;
                     }
@@ -1627,7 +1626,7 @@ public final class _6 extends _j {
         throw new IllegalStateException("Decompilation failed");
     }
 
-   private void J() {
+   private void J_void() {
       try {
          if (_H) {
             this.j(10, -1);
@@ -1643,7 +1642,7 @@ public final class _6 extends _j {
          this._y.removeElement(var1);
       } else {
          try {
-            if (this._9) {
+            if (this._9b) {
                this.m();
             }
 
@@ -1957,7 +1956,7 @@ public final class _6 extends _j {
       for(int var10 = 0; var10 < var9; ++var10) {
          k7 var6;
          y var12;
-         k7 var10000 = var6 = t1.q((var12 = (y)_n.elementAt(var10)).B);
+         k7 var10000 = var6 = t1.q((var12 = (avatar.y)_n.elementAt(var10)).B);
 
          try {
             if (var10000 != null) {
@@ -1973,7 +1972,7 @@ public final class _6 extends _j {
 
       try {
          while(var4 < _z.size()) {
-            k((y)_z.elementAt(var4));
+            k((avatar.y)_z.elementAt(var4));
             ++var4;
          }
       } catch (NumberFormatException var7) {
@@ -1984,7 +1983,7 @@ public final class _6 extends _j {
       _f = var3;
    }
 
-    private static void k(y y2) {
+    private static void k(avatar.y y2) {
         block11: {
             block13: {
                 block12: {
@@ -2050,7 +2049,7 @@ public final class _6 extends _j {
       return null;
    }
 
-    public static void t(y y2, int n2, int n3, int n4) {
+    public static void t(avatar.y y2, int n2, int n3, int n4) {
         block16: {
             block20: {
                 block19: {
@@ -2061,7 +2060,7 @@ public final class _6 extends _j {
                                 try {
                                     try {
                                         GameMidlet.a_m6.Q(n2, n3, n4);
-                                        _z.aI = true;
+                                        avatar._z.aI = true;
                                         if (y2.B < 50 || y2.B > 100) break block15;
                                     }
                                     catch (NumberFormatException numberFormatException) {
@@ -2080,10 +2079,10 @@ public final class _6 extends _j {
                             catch (NumberFormatException numberFormatException) {
                                 throw numberFormatException;
                             }
-                            object = y.w(_2, y2.B);
+                            object = avatar.y.w(_2, y2.B);
                             try {
                                 if (object == null) break block18;
-                                ((y)object).c += y2.c;
+                                ((avatar.y)object).c += y2.c;
                                 break block16;
                             }
                             catch (NumberFormatException numberFormatException) {
@@ -2101,7 +2100,7 @@ public final class _6 extends _j {
                     catch (NumberFormatException numberFormatException) {
                         throw numberFormatException;
                     }
-                    y y3 = y.w(_n, y2.B);
+                    avatar.y y3 = avatar.y.w(_n, y2.B);
                     try {
                         if (y3 == null) break block19;
                         y3.c += y2.c;
@@ -2125,7 +2124,7 @@ public final class _6 extends _j {
         }
     }
 
-    public final void K(int n2, Vector vector, Vector object, byte by, byte by2, short s10, int n3) {
+    public final void K(int n2, Vector vector, Object object, byte by, byte by2, short s10, int n3) {
         block66: {
             block67: {
                 block77: {
@@ -2148,7 +2147,7 @@ public final class _6 extends _j {
                                 _v = n2;
                                 if (n2 != GameMidlet.a_m6.Y) {
                                     String string;
-                                    m6 m62 = _c.V(n2);
+                                    m6 m62 = avatar._c.V(n2);
                                     try {
                                         if (m62 == null) {
                                             vo.I(cx.d2);
@@ -2173,7 +2172,7 @@ public final class _6 extends _j {
                                     catch (Exception exception) {
                                         throw exception;
                                     }
-                                    _62._w = string;
+                                    this._w = string;
                                     _E[0].removeAllElements();
                                     _E[1].removeAllElements();
                                 } else {
@@ -2189,7 +2188,7 @@ public final class _6 extends _j {
                                     if (_S.size() != 0) break block65;
                                     break block76;
                                 }
-                                _S = object;
+                                _S = (Vector)object;
                             }
                             catch (Exception exception) {
                                 throw exception;
@@ -2225,11 +2224,11 @@ public final class _6 extends _j {
                     _K = _6.b(2783, 7169286684905239092L);
                     n2 = _6._A.e / 24;
                     int n5 = _6._J.e / 24 + 2;
-                    object = m9.u_stream(25);
-                    m9.d = new short[((InputStream)object).available()];
+                    InputStream is = m9.u_stream(25);
+                    m9.d = new short[is.available()];
                     try {
                         for (by = 0; by < m9.d.length; by = (byte)(by + 1)) {
-                            m9.d[by] = (short)((InputStream)object).read();
+                            m9.d[by] = (short)is.read();
                         }
                     }
                     catch (Exception exception) {
@@ -2427,7 +2426,7 @@ public final class _6 extends _j {
       return var0;
    }
 
-   public static int t() {
+   public static int t_int() {
       int var0 = 0;
 
       for(int var1 = 0; var1 < _S.size(); ++var1) {
@@ -2605,8 +2604,8 @@ public final class _6 extends _j {
          throw a(var5);
       }
 
-      y var3;
-      if ((var3 = y.w(_n, var2)) != null) {
+      avatar.y var3;
+      if ((var3 = avatar.y.w(_n, var2)) != null) {
          mu var6;
          mu var10000 = var6 = (mu)_h.elementAt(var1);
 
@@ -2728,7 +2727,7 @@ public final class _6 extends _j {
          throw a(var4);
       }
 
-      var1.f = this._6[var2];
+      var1.f = this._6arr[var2];
    }
 
    public static void L(int var0, int var1) {
@@ -2782,7 +2781,7 @@ public final class _6 extends _j {
             }
          } else {
             y var12;
-            y var16 = var12 = y.w(_z, var11.V);
+            y var16 = var12 = avatar.y.w(_z, var11.V);
 
             try {
                if (var16 != null) {
@@ -2823,8 +2822,8 @@ public final class _6 extends _j {
       }
 
       ul var2 = t1.L(var7.A);
-      y var3;
-      y var10000 = var3 = y.w(_z, var2.p);
+      avatar.y var3;
+      avatar.y var10000 = var3 = avatar.y.w(_z, var2.p);
 
       label39: {
          try {
@@ -2918,15 +2917,15 @@ public final class _6 extends _j {
             }
             try {
                 try {
-                    _z.C().P();
-                    _z.C().Q(new String[]{cx.GY, cx.JN, cx.Gd}, new Vector[]{vector, this.B(), this.o()}, null);
+                    avatar._z.C().P();
+                    avatar._z.C().Q(new String[]{cx.GY, cx.JN, cx.Gd}, new Vector[]{vector, this.B(), this.o()}, null);
                     if (!vo.Gh || d4.x) break block6;
                 }
                 catch (NumberFormatException numberFormatException) {
                     throw numberFormatException;
                 }
                 vo.Gx = new d4();
-                vo.Gx.U(_z.ah);
+                vo.Gx.U(avatar._z.ah);
             }
             catch (NumberFormatException numberFormatException) {
                 throw numberFormatException;
@@ -2970,7 +2969,7 @@ public final class _6 extends _j {
 
       for(int var3 = 0; var3 < var2; ++var3) {
          y var4;
-         y var10000 = var4 = (y)_z.elementAt(var3);
+         avatar.y var10000 = var4 = (avatar.y)_z.elementAt(var3);
 
          try {
             if (t1.q(var10000.B) == null && var4.B < 50) {
@@ -2986,7 +2985,7 @@ public final class _6 extends _j {
 
       for(int var8 = 0; var8 < _f.size(); ++var8) {
          y var9;
-         e6 var10 = i((var9 = (y)_f.elementAt(var8)).B);
+         e6 var10 = i((var9 = (avatar.y)_f.elementAt(var8)).B);
          StringBuffer var11 = new StringBuffer();
          String[] var6 = f;
          var11.append(var6[11]).append(var10).append(var6[36]).append(var9.B).toString();
@@ -3009,8 +3008,8 @@ public final class _6 extends _j {
       Vector var1 = new Vector();
 
       for(int var2 = 0; var2 < _n.size(); ++var2) {
-         y var3;
-         if (t1.q((var3 = (y)_n.elementAt(var2)).B) != null) {
+         avatar.y var3;
+         if (t1.q((var3 = (avatar.y)_n.elementAt(var2)).B) != null) {
             lu var8 = new lu("", var2, var3, var2);
             var1.addElement(var8);
          }
@@ -3021,8 +3020,8 @@ public final class _6 extends _j {
          var1.addElement(var9);
       }
 
-      _z.C().P();
-      _z.C().Q(new String[]{cx.Gd, cx.dI}, new Vector[]{this.o(), var1}, (Vector)null);
+      avatar._z.C().P();
+      avatar._z.C().Q(new String[]{cx.Gd, cx.dI}, new Vector[]{this.o(), var1}, (Vector)null);
       int var7 = 0;
 
       try {
@@ -3044,12 +3043,12 @@ public final class _6 extends _j {
                     try {
                         try {
                             try {
-                                if (n3 == 3 || _z.Q()) break block11;
+                                if (n3 == 3 || avatar._z.Q()) break block11;
                             }
                             catch (NumberFormatException numberFormatException) {
                                 throw numberFormatException;
                             }
-                            _z.E();
+                            avatar._z.E();
                             if (!vo.Gh) break block12;
                         }
                         catch (NumberFormatException numberFormatException) {
@@ -3063,10 +3062,10 @@ public final class _6 extends _j {
                     }
                     --d4.P;
                 }
-                vo.Gx.U(_z.ah);
+                vo.Gx.U(avatar._z.ah);
                 return;
             }
-            int n4 = _z.X();
+            int n4 = avatar._z.X();
             int n5 = 0;
             int n6 = 0;
             if (n3 == 0) {
@@ -3131,7 +3130,7 @@ public final class _6 extends _j {
 
    public static boolean y(short var0, int var1) {
       try {
-         if (y.w(_2, var0) == null) {
+         if (avatar.y.w(_2, var0) == null) {
             return false;
          }
       } catch (NumberFormatException var2) {
@@ -3142,7 +3141,7 @@ public final class _6 extends _j {
       return false;
    }
 
-    static void f(_6 _62) {
+    static void f_2(_6 _62) {
         block19: {
             block20: {
                 Object object;
@@ -3157,9 +3156,9 @@ public final class _6 extends _j {
                 }
                 try {
                     String[] stringArray = f;
-                    object = r.I.V(stringArray[14]);
+                    object = avatar.r.I.V(stringArray[14]);
                     sa.r().F(Integer.parseInt(((qk)object).P(0)), (byte)Integer.parseInt(((qk)object).P(1)), Integer.parseInt(((qk)object).P(2)));
-                    object = r.I.V(stringArray[22]);
+                    object = avatar.r.I.V(stringArray[22]);
                     sr.S().C(Integer.parseInt(((qk)object).P(0)), Integer.parseInt(((qk)object).P(1)), Integer.parseInt(((qk)object).P(2)));
                 }
                 catch (NumberFormatException numberFormatException) {
@@ -3221,7 +3220,7 @@ public final class _6 extends _j {
                     throw numberFormatException;
                 }
             }
-            _z.C().h();
+            avatar._z.C().h();
         }
         _6.W();
         _6.H(1000);
@@ -3302,26 +3301,26 @@ public final class _6 extends _j {
         block6: {
             block7: {
                 GameMidlet.a_m6.kQ[0] = n3;
-                _z.aI = true;
+                avatar._z.aI = true;
                 vo.I(cx.dH + n2 + cx.Jd);
-                y y2 = y.w(_z, s10);
+                avatar.y y2 = avatar.y.w(_z, s10);
                 if (y2 == null) {
-                    y2 = y.w(_f, s10);
+                    y2 = avatar.y.w(_f, s10);
                     _f.removeElement(y2);
                 } else {
                     _z.removeElement(y2);
                 }
                 try {
                     try {
-                        if (vo.GB != _z.C()) break block6;
-                        _z.C().h();
+                        if (vo.GB != avatar._z.C()) break block6;
+                        avatar._z.C().h();
                         if (m9.r != 25) break block7;
                     }
                     catch (NumberFormatException numberFormatException) {
                         throw numberFormatException;
                     }
                     this.b();
-                    _z.C().I(2);
+                    avatar._z.C().I(2);
                     break block6;
                 }
                 catch (NumberFormatException numberFormatException) {
@@ -3346,8 +3345,24 @@ public final class _6 extends _j {
          m9.K.removeElement(var6);
       }
 
-      _z.aI = true;
+      avatar._z.aI = true;
       GameMidlet.a_m6.kQ[0] = var1;
+   }
+
+   public final void f(byte by) {
+      Vector<l0> vector = new Vector<l0>();
+      for (int i2 = 0; i2 < _2.size(); ++i2) {
+         y y2 = (y)_2.elementAt(i2);
+         e6 e62 = i(y2.B);
+         try {
+            if (e62.Y != by && e62.Y != 101) continue;
+            if (e62.l != 5) continue;
+         } catch (NumberFormatException numberFormatException) {
+            throw a((Exception)numberFormatException);
+         }
+         vector.addElement(new l0(e62.w + "(" + y2.c + ")", new m4(by, y2), e62));
+      }
+      avatar.__.G().p(vector, vo.f, m9.z * _9.j, m9.z * _9.j);
    }
 
    public final void f(byte var1, String var2) {
@@ -3378,7 +3393,7 @@ public final class _6 extends _j {
       return null;
    }
 
-   public final void R() {
+   public final void R_void() {
       if (GameMidlet.a_m6.Y == _v) {
          Vector var1 = new Vector();
 
@@ -3468,7 +3483,7 @@ public final class _6 extends _j {
                             }
                             ++n2;
                         }
-                        t1.v = object;
+                        t1.v = (Vector)object;
                         for (n2 = 0; n2 < t1.v.size(); ++n2) {
                             object = (l)t1.v.elementAt(n2);
                             vector2.addElement(new lo(cx.dz, new wr((l)object), (l)object, n2));
@@ -3476,7 +3491,7 @@ public final class _6 extends _j {
                         vector = new Vector<Object>();
                         try {
                             try {
-                                lz lz4;
+                                lz lz4 = null;
                                 if (q <= 0) break block15;
                                 vector.addElement(null);
                                 lz3 = lz4;
@@ -3495,26 +3510,26 @@ public final class _6 extends _j {
                     }
                     string = cx.BC;
                 }
-                lz3(string, this);
+                lz3 = new lz(string, this);
                 object = lz2;
                 vector.addElement(object);
             }
             try {
-                _z.C().P();
-                _z.C().a7 = true;
+                avatar._z.C().P();
+                avatar._z.C().a7 = true;
                 if (q > 0) {
-                    _z.C().Q(new String[]{cx.dz, cx.Jk}, new Vector[]{vector2, null}, vector);
-                    _z.C().U(new li(cx.z, 0, this), 1);
-                    _z.aw = 1;
-                    _z.C().a();
-                    _z.C().R();
+                    avatar._z.C().Q(new String[]{cx.dz, cx.Jk}, new Vector[]{vector2, null}, vector);
+                    avatar._z.C().U(new li(cx.z, 0, this), 1);
+                    avatar._z.aw = 1;
+                    avatar._z.C().a();
+                    avatar._z.C().R_void();
                     return;
                 }
             }
             catch (NumberFormatException numberFormatException) {
                 throw numberFormatException;
             }
-            _z.C().Q(new String[]{cx.dz}, new Vector[]{vector2}, null);
+            avatar._z.C().Q(new String[]{cx.dz}, new Vector[]{vector2}, null);
         }
     }
 
@@ -3534,7 +3549,7 @@ public final class _6 extends _j {
          vo.j(var1, GameMidlet.a_m6.H, GameMidlet.a_m6.G - GameMidlet.a_m6.p, 10);
          m.o = 0;
          y var6;
-         y var10000 = var6 = x(var0);
+         avatar.y var10000 = var6 = x(var0);
 
          label25: {
             try {
@@ -3559,7 +3574,7 @@ public final class _6 extends _j {
    public static y x(int var0) {
       for(int var1 = 0; var1 < _f.size(); ++var1) {
          y var2;
-         y var10000 = var2 = (y)_f.elementAt(var1);
+         avatar.y var10000 = var2 = (avatar.y)_f.elementAt(var1);
 
          try {
             if (var10000.B == var0) {
@@ -3576,7 +3591,7 @@ public final class _6 extends _j {
    public static y Z(int var0) {
       for(int var1 = 0; var1 < _z.size(); ++var1) {
          y var2;
-         y var10000 = var2 = (y)_z.elementAt(var1);
+         avatar.y var10000 = var2 = (avatar.y)_z.elementAt(var1);
 
          try {
             if (var10000.B == var0) {
@@ -3591,7 +3606,7 @@ public final class _6 extends _j {
    }
 
    public static void A() {
-      _c.R().A(true);
+      avatar._c._c_R().A(true);
    }
 
    static void f(_6 var0, byte var1, int var2) {
@@ -3626,7 +3641,7 @@ public final class _6 extends _j {
       var0.m();
    }
 
-   public static Vector c() {
+   public static Vector c_vec() {
       return _n;
    }
 
@@ -3634,7 +3649,7 @@ public final class _6 extends _j {
       var0.O(var1, var2, var3);
    }
 
-   public static String P() {
+   public static String P_str() {
       return GameMidlet.a_midlet.getAppProperty(f[47]);
    }
 
@@ -3642,7 +3657,7 @@ public final class _6 extends _j {
       Vector var1;
       Vector var10000 = var1 = new Vector();
       String[] var2 = f;
-      var10000.addElement(var2[2].concat(P()));
+      var10000.addElement(var2[2].concat(P_str()));
       var1.addElement(var2[60]);
       return var1;
    }
@@ -3733,7 +3748,7 @@ public final class _6 extends _j {
       while(true) {
          int var36 = var10;
          var10 += 8;
-         byte[] var15 = var12.substring(var36, var10).getBytes("ISO-8859-1");
+         byte[] var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var28 = var14;
          var36 = var11++;
          long var49 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -3758,7 +3773,7 @@ public final class _6 extends _j {
                      while(true) {
                         var36 = var2;
                         var2 += 8;
-                        byte[] var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+                        byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                         var28 = var6;
                         var36 = var3++;
                         var49 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -3790,6 +3805,7 @@ public final class _6 extends _j {
                                     O = -1;
                                     _D = -1;
                                     q = 0;
+                                    break label62;
                                  }
                                  break;
                               default:
@@ -3805,7 +3821,7 @@ public final class _6 extends _j {
 
                            var36 = var2;
                            var2 += 8;
-                           var7 = var4.substring(var36, var2).getBytes("ISO-8859-1");
+                           var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
                            var28 = var6;
                            var36 = var3++;
                            var49 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -3827,7 +3843,7 @@ public final class _6 extends _j {
 
             var36 = var10;
             var10 += 8;
-            var15 = var12.substring(var36, var10).getBytes("ISO-8859-1");
+            var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var28 = var14;
             var36 = var11++;
             var49 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
@@ -3836,8 +3852,8 @@ public final class _6 extends _j {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    private static int b(int var0, long var1) {

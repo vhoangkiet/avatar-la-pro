@@ -267,7 +267,7 @@ public final class d5 {
       while(true) {
          int var28 = var3;
          var3 += 8;
-         byte[] var7 = var5.substring(var28, var3).getBytes("ISO-8859-1");
+         byte[] var7 = var5.substring(var28, var3).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var20 = var0;
          var28 = var4++;
          long var38 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -298,6 +298,7 @@ public final class d5 {
                      G = (int)var0[1];
                      Q = (int)var0[3];
                      M = (int)var0[0];
+                     break label45;
                   }
                   break;
                default:
@@ -313,7 +314,7 @@ public final class d5 {
 
             var28 = var3;
             var3 += 8;
-            var7 = var5.substring(var28, var3).getBytes("ISO-8859-1");
+            var7 = var5.substring(var28, var3).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var20 = var0;
             var28 = var4++;
             var38 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -322,7 +323,7 @@ public final class d5 {
       }
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 }

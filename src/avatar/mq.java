@@ -94,7 +94,7 @@ public class mq extends m8 {
          try {
             _6.w();
             String var12;
-            if ((var5 = _6.Q(this.A) * 24 * 60 - this.E) > 1440) {
+            if ((var5 = _6.int_Q(this.A) * 24 * 60 - this.E) > 1440) {
                StringBuffer var10000 = new StringBuffer();
                String[] var7 = y;
                var12 = var10000.append(var7[1]).append(var5 / 1440 + 1).append(var7[0]).toString();
@@ -121,7 +121,7 @@ public class mq extends m8 {
             _6.G.H(0, var3 - 10 * mb.P, var4 - (22 + this.L) * mb.P - var2, 0, 3, var1);
          }
       } catch (Exception var10) {
-         throw a(var10);
+         throw new RuntimeException(var10);
       }
 
       try {
@@ -130,7 +130,7 @@ public class mq extends m8 {
          }
 
       } catch (Exception var8) {
-         throw a(var8);
+         throw new RuntimeException(var8);
       }
    }
 
@@ -244,8 +244,8 @@ public class mq extends m8 {
       this.N = 0;
    }
 
-   private static Exception a(Exception var0) {
-      return var0;
+   private static RuntimeException a(Exception var0) {
+      return var0 == null ? null : new RuntimeException(var0);
    }
 
    static {
@@ -267,7 +267,7 @@ public class mq extends m8 {
       while(true) {
          var19 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var6;
          var19 = var3++;
          long var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -281,6 +281,7 @@ public class mq extends m8 {
                   if (var2 >= var5) {
                      ab = var6;
                      db = new Integer[5];
+                     break label40;
                   }
                   break;
                default:
@@ -296,7 +297,7 @@ public class mq extends m8 {
 
             var19 = var2;
             var2 += 8;
-            var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var6;
             var19 = var3++;
             var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

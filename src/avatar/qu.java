@@ -38,9 +38,9 @@ public final class qu {
          var4 = var5 + var3.length();
       }
 
-      var1 = new String[var2.size()];
-      var2.copyInto(var1);
-      return var1;
+      String[] var1arr = new String[var2.size()];
+      var2.copyInto(var1arr);
+      return var1arr;
    }
 
    public static String Z(String var0, String var1, String var2) {
@@ -48,6 +48,7 @@ public final class qu {
       boolean var10000 = _j.R();
       StringBuffer var6 = new StringBuffer();
       boolean var3 = var10000;
+      StringBuffer var7 = null;
 
       while(true) {
          int var5;
@@ -87,6 +88,7 @@ public final class qu {
       boolean var10000 = _j.c();
       int var3 = 0;
       boolean var1 = var10000;
+      String var4;
 
       while(true) {
          if (var3 < var0.length()) {

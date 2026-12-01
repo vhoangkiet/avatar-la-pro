@@ -142,16 +142,16 @@ public final class sr extends el {
          try {
             super.R.r.writeBoolean(true);
             super.R.r.writeByte(var2.length);
-            var1 = 0;
+            int var4 = 0;
 
-            while(var1 < var2.length) {
+            while(var4 < var2.length) {
                var10000 = this;
                if (!var3) {
                   break label25;
                }
 
-               super.R.r.writeByte(var2[var1]);
-               ++var1;
+               super.R.r.writeByte(var2[var4]);
+               ++var4;
                if (!var3) {
                   break;
                }

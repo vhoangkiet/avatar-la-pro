@@ -81,7 +81,7 @@ public final class _z extends _j {
       super.P();
    }
 
-   public final void c() {
+   public final void c_void() {
       this.d = vo.m + 50;
       this.u = vo.I();
       aI = true;
@@ -106,7 +106,7 @@ public final class _z extends _j {
          case 1:
             if (x < this.l[aw].size()) {
                ((li)this.l[aw].elementAt(x)).s.l();
-               this.R();
+               this.R_void();
             }
 
             return;
@@ -313,7 +313,7 @@ public final class _z extends _j {
       }
 
       vo.G0.C(b, w1.W().R + w1.o + _9.M + (!aN && !this.aP[aw] ? 0 : f), aJ, aJ, aJ * aX, aJ * ax, aJ * 5, aY * aJ - a0, aX);
-      this.R();
+      this.R_void();
       w1.W().F(m[aw], aw);
    }
 
@@ -357,9 +357,9 @@ public final class _z extends _j {
 
    public static void W() {
       String[] var0 = cb;
-      GameMidlet.b_int = var0[1];
+      GameMidlet.b_str = var0[1];
       tn.S = var0[0];
-      w1.U = vo.i(GameMidlet.b_int, -2);
+      w1.U = vo.i(GameMidlet.b_str, -2);
    }
 
    public final void U(li var1, int var2) {
@@ -423,7 +423,7 @@ public final class _z extends _j {
             }
 
             vo.G0.G(x);
-            this.R();
+            this.R_void();
          } else if (vo.g(4)) {
             if (x % aX != 0 && aX != 1 && !I) {
                --x;
@@ -432,7 +432,7 @@ public final class _z extends _j {
             }
 
             vo.G0.G(x);
-            this.R();
+            this.R_void();
          } else if (vo.g(2)) {
             if (this.l[aw] != null && this.l[aw].size() > 0 && !I) {
                if (x / aX > 0) {
@@ -449,7 +449,7 @@ public final class _z extends _j {
             }
 
             vo.G0.G(x);
-            var6.R();
+            var6.R_void();
          } else if (vo.g(8)) {
             if (I) {
                I = false;
@@ -464,7 +464,7 @@ public final class _z extends _j {
             }
 
             vo.G0.G(x);
-            var6.R();
+            var6.R_void();
          }
 
          int var12;
@@ -486,7 +486,7 @@ public final class _z extends _j {
          s = 0;
       }
 
-      this.R();
+      this.R_void();
       D();
    }
 
@@ -497,7 +497,7 @@ public final class _z extends _j {
          }
 
          x = var1;
-         this.R();
+         this.R_void();
       }
 
    }
@@ -532,7 +532,7 @@ public final class _z extends _j {
       this.a();
    }
 
-   public final void R() {
+   public final void R_void() {
       if (this.l[aw] != null && x < this.l[aw].size()) {
          super.g = (li)this.l[aw].elementAt(x);
       } else if (this.aM != null && aw < this.aM.size()) {
@@ -631,6 +631,8 @@ public final class _z extends _j {
                }
 
                var14 = var14;
+
+               int var26;
 
                label172: {
                   while(var14 < var18) {
@@ -807,7 +809,7 @@ public final class _z extends _j {
       while(true) {
          var19 = var2;
          var2 += 8;
-         byte[] var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+         byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
          long[] var10000 = var6;
          var19 = var3++;
          long var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
@@ -849,7 +851,7 @@ public final class _z extends _j {
 
             var19 = var2;
             var2 += 8;
-            var7 = var4.substring(var19, var2).getBytes("ISO-8859-1");
+            var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
             var10000 = var6;
             var19 = var3++;
             var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;

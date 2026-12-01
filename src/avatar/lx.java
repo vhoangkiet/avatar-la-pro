@@ -11,9 +11,9 @@ final class lx implements hm {
 
    public final void l() {
       byte var2 = 0;
-      short var10000 = _j.c();
+      short var10000;
       int var3 = 0;
-      boolean var1 = (boolean)var10000;
+      boolean var1 = _j.c();
 
       while(true) {
          if (var3 < _6._2.size()) {
