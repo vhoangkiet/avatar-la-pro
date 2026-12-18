@@ -3,7 +3,7 @@ package avatar;
 import vn.lapro.GameMidlet;
 
 public class ts implements hm {
-   private final int A;
+   private int A;
 
    ts(d9 var1, int var2) {
       this.A = var2;

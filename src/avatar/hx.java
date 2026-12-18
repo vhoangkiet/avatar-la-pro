@@ -8,11 +8,11 @@ public final class hx extends Thread {
    public static int[] d;
    private static Random N;
    public static int I;
-   private static final String[] a;
-   private static final long[] b;
-   private static final Integer[] c;
-   private static final long[] e;
-   private static final Long[] f;
+   private static String[] a;
+   private static long[] b;
+   private static Integer[] c;
+   private static long[] e;
+   private static Long[] f;
 
    private int A() {
       int var1 = N.nextInt(this.x.Q.size());
@@ -62,7 +62,7 @@ public final class hx extends Thread {
       int var2 = 0;
 
       label49:
-      while(true) {
+      while (var2 < var5 || e == null) {
          int var36 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -93,6 +93,9 @@ public final class hx extends Thread {
                   var2 = 0;
             }
 
+            if (var2 >= var5) {
+               break;
+            }
             var36 = var2;
             var2 += 8;
             var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

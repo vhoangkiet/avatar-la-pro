@@ -20,5 +20,6 @@ public class sy implements q4 {
    }
 
    public sy() {
+      this.w = null;
    }
 }

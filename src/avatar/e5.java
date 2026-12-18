@@ -1,11 +1,11 @@
 package avatar;
 
 public final class e5 implements kz, vw {
-   private static final byte[] z;
-   private static final byte[] E;
-   private static final int[] C;
-   private static final int[] k;
-   private static final int[] t;
+   private static byte[] z;
+   private static byte[] E;
+   private static int[] C;
+   private static int[] k;
+   private static int[] t;
    private int X;
    private int[][] V = null;
    private int r;
@@ -13,9 +13,9 @@ public final class e5 implements kz, vw {
    private int x;
    private int H;
    private boolean f;
-   private static final String[] a;
-   private static final long[] b;
-   private static final Integer[] c;
+   private static String[] a;
+   private static long[] b;
+   private static Integer[] c;
 
    private static int P(int var0, int var1) {
       return var0 >>> var1 | var0 << -var1;
@@ -333,7 +333,7 @@ public final class e5 implements kz, vw {
       int var2 = 0;
 
       label44:
-      while(true) {
+      while (var2 < var5 || b == null) {
          int var26 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -368,6 +368,9 @@ public final class e5 implements kz, vw {
                   var2 = 0;
             }
 
+            if (var2 >= var5) {
+               break;
+            }
             var26 = var2;
             var2 += 8;
             var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

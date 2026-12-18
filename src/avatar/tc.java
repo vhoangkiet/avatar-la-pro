@@ -1,7 +1,7 @@
 package avatar;
 
 public class tc implements hm {
-   private final _b v;
+   private _b v;
    private static final String[] a;
 
    tc(kn var1, _b var2) {

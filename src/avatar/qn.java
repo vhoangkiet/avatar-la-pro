@@ -2,10 +2,10 @@ package avatar;
 
 final class qn implements Runnable {
    private final cr w;
-   private static final long[] a;
-   private static final Integer[] b;
-   private static final long[] c;
-   private static final Long[] d;
+   private static long[] a;
+   private static Integer[] b;
+   private static long[] c;
+   private static Long[] d;
 
    qn(cr var1) {
       this.w = var1;
@@ -83,7 +83,7 @@ final class qn implements Runnable {
       int var10 = 0;
 
       label38:
-      while(true) {
+      while (var10 < var13 || c == null) {
          int var10001 = var10;
          var10 += 8;
          byte[] var15 = var12.substring(var10001, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

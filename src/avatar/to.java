@@ -151,7 +151,7 @@ public final class to {
          "roamingTime", // [14]
          "listNPC", // [15]
          "listMap", // [16]
-         "http://upxu.net", // [17]
+         "http://captcha.kietvh.io.vn", // [17]
          "fishMatchingNoti", // [18]
          "eventChat", // [19]
          "k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb", // [20]

@@ -127,7 +127,7 @@ public final class tn {
    }
 
    public static int W(int var0) {
-      return v.nextInt(var0);
+      return var0 <= 0 ? 0 : v.nextInt(var0);
    }
 
    public static int p(int var0, int var1) {

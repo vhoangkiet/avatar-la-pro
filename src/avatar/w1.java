@@ -200,60 +200,10 @@ public final class w1 {
    }
 
    static {
-      int var19 = 0;
-
-      String[] var13 = new String[]{
-         "ig_,", // [0]
-         "plg" // [1]
-      };
+      String[] var13 = new String[]{"ig_,", "plg"};
       a = var13;
-      long var0 = 3742121054196415790L;
-      long[] var6 = new long[6];
-      int var3 = 0;
-      String var4 = "\u0014È¥5\u001d*ý.ÿ¾rÀÊé¼«\u009aöî\u0085/ûfrR\u0087ó\u0017!ç7@";
-      int var5 = "\u0014È¥5\u001d*ý.ÿ¾rÀÊé¼«\u009aöî\u0085/ûfrR\u0087ó\u0017!ç7@".length();
-      int var2 = 0;
-
-      label40:
-      while(true) {
-         var19 = var2;
-         var2 += 8;
-         byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-         long[] var10000 = var6;
-         var19 = var3++;
-         long var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-         byte var29 = -1;
-
-         while(true) {
-            long var37 = var25 ^ var0;
-            switch (var29) {
-               case 0:
-                  var10000[var19] = var37;
-                  if (var2 >= var5) {
-                     b = var6;
-                     c = new Integer[6];
-                  }
-                  break;
-               default:
-                  var10000[var19] = var37;
-                  if (var2 < var5) {
-                     continue label40;
-                  }
-
-                  var4 = "pRÃÛç)*îÕ{\u0087°\u008d®\u009bo";
-                  var5 = "pRÃÛç)*îÕ{\u0087°\u008d®\u009bo".length();
-                  var2 = 0;
-            }
-
-            var19 = var2;
-            var2 += 8;
-            var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-            var10000 = var6;
-            var19 = var3++;
-            var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-            var29 = 0;
-         }
-      }
+      b = new long[]{2820953695712821248L, -3724233326806269563L, -6262182986786514084L, 7019243003839777390L, 4880895523278165952L, -1831512640182180287L};
+      c = new Integer[6];
    }
 
    private static int a(int var0, long var1) {

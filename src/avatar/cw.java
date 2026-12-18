@@ -1,8 +1,8 @@
 package avatar;
 
 public class cw {
-   final int V;
-   final int P;
+   int V;
+   int P;
 
    cw(int var1, int var2) {
       this.V = var1;

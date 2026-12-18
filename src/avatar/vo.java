@@ -355,26 +355,60 @@ public final class vo extends vs implements Runnable, CommandListener {
    }
 
     public final void run() {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [25[TRYBLOCK]], but top level block is 80[SWITCH]
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.processEndingBlocks(Op04StructuredStatement.java:435)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.buildNestedBlocks(Op04StructuredStatement.java:484)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.createInitialStructuredBlock(Op03SimpleStatement.java:736)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:850)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
+        L = true;
+        while (L) {
+            try {
+                if (B > 0) {
+                    B--;
+                    if (B == 0) {
+                        javax.microedition.lcdui.Display.getDisplay(vn.lapro.GameMidlet.a_midlet).vibrate(0);
+                    }
+                }
+
+                long now = System.currentTimeMillis();
+                v++;
+                if (v > 10000) {
+                    if (System.currentTimeMillis() - t < b(28455, 7704289449925699948L)) {
+                        if (GB == _t.A) {
+                            vn.lapro.GameMidlet.a_midlet.notifyDestroyed();
+                        }
+                    }
+                    v = 0;
+                }
+
+                if (GL != -1) {
+                    if (GL == 1) {
+                        M += 15;
+                    } else {
+                        X++;
+                        if (X >= 8) {
+                            X = 0;
+                        }
+                    }
+                    if (M >= V) {
+                        M = 0;
+                        GL = -1;
+                    }
+                }
+
+                if (GB != null) {
+                    GB.i();
+                }
+
+                // repaint placeholder
+
+                long elapsed = System.currentTimeMillis() - now;
+                if (elapsed < 40) {
+                    Thread.sleep(40 - elapsed);
+                } else {
+                    Thread.sleep(1);
+                }
+            } catch (InterruptedException e) {
+                throw new RuntimeException(e);
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
+        }
     }
 
    public final void E(int var1) {

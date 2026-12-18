@@ -1,5 +1,6 @@
 package avatar;
 
+import java.io.IOException;
 import java.util.Vector;
 import vn.lapro.GameMidlet;
 
@@ -15,7 +16,7 @@ public final class e2 extends el implements tt {
       return m9.r != 24 && m9.r != 53;
    }
 
-   private static void B(mu var0, hj var1) {
+   private static void B(mu var0, hj var1) throws IOException {
       short var2 = var1.A.readShort();
       _6.J(var0.B, var2, var0, (mq)null);
       var0.B = var2;
@@ -44,7 +45,7 @@ public final class e2 extends el implements tt {
 
    }
 
-   private static void p(mq var0, hj var1) {
+   private static void p(mq var0, hj var1) throws IOException {
       var0.E = var1.A.readInt();
       byte var2 = var1.A.readByte();
       _6.J(var0.K, var2, (mu)null, var0);
@@ -71,7 +72,7 @@ public final class e2 extends el implements tt {
       var0.n[1] = var4;
    }
 
-   private static void K(hj var0) {
+   private static void K(hj var0) throws IOException {
       int var1 = var0.A.readInt();
       Vector var2 = new Vector();
       Vector var3 = new Vector();

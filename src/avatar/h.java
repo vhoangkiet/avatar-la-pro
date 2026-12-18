@@ -1,8 +1,8 @@
 package avatar;
 
 public class h implements hm {
-   private final _6 s;
-   private final ta Q;
+   private _6 s;
+   private ta Q;
 
    h(_6 var1, ta var2) {
       this.s = var1;

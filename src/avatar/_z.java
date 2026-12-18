@@ -789,75 +789,22 @@ public final class _z extends _j {
    }
 
    static {
-      int var19 = 0;
-      int var26 = 0;
-
-      String[] var13 = new String[]{
-         "frp2qr", // [0]
-         "frp1qr", // [1]
-         "addElement: " // [2]
-      };
-      cb = var13;
-      long var0 = 1910612806500417740L;
-      long[] var6 = new long[17];
-      int var3 = 0;
-      String var4 = "Ñ\u0003Ã\u0007Hù,]\u008dDH6\u0016W³\u0006o\u0005øÃµ\u0012üc\u001d[\u008bìÐ¾µÎÉ¥\u009e\"0îÃÜÖL\u0010«®ôÐìzÂ\u0010û\u000e\u0005g{\u009a\u0003\u008b\u0099(3ßíÈ _0Ky\u0087;x³Sé¢G\u009bî\nK\u009eZ\u0080\u0017¦\u000fØF^\u008d-M\u001f°0\bÀÓ½ûý6\u009b;§±èM#ËyÈ^í¶ Ô\u0097";
-      int var5 = "Ñ\u0003Ã\u0007Hù,]\u008dDH6\u0016W³\u0006o\u0005øÃµ\u0012üc\u001d[\u008bìÐ¾µÎÉ¥\u009e\"0îÃÜÖL\u0010«®ôÐìzÂ\u0010û\u000e\u0005g{\u009a\u0003\u008b\u0099(3ßíÈ _0Ky\u0087;x³Sé¢G\u009bî\nK\u009eZ\u0080\u0017¦\u000fØF^\u008d-M\u001f°0\bÀÓ½ûý6\u009b;§±èM#ËyÈ^í¶ Ô\u0097".length();
-      int var2 = 0;
-
-      label40:
-      while(true) {
-         var19 = var2;
-         var2 += 8;
-         byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-         long[] var10000 = var6;
-         var19 = var3++;
-         long var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-         byte var29 = -1;
-
-         while(true) {
-            long var37 = var25 ^ var0;
-            switch (var29) {
-               case 0:
-                  var10000[var19] = var37;
-                  if (var2 >= var5) {
-                     db = var6;
-                     gb = new Integer[17];
-                     aX = b(4287, 7367938829920096293L);
-                     aY = b(29521, 1189306756339250127L);
-                     x = 0;
-                     A = false;
-                     s = 0;
-                     a0 = 0;
-                     t = new Vector();
-                     aI = false;
-                     aN = false;
-                     I = false;
-                     W = 0;
-                     S = "";
-                     e = b(29521, 1189306756339250127L);
-                  }
-                  break;
-               default:
-                  var10000[var19] = var37;
-                  if (var2 < var5) {
-                     continue label40;
-                  }
-
-                  var4 = "ê\u0010ÛkîÇ\u0080ÇJ°b\u001e hùN";
-                  var5 = "ê\u0010ÛkîÇ\u0080ÇJ°b\u001e hùN".length();
-                  var2 = 0;
-            }
-
-            var19 = var2;
-            var2 += 8;
-            var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-            var10000 = var6;
-            var19 = var3++;
-            var25 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-            var29 = 0;
-         }
-      }
+      cb = new String[]{"frp2qr", "frp1qr", "addElement: "};
+      db = new long[]{-3782989332449842031L, -7509871058978950198L, 8468496806414122159L, 565298326958486786L, -3231822995870989552L, -3688504641614393312L, 6936050037084415927L, -9187246892261122271L, -3268624826478327817L, 7075313138660449058L, 1209289492965533379L, -4411976547388874884L, 3065575763764772346L, -9099387221269011705L, 7154956280931931227L, -1111536632449564661L, 5779171822141307266L};
+      gb = new Integer[17];
+      aX = 5;
+      aY = 5;
+      x = 0;
+      A = false;
+      s = 0;
+      a0 = 0;
+      t = new Vector();
+      aI = false;
+      aN = false;
+      I = false;
+      W = 0;
+      S = "";
+      e = 5;
    }
 
    private static int b(int var0, long var1) {

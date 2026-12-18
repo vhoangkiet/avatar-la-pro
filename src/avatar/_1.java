@@ -37,9 +37,9 @@ public final class _1 extends _4 {
    private int l;
    private int a;
    private static final String c;
-   private static final long[] e;
-   private static final Integer[] i;
-   private static final long m;
+   private static long[] e;
+   private static Integer[] i;
+   private static long m;
 
    public static _1 Z() {
       return G == null ? (G = new _1()) : G;
@@ -329,7 +329,7 @@ public final class _1 extends _4 {
                      int var4 = 0;
 
                      label37:
-                     while(true) {
+                     while (var4 < var7) {
                         var22 = var4;
                         var4 += 8;
                         byte[] var9 = var6.substring(var22, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -338,7 +338,7 @@ public final class _1 extends _4 {
                         long var35 = ((long)var9[0] & 255L) << 56 | ((long)var9[1] & 255L) << 48 | ((long)var9[2] & 255L) << 40 | ((long)var9[3] & 255L) << 32 | ((long)var9[4] & 255L) << 24 | ((long)var9[5] & 255L) << 16 | ((long)var9[6] & 255L) << 8 | (long)var9[7] & 255L;
                         byte var43 = -1;
 
-                        while(true) {
+                        innerLoop: while(true) {
                            long var52 = var35 ^ var2;
                            switch (var43) {
                               case 0:
@@ -351,6 +351,7 @@ public final class _1 extends _4 {
                                     var22 = -1;
                                     m = var35;
                                     b = a(6130, 6133998226847518625L);
+                                     break innerLoop;
                                  }
                                  break;
                               default:

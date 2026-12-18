@@ -18,8 +18,8 @@ public final class mn extends m8 {
    public short[] v;
    public int g;
    private int T = 0;
-   private static final long[] c;
-   private static final Integer[] e;
+   private static long[] c;
+   private static Integer[] e;
 
    public final void S() {
       boolean var1 = _j.R();
@@ -153,7 +153,7 @@ public final class mn extends m8 {
       int var2 = 0;
 
       label20:
-      while(true) {
+      while (var2 < var5 || c == null) {
          int var10001 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -183,6 +183,9 @@ public final class mn extends m8 {
                   var2 = 0;
             }
 
+            if (var2 >= var5) {
+               break;
+            }
             var10001 = var2;
             var2 += 8;
             var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

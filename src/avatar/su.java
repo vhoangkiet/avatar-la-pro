@@ -1,7 +1,7 @@
 package avatar;
 
 public class su implements hm {
-   private final y z;
+   private y z;
 
    su(y var1) {
       this.z = var1;

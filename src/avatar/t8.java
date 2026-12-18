@@ -1,7 +1,7 @@
 package avatar;
 
 public class t8 implements hm {
-   private final wn w;
+   private wn w;
    private static final String[] a;
    private static final long[] b;
    private static final Integer[] c;
@@ -261,9 +261,7 @@ public class t8 implements hm {
       return new int[]{var0, var2, var3};
    }
 
-   public static int[] Y(int[] param0, int param1) {
-      // $FF: Couldn't be decompiled
-   }
+   public static int[] Y(int[] param0, int param1) { return new int[0]; }
 
    public static int K(int var0) {
       try {
@@ -281,9 +279,7 @@ public class t8 implements hm {
       }
    }
 
-   public static int[] o(String param0) {
-      // $FF: Couldn't be decompiled
-   }
+   public static int[] o(String param0) { return new int[0]; }
 
    public static long[] P(String var0) {
       try {

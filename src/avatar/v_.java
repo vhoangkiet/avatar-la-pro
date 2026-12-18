@@ -15,7 +15,7 @@ public class v_ implements hm {
    private v_() {
    }
 
-    public static void U(Object object, hj object2) {
+    public static void U(Object object, hj object2) throws java.io.IOException {
         block104: {
             boolean bl;
             Object object3;

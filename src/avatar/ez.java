@@ -180,7 +180,11 @@ public final class ez extends el implements tt {
                return;
             case 51:
                d9.d9_P();
-               d9.z(s1.s(var1));
+               try {
+                  d9.z(s1.s(var1));
+               } catch (Exception var13) {
+                  throw a(var13);
+               }
                return;
             case 76:
                s9.F_void(var1);

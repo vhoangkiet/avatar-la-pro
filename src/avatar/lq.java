@@ -27,12 +27,12 @@ public final class lq {
    private final ta S;
    private final ta N;
    private final ta e;
-   public static final int[] Q;
+   public static int[] Q;
    private int O = 0;
    private int W = 0;
    private int u = 0;
-   private static final long[] a;
-   private static final Integer[] b;
+   private static long[] a;
+   private static Integer[] b;
 
    public lq() {
       this.t = (byte)(7 + tn.W(4));
@@ -796,7 +796,7 @@ public final class lq {
       int var2 = 0;
 
       label20:
-      while(true) {
+      while (var2 < var5 || Q == null) {
          int var10001 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

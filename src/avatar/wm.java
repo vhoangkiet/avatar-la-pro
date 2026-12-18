@@ -23,18 +23,18 @@ final class wm extends Thread {
                   return;
                }
             }
-         } catch (InterruptedException var3) {
+         } catch (Exception var3) {
             throw a(var3);
          }
 
          var2.d(40, 89);
          e7.e = a(30437, 6398141178181246179L);
          var2.P();
-      } catch (InterruptedException var4) {
+      } catch (Exception var4) {
       }
    }
 
-   private static InterruptedException a(InterruptedException var0) {
+   private static Exception a(Exception var0) {
       return var0;
    }
 

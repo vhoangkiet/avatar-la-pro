@@ -27,9 +27,9 @@ public final class _3 extends _u {
    private boolean RQ = false;
    public boolean Rp = true;
    private static final String[] db;
-   private static final long[] ib;
-   private static final Integer[] jb;
-   private static final long lb;
+   private static long[] ib;
+   private static Integer[] jb;
+   private static long lb;
 
    public static _3 f_static() {
       return RL == null ? (RL = new _3()) : RL;
@@ -493,7 +493,7 @@ public final class _3 extends _u {
    }
 
    public final void y(Graphics var1) {
-      int var19;
+      int var19 = 0;
       Object var18;
       boolean var2;
       label130: {
@@ -1004,7 +1004,7 @@ public final class _3 extends _u {
       int var4 = 0;
 
       label40:
-      while(true) {
+      while (var4 < var7 || _3.RI == 0) {
          var21 = var4;
          var4 += 8;
          byte[] var9 = var6.substring(var21, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

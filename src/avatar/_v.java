@@ -151,8 +151,6 @@ public final class _v extends _j {
                         }
                     }
                     ++n2;
-                    continue;
-                    break;
                 }
                 dataInputStream.close();
             }

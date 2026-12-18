@@ -33,12 +33,12 @@ public final class _p extends _j {
    static int S;
    private static int m;
    private static boolean u;
-   static final int[] o;
-   private static final String[] cb;
-   private static final long[] a;
-   private static final Integer[] db;
-   private static final long[] gb;
-   private static final Long[] hb;
+   static int[] o;
+   private static String[] cb;
+   private static long[] a;
+   private static Integer[] db;
+   private static long[] gb;
+   private static Long[] hb;
 
    public static _p K() {
       return d == null ? (d = new _p()) : d;
@@ -641,7 +641,7 @@ public final class _p extends _j {
       int var10 = 0;
 
       label53:
-      while(true) {
+      while (var10 < var13 || a == null) {
          int var36 = var10;
          var10 += 8;
          byte[] var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -701,6 +701,9 @@ public final class _p extends _j {
                   var10 = 0;
             }
 
+            if (var10 >= var13) {
+               break;
+            }
             var36 = var10;
             var10 += 8;
             var15 = var12.substring(var36, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

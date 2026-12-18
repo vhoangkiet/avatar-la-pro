@@ -47,11 +47,11 @@ public final class _d extends _u {
    public static int s4;
    public static int sE;
    public static boolean s2;
-   private static final String[] db;
-   private static final long[] ib;
-   private static final Integer[] jb;
-   private static final long[] lb;
-   private static final Long[] mb;
+   private static String[] db;
+   private static long[] ib;
+   private static Integer[] jb;
+   private static long[] lb;
+   private static Long[] mb;
 
    public static _d D() {
       return sI == null ? (sI = new _d()) : sI;
@@ -1672,7 +1672,7 @@ public final class _d extends _u {
       int var10 = 0;
 
       label53:
-      while(true) {
+      while (var10 < var13 || ib == null) {
          int var34 = var10;
          var10 += 8;
          byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -1722,6 +1722,9 @@ public final class _d extends _u {
                   var10 = 0;
             }
 
+            if (var10 >= var13) {
+               break;
+            }
             var34 = var10;
             var10 += 8;
             var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

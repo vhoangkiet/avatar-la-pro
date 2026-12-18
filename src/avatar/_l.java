@@ -37,8 +37,8 @@ public final class _l extends _j {
    private int Q = b(1832, 1063743627504561374L);
    private int r = 1;
    private static final String[] c;
-   private static final long[] cb;
-   private static final Integer[] db;
+   private static long[] cb;
+   private static Integer[] db;
 
    public static void z() {
       d = null;
@@ -79,7 +79,7 @@ public final class _l extends _j {
             } catch (IOException var5) {
                throw a(var5);
             }
-         } catch (IOException var6) {
+         } catch (Exception var6) {
             var6.printStackTrace();
          }
       }
@@ -92,7 +92,7 @@ public final class _l extends _j {
          if (vo.O == 0) {
             this.gI = b(9104, 6334014989841041504L);
          }
-      } catch (IOException var4) {
+      } catch (Exception var4) {
          throw a(var4);
       }
 
@@ -101,7 +101,7 @@ public final class _l extends _j {
          if (this.I > 100 * _9.j) {
             this.I = 100 * _9.j;
          }
-      } catch (IOException var8) {
+      } catch (Exception var8) {
          throw a(var8);
       }
 
@@ -111,7 +111,7 @@ public final class _l extends _j {
          if ((w = this.W * this.I - vo.N) < 0) {
             w = 0;
          }
-      } catch (IOException var3) {
+      } catch (Exception var3) {
          throw a(var3);
       }
 
@@ -120,7 +120,7 @@ public final class _l extends _j {
          if (vo.GL == 0) {
             vo.GL = 1;
          }
-      } catch (IOException var7) {
+      } catch (Exception var7) {
          throw a(var7);
       }
 
@@ -489,7 +489,7 @@ public final class _l extends _j {
       int var2 = 0;
 
       label44:
-      while(true) {
+      while (var2 < var5) {
          int var26 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -498,7 +498,7 @@ public final class _l extends _j {
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
          byte var44 = -1;
 
-         while(true) {
+         innerLoop: while(true) {
             long var54 = var36 ^ var0;
             switch (var44) {
                case 0:
@@ -508,6 +508,7 @@ public final class _l extends _j {
                      db = new Integer[7];
                      l = true;
                      Z = 0;
+                     break innerLoop;
                   }
                   break;
                default:
@@ -532,7 +533,7 @@ public final class _l extends _j {
       }
    }
 
-   private static RuntimeException a(IOException var0) {
+   private static RuntimeException a(Exception var0) {
       return var0 == null ? null : new RuntimeException(var0);
    }
 

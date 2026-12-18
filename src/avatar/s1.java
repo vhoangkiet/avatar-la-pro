@@ -206,23 +206,27 @@ public final class s1 extends el implements tt {
       }
    }
 
-   public static m6 s(hj var0) {
-      m6 var1;
-      (var1 = new m6()).Y = var0.A.readInt();
-      var1.Z(var0.A.readUTF());
-      byte var2 = var0.A.readByte();
+   public static m6 s(hj var0) throws java.io.IOException {
+      try {
+         m6 var1;
+         (var1 = new m6()).Y = var0.A.readInt();
+         var1.Z(var0.A.readUTF());
+         byte var2 = var0.A.readByte();
 
-      for(int var3 = 0; var3 < var2; ++var3) {
-         var1.Q(new e(var0.A.readShort()));
+         for(int var3 = 0; var3 < var2; ++var3) {
+            var1.Q(new e(var0.A.readShort()));
+         }
+
+         var1.H = var1.V = var0.A.readShort();
+         var1.G = var1.h = var0.A.readShort();
+         var1.kl = var0.A.readByte();
+         var1.R = (byte)(100 - var0.A.readByte());
+         var1.s = var0.A.readShort();
+         var1.k4 = var0.A.readShort();
+         return var1;
+      } catch (Exception var4) {
+         throw new RuntimeException(var4);
       }
-
-      var1.H = var1.V = var0.A.readShort();
-      var1.G = var1.h = var0.A.readShort();
-      var1.kl = var0.A.readByte();
-      var1.R = (byte)(100 - var0.A.readByte());
-      var1.s = var0.A.readShort();
-      var1.k4 = var0.A.readShort();
-      return var1;
    }
 
    private static RuntimeException a(Exception var0) {

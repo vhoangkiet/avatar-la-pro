@@ -11,7 +11,7 @@ public final class dh {
    }
 
    public final String G(String var1) {
-      byte[] var4 = var1.getBytes(a[1]);
+      byte[] var4 = var1.getBytes(java.nio.charset.StandardCharsets.UTF_8);
       e5 var2 = new e5();
       kk var6;
       (var6 = new kk(new z(var2))).V(true, new d3(new q6(this.S), this.N));
@@ -31,7 +31,7 @@ public final class dh {
       int var6;
       byte[] var8 = new byte[var6 = (var5 = var7.E(var4, 0, var4.length, var3, 0)) + var7.P(var3, var5)];
       System.arraycopy(var3, 0, var8, 0, var6);
-      return new String(var8, a[0]);
+      return new String(var8, java.nio.charset.StandardCharsets.UTF_8);
    }
 
    static {

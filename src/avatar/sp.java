@@ -7,8 +7,8 @@ public final class sp extends sz {
    private int T;
    private final int[] R = new int[16];
    private int Z;
-   private static final long[] a;
-   private static final Integer[] b;
+   private static long[] a;
+   private static Integer[] b;
 
    public sp() {
       this.T();
@@ -187,7 +187,7 @@ public final class sp extends sz {
       int var2 = 0;
 
       label20:
-      while(true) {
+      while (var2 < var5 || a == null) {
          int var10001 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -217,6 +217,9 @@ public final class sp extends sz {
                   var2 = 0;
             }
 
+            if (var2 >= var5) {
+               break;
+            }
             var10001 = var2;
             var2 += 8;
             var7 = var4.substring(var10001, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

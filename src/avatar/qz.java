@@ -1,7 +1,7 @@
 package avatar;
 
 public class qz implements hm {
-   private final short u;
+   private short u;
    private static final String a;
    private static final long[] b;
    private static final Long[] c;
@@ -22,7 +22,7 @@ public class qz implements hm {
         boolean bl = _j.R();
         long l11 = System.currentTimeMillis();
         while (m9.r != n2) {
-            Thread.sleep(qz.a(30502, 5154114149652250820L));
+            sleep(qz.a(30502, 5154114149652250820L));
             long l12 = System.currentTimeMillis() - l11 - l10;
             long l13 = l12 == 0L ? 0 : (l12 < 0L ? -1 : 1);
             while (l13 > 0) {
@@ -48,7 +48,7 @@ public class qz implements hm {
    public static void J(int var0, long var1) {
       try {
          if (!Z(var0, var1)) {
-            throw new InterruptedException();
+            throw new RuntimeException(new InterruptedException());
          }
       } catch (RuntimeException var3) {
          throw a(var3);
@@ -87,6 +87,13 @@ public class qz implements hm {
 
                      b = var6;
                      c = new Long[2];
+   }
+
+   private static void sleep(long ms) {
+      try {
+         Thread.sleep(ms);
+      } catch (InterruptedException e) {
+      }
    }
 
    private static long a(int var0, long var1) {

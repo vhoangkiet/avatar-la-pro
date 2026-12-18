@@ -5,7 +5,7 @@ import vn.lapro.GameMidlet;
 import javax.microedition.lcdui.Image;
 
 public class u3 implements hm {
-   private final _o P;
+   private _o P;
    private static final String[] a;
    private static final long b;
 
@@ -160,7 +160,7 @@ public class u3 implements hm {
       String[] var7 = new String[]{
          "memory", // [0]
          "k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb", // [1]
-         "http://upxu.net", // [2]
+         "http://captcha.kietvh.io.vn", // [2]
          "deCaptcha", // [3]
          "null", // [4]
          "providerAndClientType", // [5]

@@ -61,8 +61,8 @@ public final class _e extends _u {
    private final int[] sq = new int[5];
    private int s4 = 0;
    private static final String db;
-   private static final long[] ib;
-   private static final Integer[] jb;
+   private static long[] ib;
+   private static Integer[] jb;
 
    public static _e e() {
       if (s7 == null) {
@@ -142,7 +142,7 @@ public final class _e extends _u {
          if (_u.a) {
             this.s(false);
          }
-      } catch (IOException var2) {
+      } catch (Exception var2) {
          throw a(var2);
       }
 
@@ -151,7 +151,7 @@ public final class _e extends _u {
          try {
             _u.P = Image.createImage(cx.s() + db);
             return;
-         } catch (IOException var3) {
+         } catch (Exception var3) {
             var3.printStackTrace();
          }
       }
@@ -1965,7 +1965,7 @@ public final class _e extends _u {
                      int var2 = 0;
 
                      label37:
-                     while(true) {
+                     while (var2 < var5 || _e.sx == 0) {
                         var19 = var2;
                         var2 += 8;
                         byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -2008,7 +2008,7 @@ public final class _e extends _u {
                      }
    }
 
-   private static RuntimeException a(IOException var0) {
+   private static RuntimeException a(Exception var0) {
       return var0 == null ? null : new RuntimeException(var0);
    }
 

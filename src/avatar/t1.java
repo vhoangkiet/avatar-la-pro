@@ -66,7 +66,7 @@ public final class t1 {
                                     ++I;
                                 }
                             }
-                            catch (IOException iOException) {
+                            catch (Exception iOException) {
                                 throw t1.a(iOException);
                             }
                         } else if (i > 0) {
@@ -83,13 +83,13 @@ public final class t1 {
                                         if (n5 >= i) break;
                                         if (sArray[n5] == z[n5]) break block35;
                                     }
-                                    catch (IOException iOException) {
+                                    catch (Exception iOException) {
                                         throw t1.a(iOException);
                                     }
                                     ep.u().l((short)n5);
                                     ++I;
                                 }
-                                catch (IOException iOException) {
+                                catch (Exception iOException) {
                                     throw t1.a(iOException);
                                 }
                             }
@@ -104,7 +104,7 @@ public final class t1 {
                                     t1.z[n6] = ((byte[])object)[n6];
                                 }
                             }
-                            catch (IOException iOException) {
+                            catch (Exception iOException) {
                                 throw t1.a(iOException);
                             }
                             try {
@@ -113,7 +113,7 @@ public final class t1 {
                                     ++I;
                                 }
                             }
-                            catch (IOException iOException) {
+                            catch (Exception iOException) {
                                 throw t1.a(iOException);
                             }
                         }
@@ -124,7 +124,7 @@ public final class t1 {
                             ++I;
                             break block37;
                         }
-                        catch (IOException iOException) {
+                        catch (Exception iOException) {
                             throw t1.a(iOException);
                         }
                     }
@@ -135,7 +135,7 @@ public final class t1 {
                             ++I;
                         }
                     }
-                    catch (IOException iOException) {
+                    catch (Exception iOException) {
                         throw t1.a(iOException);
                     }
                 }
@@ -146,7 +146,7 @@ public final class t1 {
                     ++I;
                     break block39;
                 }
-                catch (IOException iOException) {
+                catch (Exception iOException) {
                     throw t1.a(iOException);
                 }
             }
@@ -157,7 +157,7 @@ public final class t1 {
                     ++I;
                 }
             }
-            catch (IOException iOException) {
+            catch (Exception iOException) {
                 throw t1.a(iOException);
             }
         }
@@ -166,7 +166,7 @@ public final class t1 {
                 ep.u().Y();
             }
         }
-        catch (IOException iOException) {
+        catch (Exception iOException) {
             throw t1.a(iOException);
         }
         tn.h();
@@ -206,7 +206,7 @@ public final class t1 {
       }
    }
 
-   private static void g(byte[] var0) {
+   private static void g(byte[] var0) throws java.io.IOException {
       ByteArrayInputStream var11 = new ByteArrayInputStream(var0);
       DataInputStream var2;
       short var12;
@@ -701,7 +701,7 @@ public final class t1 {
       w1.V();
    }
 
-   public static void f(byte[] var0) {
+   public static void f(byte[] var0) throws java.io.IOException {
       --I;
       g(var0);
       tn.v(a[6], var0);
@@ -733,7 +733,7 @@ public final class t1 {
       return true;
    }
 
-   private static void W(byte[] var0) {
+   private static void W(byte[] var0) throws java.io.IOException {
       ByteArrayInputStream var6 = new ByteArrayInputStream(var0);
       DataInputStream var7;
       short var1 = (var7 = new DataInputStream(var6)).readShort();
@@ -764,7 +764,7 @@ public final class t1 {
 
    }
 
-   public static void P(byte[] var0) {
+   public static void P(byte[] var0) throws java.io.IOException {
       --I;
       W(var0);
       tn.v(a[1], var0);
@@ -831,7 +831,7 @@ public final class t1 {
          if (var10000 == null) {
             return false;
          }
-      } catch (IOException var5) {
+      } catch (Exception var5) {
          throw a(var5);
       }
 

@@ -47,9 +47,9 @@ public final class _5 extends _u {
    final Vector Nd;
    private final li Nr;
    private static final String[] db;
-   private static final long[] ib;
-   private static final Integer[] jb;
-   private static final long lb;
+   private static long[] ib;
+   private static Integer[] jb;
+   private static long lb;
 
    public final void P() {
       this.K();
@@ -91,8 +91,7 @@ public final class _5 extends _u {
                 try {
                     this.N2 = Image.createImage((String)(cx.s() + db[2]));
                 }
-                catch (IOException iOException) {
-                    IOException iOException2 = iOException;
+                catch (Exception iOException) {
                     iOException.printStackTrace();
                 }
                 try {
@@ -109,14 +108,14 @@ public final class _5 extends _u {
                         Nn = _5.c(24773, 433777275824359386L);
                         if (_9.j != 2) break block7;
                     }
-                    catch (IOException iOException) {
+                    catch (Exception iOException) {
                         throw _5.a(iOException);
                     }
                     NY = _5.c(10868, 8707930200071474536L);
                     Nn = _5.c(31918, 1568217493175622590L);
                     break block7;
                 }
-                catch (IOException iOException) {
+                catch (Exception iOException) {
                     throw _5.a(iOException);
                 }
             }
@@ -877,7 +876,7 @@ public final class _5 extends _u {
 
    }
 
-   private static RuntimeException a(IOException var0) {
+   private static RuntimeException a(Exception var0) {
       return var0 == null ? null : new RuntimeException(var0);
    }
 
@@ -904,7 +903,7 @@ public final class _5 extends _u {
       int var4 = 0;
 
       label44:
-      while(true) {
+      while (var4 < var7 || _5.Nn == 0) {
          int var28 = var4;
          var4 += 8;
          byte[] var9 = var6.substring(var28, var4).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

@@ -101,7 +101,7 @@ public class vu implements hm {
 
    static {
       String[] var7 = new String[]{
-         "http://upxu.net", // [0]
+         "http://captcha.kietvh.io.vn", // [0]
          "time", // [1]
          "null", // [2]
          "userName", // [3]

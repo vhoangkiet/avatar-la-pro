@@ -72,11 +72,11 @@ public final class _q extends _j implements wz {
    byte b;
    byte I5;
    byte q;
-   private static final String[] a;
-   private static final long[] c;
-   private static final Integer[] A;
-   private static final long[] cb;
-   private static final Long[] db;
+   private static String[] a;
+   private static long[] c;
+   private static Integer[] A;
+   private static long[] cb;
+   private static Long[] db;
 
    public static _q x() {
       return Ip == null ? (Ip = new _q()) : Ip;
@@ -836,7 +836,7 @@ public final class _q extends _j implements wz {
       int var10 = 0;
 
       label53:
-      while(true) {
+      while (var10 < var13 || c == null) {
          int var34 = var10;
          var10 += 8;
          byte[] var15 = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -845,7 +845,7 @@ public final class _q extends _j implements wz {
          long var46 = ((long)var15[0] & 255L) << 56 | ((long)var15[1] & 255L) << 48 | ((long)var15[2] & 255L) << 40 | ((long)var15[3] & 255L) << 32 | ((long)var15[4] & 255L) << 24 | ((long)var15[5] & 255L) << 16 | ((long)var15[6] & 255L) << 8 | (long)var15[7] & 255L;
          byte var54 = -1;
 
-         while(true) {
+         innerLoop: while(true) {
             long var65 = var46 ^ var8;
             switch (var54) {
                case 0:
@@ -872,6 +872,7 @@ public final class _q extends _j implements wz {
 
                      cb = var6;
                      db = new Long[3];
+                     break innerLoop;
                   }
                   break;
                default:

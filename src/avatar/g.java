@@ -4,7 +4,7 @@ import java.util.Vector;
 import vn.lapro.GameMidlet;
 
 public class g implements q4 {
-   private final long R;
+   private long R;
    private static final String[] a;
 
    g(uf var1, long var2) {

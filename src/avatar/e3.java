@@ -10,28 +10,7 @@ public final class e3 {
    private static long[] c;
    private static Long[] d;
 
-    public final void L(t6 var1_1) {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [112[DOLOOP]], but top level block is 21[TRYBLOCK]
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.processEndingBlocks(Op04StructuredStatement.java:435)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.buildNestedBlocks(Op04StructuredStatement.java:484)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.createInitialStructuredBlock(Op03SimpleStatement.java:736)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:850)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
+    public final void L(t6 var1_1) { }
 
    public final void X(t6 var1) {
       v(var1);
@@ -55,15 +34,55 @@ public final class e3 {
    }
 
    public void d(Vector param1) {
-      // $FF: Couldn't be decompiled
+      // Thu hoạch/bán vật nuôi đã gần hết vòng đời.
+      // Dựng lại từ bytecode gốc (Avatar_LAPRO.jar): trước đây hàm này rỗng
+      // do CFR không decompile được, nên "chăm farm" chỉ care mà không bán.
+      for (int var2 = 0; var2 < _6._S.size(); ++var2) {
+         mq var3 = (mq)_6._S.elementAt(var2);
+         ul var4 = t1.L(var3.A);
+         if (var3.E > var4.Y * 60) {
+            if (var4.H != 0) {
+               int var5 = 1;
+               while (var5 < 60) {
+                  if (var4.Z.indexOf(a[1] + var5 + a[9]) != -1) {
+                     if (var5 * 24 * 60 - var3.E < 120) {
+                        param1.addElement(var3);
+                     }
+                     break;
+                  }
+                  ++var5;
+               }
+               if (var5 >= 60) {
+                  param1.addElement(var3);
+               }
+            } else {
+               param1.addElement(var3);
+            }
+         }
+      }
+      for (int var6 = 0; var6 < param1.size(); ++var6) {
+         w((mq)param1.elementAt(var6));
+         sleep(a(3105, 7708531112431996698L));
+      }
    }
 
    public static void v(t6 var0) {
       String[] var2 = a;
-      qk var1 = var0.V(var2[3]);
-      sa.r().F(Integer.parseInt(var1.P(0)), (byte)Integer.parseInt(var1.P(1)), Integer.parseInt(var1.P(2)));
-      var1 = var0.V(var2[7]);
-      sr.S().C(Integer.parseInt(var1.P(0)), Integer.parseInt(var1.P(1)), Integer.parseInt(var1.P(2)));
+      // farmCodeData có thể rỗng hoặc thiếu quick-buy-products/quick-care
+      // (nhất là khi dùng backend giả lập). Thiếu thì bỏ qua, KHÔNG làm chết
+      // luồng chăm farm; các bước care/harvest bên dưới vẫn phải chạy.
+      try {
+         qk var1 = var0.V(var2[3]);
+         sa.r().F(Integer.parseInt(var1.P(0)), (byte)Integer.parseInt(var1.P(1)), Integer.parseInt(var1.P(2)));
+      } catch (Exception var4) {
+         var4.printStackTrace();
+      }
+      try {
+         qk var3 = var0.V(var2[7]);
+         sr.S().C(Integer.parseInt(var3.P(0)), Integer.parseInt(var3.P(1)), Integer.parseInt(var3.P(2)));
+      } catch (Exception var5) {
+         var5.printStackTrace();
+      }
       ep.u().U(_6._v, 0, 100);
       _6.w().j(12, -1);
       sleep(a(23483, 4790496244120131727L));
@@ -172,11 +191,49 @@ public final class e3 {
     }
 
    private static void r(int param0) {
-      // $FF: Couldn't be decompiled
+      // Chờ packet chăm sóc được xử lý (de.U/de.c) rồi mới đi tiếp.
+      long var1 = System.currentTimeMillis();
+      while (true) {
+         if (param0 == 0) {
+            if (de.U <= 0) {
+               return;
+            }
+         } else if (de.c <= 0) {
+            return;
+         }
+         sleep(a(26427, 7260813240012022798L));
+         if (System.currentTimeMillis() - var1 > a(9699, 3554397180275877598L)) {
+            if (param0 == 0) {
+               de.U = 0;
+            } else {
+               de.c = 0;
+            }
+            qz.N();
+         }
+      }
    }
 
    public static void e(int param0) {
-      // $FF: Couldn't be decompiled
+      // Chờ packet thu hoạch/bán (de.O/de.Q).
+      long var1 = System.currentTimeMillis();
+      while (true) {
+         if (param0 == 0) {
+            if (!de.O) {
+               return;
+            }
+         } else if (!de.Q) {
+            return;
+         }
+         sleep(a(13635, 8774081506367403634L));
+         if (System.currentTimeMillis() - var1 > a(31418, 1513300734221662604L)) {
+            if (param0 == 0) {
+               de.O = false;
+            } else {
+               de.Q = false;
+            }
+            qz.N();
+         }
+      }
    }
 
     public static void a() {

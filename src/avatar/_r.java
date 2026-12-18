@@ -26,8 +26,8 @@ public final class _r extends _j {
    private long d;
    private int w;
    private static final String[] f;
-   private static final long[] r;
-   private static final Long[] s;
+   private static long[] r;
+   private static Long[] s;
 
    public static _r E() {
       return t == null ? (t = new _r()) : t;
@@ -450,7 +450,7 @@ public final class _r extends _j {
       int var2 = 0;
 
       label40:
-      while(true) {
+      while (var2 < var5 || _r.L == 0) {
          var19 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -467,6 +467,7 @@ public final class _r extends _j {
                   if (var2 >= var5) {
                      r = var6;
                      s = new Long[4];
+                     break label40;
                   }
                   break;
                default:

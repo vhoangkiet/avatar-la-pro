@@ -23,14 +23,9 @@ final class sk extends Thread {
                         continue;
                     }
                     catch (InterruptedException interruptedException) {
-                        try {
-                            if (bl) break;
-                            if (bl) continue;
-                            break;
-                        }
-                        catch (InterruptedException interruptedException2) {
-                            throw sk.a(interruptedException2);
-                        }
+                        if (bl) break;
+                        if (bl) continue;
+                        break;
                     }
                 }
                 break block6;

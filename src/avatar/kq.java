@@ -19,14 +19,14 @@ public final class kq implements mx {
    private static Image[] W;
    private static t a;
    private static t D;
-   private static final byte[][] Q;
+   private static byte[][] Q;
    private static int P;
    private byte z;
    private byte p;
    private byte J;
    private static final String[] b;
-   private static final long[] d;
-   private static final Integer[] e;
+   private static long[] d;
+   private static Integer[] e;
 
    public kq() {
       try {
@@ -1016,7 +1016,7 @@ public final class kq implements mx {
       int var2 = 0;
 
       label44:
-      while(true) {
+      while (var2 < var5) {
          int var26 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -1025,7 +1025,7 @@ public final class kq implements mx {
          long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
          byte var44 = -1;
 
-         while(true) {
+         innerLoop: while(true) {
             long var54 = var36 ^ var0;
             switch (var44) {
                case 0:
@@ -1036,6 +1036,9 @@ public final class kq implements mx {
                      Q = new byte[][]{{4, 6, 17, 0, 27, 14, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 36, 0, 37, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 36, 0, 37, 36, 0, 27, 30}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28, 0, 27, 36}, {4, 6, 17, 0, 17, 13, 0, 37, 13, 0, 17, 28, 0, 37, 28, 0, 27, 20}, {4, 6, 17, 8, 27, 36}, {4, 6, 17, 9, 27, 36}, {4, 6, 17, 10, 27, 36}, {4, 6, 17, 0, 27, 36}, {4, 6, 17, 0, 27, 14}};
                      P = 0;
                      w1.H = new int[]{a(4254, 3394567187501993156L), a(10311, 8410023081844077574L), a(32142, 5387763536679641547L), a(18233, 8597962221166140256L), a(17280, 520008555851521987L), a(17057, 756200600840642263L)};
+                  }
+                  if (var2 >= var5) {
+                     break innerLoop;
                   }
                   break;
                default:

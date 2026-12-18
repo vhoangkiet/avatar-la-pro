@@ -1,7 +1,7 @@
 package avatar;
 
 public class q7 implements hm {
-   private final _b M;
+   private _b M;
    private static final String[] a;
 
    q7(_b var1) {

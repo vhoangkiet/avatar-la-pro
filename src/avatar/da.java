@@ -15,9 +15,9 @@ public final class da extends d1 {
    private int h;
    private int W;
    private int[] r;
-   private static final String a;
-   private static final long[] b;
-   private static final Integer[] c;
+   private static String a;
+   private static long[] b;
+   private static Integer[] c;
 
    public static da O() {
       return d == null ? (d = new da()) : d;
@@ -25,7 +25,7 @@ public final class da extends d1 {
 
    public final void M() {
       if (this.k == null) {
-         try {
+         {
             da var10000;
             t var10001;
             t var10002;
@@ -49,8 +49,6 @@ public final class da extends d1 {
 
             var10001 = new t(var10003, var10004, 16 * _9.j);
             var10000.k = var10001;
-         } catch (IOException var3) {
-            var3.printStackTrace();
          }
 
          this.L = this.k.G * 3 + 30 * _9.j;
@@ -163,7 +161,7 @@ public final class da extends d1 {
                      int var2 = 0;
 
                      label37:
-                     while(true) {
+                     while (var2 < var5 || b == null) {
                         var19 = var2;
                         var2 += 8;
                         byte[] var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -193,6 +191,9 @@ public final class da extends d1 {
                                  var2 = 0;
                            }
 
+                           if (var2 >= var5) {
+                              break;
+                           }
                            var19 = var2;
                            var2 += 8;
                            var7 = var4.substring(var19, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

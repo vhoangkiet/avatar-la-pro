@@ -1357,7 +1357,7 @@ public final class _o extends _j implements wz {
       int var2 = 0;
 
       label44:
-      while(true) {
+      while (_o.r || var2 < var5) {
          int var26 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

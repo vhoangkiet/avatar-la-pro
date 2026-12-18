@@ -3,9 +3,9 @@ package avatar;
 import javax.microedition.rms.RecordStore;
 
 public class qm implements hm {
-   private final _6 V;
-   private final e6 P;
-   private final int u;
+   private _6 V;
+   private e6 P;
+   private int u;
    private static final String[] a;
 
    qm(_6 var1, e6 var2, int var3) {

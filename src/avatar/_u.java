@@ -36,15 +36,15 @@ public abstract class _u extends _j implements wz {
    public static li x;
    private static Image[] A;
    public static ta[] l;
-   private static final Vector m;
+   private static Vector m;
    public static Image P;
    public static int q;
-   public static final Vector b;
-   public static final Vector c;
+   public static Vector b;
+   public static Vector c;
    private static qe o;
-   private static final String[] cb;
-   private static final long[] gb;
-   private static final Integer[] hb;
+   private static String[] cb;
+   private static long[] gb;
+   private static Integer[] hb;
 
    public final void h() {
       this.g();
@@ -159,7 +159,7 @@ public abstract class _u extends _j implements wz {
                                     _g._g_c().w();
                                     return;
                                 }
-                                catch (IOException iOException) {
+                                catch (Exception iOException) {
                                     throw _u.a(iOException);
                                 }
                             }
@@ -182,7 +182,7 @@ public abstract class _u extends _j implements wz {
                                         ++n2;
                                         continue;
                                     }
-                                    catch (IOException iOException) {
+                                    catch (Exception iOException) {
                                         throw _u.a(iOException);
                                     }
                                 }
@@ -202,7 +202,7 @@ public abstract class _u extends _j implements wz {
                             _u.G.J = null;
                             break block26;
                         }
-                        catch (IOException iOException) {
+                        catch (Exception iOException) {
                             throw _u.a(iOException);
                         }
                     }
@@ -213,7 +213,7 @@ public abstract class _u extends _j implements wz {
                 try {
                     sx2.s((byte)20);
                 }
-                catch (IOException iOException) {}
+                catch (Exception iOException) {}
                 sx2.U();
                 return;
             }
@@ -520,7 +520,7 @@ public abstract class _u extends _j implements wz {
 
             try {
                var4.s((byte)15);
-            } catch (IOException var2) {
+            } catch (Exception var2) {
             }
 
             try {
@@ -529,7 +529,7 @@ public abstract class _u extends _j implements wz {
                if (q == 2) {
                   this.Q("");
                }
-            } catch (IOException var3) {
+            } catch (Exception var3) {
                throw a(var3);
             }
 
@@ -619,7 +619,7 @@ public abstract class _u extends _j implements wz {
             String[] var7 = cb;
             var10000[0] = Image.createImage(var10002.append(var7[1]).toString());
             A[1] = Image.createImage(cx.s() + var7[0]);
-         } catch (IOException var9) {
+         } catch (Exception var9) {
             var9.printStackTrace();
          }
       }
@@ -631,7 +631,7 @@ public abstract class _u extends _j implements wz {
          if (QS != null) {
             QS.removeAllElements();
          }
-      } catch (IOException var11) {
+      } catch (Exception var11) {
          throw a(var11);
       }
 
@@ -650,7 +650,7 @@ public abstract class _u extends _j implements wz {
                s = (byte)var6;
                break;
             }
-         } catch (IOException var10) {
+         } catch (Exception var10) {
             throw a(var10);
          }
       }
@@ -661,7 +661,7 @@ public abstract class _u extends _j implements wz {
             vo.GU.V();
          }
 
-      } catch (IOException var8) {
+      } catch (Exception var8) {
          throw a(var8);
       }
    }
@@ -859,7 +859,7 @@ public abstract class _u extends _j implements wz {
       int var2 = 0;
 
       label44:
-      while(true) {
+      while (var2 < var5 || _u.q == 0) {
          int var26 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -894,6 +894,9 @@ public abstract class _u extends _j implements wz {
                   var2 = 0;
             }
 
+            if (var2 >= var5) {
+               break;
+            }
             var26 = var2;
             var2 += 8;
             var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);

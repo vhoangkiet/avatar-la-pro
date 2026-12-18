@@ -3,7 +3,7 @@ package avatar;
 import vn.lapro.GameMidlet;
 
 public class mj implements hm {
-   private final String V;
+   private String V;
    private static final String b;
 
    mj(String var1) {

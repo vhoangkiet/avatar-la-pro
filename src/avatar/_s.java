@@ -47,10 +47,10 @@ public final class _s extends _j {
    private int oi;
    private int I;
    private static final String[] cb;
-   private static final long[] db;
-   private static final Integer[] gb;
-   private static final long[] hb;
-   private static final Long[] ib;
+   private static long[] db;
+   private static Integer[] gb;
+   private static long[] hb;
+   private static Long[] ib;
 
    private _s(_j var1) {
       this.q = var1;
@@ -77,7 +77,7 @@ public final class _s extends _j {
    }
 
     public static boolean q(String text) {
-      Object object;
+      Object object = text;
         boolean bl;
         boolean bl2;
         String string;
@@ -204,7 +204,7 @@ public final class _s extends _j {
                     block50: {
                         String string2;
                         int[] nArray;
-                        Object object;
+                        Object object = null;
                         block55: {
                             StringBuffer stringBuffer;
                             block57: {
@@ -715,7 +715,7 @@ public final class _s extends _j {
                         throw _s.a(numberFormatException);
                     }
                     try {
-                        li li4;
+                        li li4 = null;
                         _s _s2 = this;
                         li3 = li4;
                         li2 = li4;
@@ -1064,7 +1064,7 @@ public final class _s extends _j {
       int var10 = 0;
 
       label53:
-      while(true) {
+      while (var10 < var13 || _s.d) {
          int var34 = var10;
          var10 += 8;
          byte[] var15b = var12.substring(var34, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -1102,6 +1102,7 @@ public final class _s extends _j {
                      ib = new Long[3];
                      ow = "";
                      oo = -1;
+                     break label53;
                   }
                   break;
                default:

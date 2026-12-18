@@ -275,55 +275,10 @@ public final class tr {
          "Số cá: " // [21]
       };
       a = var13;
-      long var0 = 5415312707223030755L;
-      long[] var6 = new long[4];
-      int var3 = 0;
-      String var4 = "\t\\e\t²Ù\"\u0080i6c\u0087Ó\u009eòÿ";
-      int var5 = "\t\\e\t²Ù\"\u0080i6c\u0087Ó\u009eòÿ".length();
-      int var2 = 0;
-
-      label44:
-      while(true) {
-         int var26 = var2;
-         var2 += 8;
-         byte[] var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-         long[] var19 = var6;
-         var26 = var3++;
-         long var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-         byte var44 = -1;
-
-         while(true) {
-            long var54 = var36 ^ var0;
-            switch (var44) {
-               case 0:
-                  var19[var26] = var54;
-                  if (var2 >= var5) {
-                     b = var6;
-                     c = new Long[4];
-                     E = false;
-                     J = new mh[15];
-                  }
-                  break;
-               default:
-                  var19[var26] = var54;
-                  if (var2 < var5) {
-                     continue label44;
-                  }
-
-                  var4 = "\b¨éß )výe±TÌ\u0082}øØ";
-                  var5 = "\b¨éß )výe±TÌ\u0082}øØ".length();
-                  var2 = 0;
-            }
-
-            var26 = var2;
-            var2 += 8;
-            var7 = var4.substring(var26, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-            var19 = var6;
-            var26 = var3++;
-            var36 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-            var44 = 0;
-         }
-      }
+      b = new long[]{4790540544942614883L, 2454863878437140764L, 4868364708339088670L, 3356970609418302267L};
+      c = new Long[4];
+      E = false;
+      J = new mh[15];
    }
 
    private static kd a(kd var0) {

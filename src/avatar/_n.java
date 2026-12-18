@@ -88,7 +88,7 @@ public final class _n extends _j {
       this.d = new Vector();
       int var2 = 0;
 
-      byte var10000;
+      byte var10000 = 0;
       boolean var10001;
       while(true) {
          if (var2 < k9.K.length) {

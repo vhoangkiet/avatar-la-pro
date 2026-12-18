@@ -32,10 +32,10 @@ public final class _x extends _m {
    private int e;
    private int m;
    private int D;
-   private static final long[] b;
-   private static final Integer[] f;
-   private static final long[] i;
-   private static final Long[] o;
+   private static long[] b;
+   private static Integer[] f;
+   private static long[] i;
+   private static Long[] o;
 
    public _x() {
       this.I = 200 * _9.j;
@@ -363,111 +363,16 @@ public final class _x extends _m {
    }
 
    static {
-      long[] var14 = null;
-      int var15 = 0;
-      int var43 = 0;
+      b = new long[]{-9126602212270915405L, 2689706412098159450L, 8388637436694289908L, 8208011585347808322L, -4734726098226113905L};
+      f = new Integer[5];
+      i = new long[]{8462363057590537544L, 940254808633688237L, 6891153427534528424L, 4705523879957740487L, -3241840901816074671L};
+      o = new Long[5];
 
-      String var16 = "/race/popup/tile0.png";
-                     long var8 = 5627312273283013475L;
-                     long[] var14b = new long[5];
-                     int var11 = 0;
-                     String var12 = "ÏOñ\u0016*v\u009bÐkKû\t\u008a\tX9:rWÿb\u008e\u0006\u0097";
-                     int var13 = "ÏOñ\u0016*v\u009bÐkKû\t\u008a\tX9:rWÿb\u008e\u0006\u0097".length();
-                     int var10 = 0;
-
-                     label62:
-                     while(true) {
-                        var43 = var10;
-                        var10 += 8;
-                        byte[] var15b = var12.substring(var43, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-                        long[] var10000 = var14b;
-                        var43 = var11++;
-                        long var60 = ((long)var15b[0] & 255L) << 56 | ((long)var15b[1] & 255L) << 48 | ((long)var15b[2] & 255L) << 40 | ((long)var15b[3] & 255L) << 32 | ((long)var15b[4] & 255L) << 24 | ((long)var15b[5] & 255L) << 16 | ((long)var15b[6] & 255L) << 8 | (long)var15b[7] & 255L;
-                        byte var70 = -1;
-
-                        while(true) {
-                           long var83 = var60 ^ var8;
-                           switch (var70) {
-                              case 0:
-                                 var10000[var43] = var83;
-                                 if (var10 >= var13) {
-                                    b = var14;
-                                    f = new Integer[5];
-                                    long var0 = 4260986685579193390L;
-                                    long[] var6 = new long[5];
-                                    int var3 = 0;
-                                    String var4 = "NRJ\u008d\u0012\u008faf6.d\u0014Ðk,\u0083d\u0080[X\u0096tÓ\u0086";
-                                    int var5 = "NRJ\u008d\u0012\u008faf6.d\u0014Ðk,\u0083d\u0080[X\u0096tÓ\u0086".length();
-                                    int var2 = 0;
-
-                                    label52:
-                                    while(true) {
-                                       var43 = var2;
-                                       var2 += 8;
-                                       byte[] var7 = var4.substring(var43, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-                                       var10000 = var6;
-                                       var43 = var3++;
-                                       var60 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-                                       var70 = -1;
-
-                                       while(true) {
-                                          var83 = var60 ^ var0;
-                                          switch (var70) {
-                                             case 0:
-                                                var10000[var43] = var83;
-                                                if (var2 >= var5) {
-                                                   i = var6;
-                                                   o = new Long[5];
-
-                                                   try {
-                                                      r = new t(Image.createImage(cx.s() + var16), 20 * _9.j, 20 * _9.j);
-                                                   } catch (IOException var19) {
-                                                      var19.printStackTrace();
-                                                   }
-                                                }
-                                                break;
-                                             default:
-                                                var10000[var43] = var83;
-                                                if (var2 < var5) {
-                                                   continue label52;
-                                                }
-
-                                                var4 = "zoqÙ(bWéè º0®vR\u007f";
-                                                var5 = "zoqÙ(bWéè º0®vR\u007f".length();
-                                                var2 = 0;
-                                          }
-
-                                          var43 = var2;
-                                          var2 += 8;
-                                          var7 = var4.substring(var43, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-                                          var10000 = var6;
-                                          var43 = var3++;
-                                          var60 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
-                                          var70 = 0;
-                                       }
-                                    }
-                                 }
-                                 break;
-                              default:
-                                 var10000[var43] = var83;
-                                 if (var10 < var13) {
-                                    continue label62;
-                                 }
-
-                                 var12 = "?ð\u008d¾)È·!ðRå\u0001§LÉì";
-                                 var13 = "?ð\u008d¾)È·!ðRå\u0001§LÉì".length();
-                                 var10 = 0;
-                           }
-
-                           var43 = var10;
-                           var10 += 8;
-                           byte[] var15c = var12.substring(var43, var10).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
-                           var10000 = var14;
-                           var43 = var11++;
-                           var60 = ((long)var15c[0] & 255L) << 56 | ((long)var15c[1] & 255L) << 48 | ((long)var15c[2] & 255L) << 40 | ((long)var15c[3] & 255L) << 32 | ((long)var15c[4] & 255L) << 24 | ((long)var15c[5] & 255L) << 16 | ((long)var15c[6] & 255L) << 8 | (long)var15c[7] & 255L;
-                           var70 = 0;
-                        }
-                     }
+      try {
+         r = new t(Image.createImage(cx.s() + "/race/popup/tile0.png"), 20 * _9.j, 20 * _9.j);
+      } catch (IOException var19) {
+         var19.printStackTrace();
+      }
    }
 
    private static int a(int var0, long var1) {

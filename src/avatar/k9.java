@@ -21,7 +21,7 @@ public final class k9 {
    public static wn[] K;
    public static Vector B;
    private static Vector g;
-   private static final Hashtable u;
+   private static Hashtable u;
    private static Hashtable X;
    public static int U;
    public static Vector z;
@@ -31,15 +31,15 @@ public final class k9 {
    public static Vector q;
    public static Hashtable L;
    public static Hashtable J;
-   public static final Hashtable T;
-   public static final Vector k;
+   public static Hashtable T;
+   public static Vector k;
    public static String h;
    private static String R;
    private static final String[] a;
    private static final long[] b;
    private static final Integer[] c;
-   private static final long[] d;
-   private static final Long[] e;
+   private static long[] d;
+   private static Long[] e;
 
    public static void T() {
       try {
@@ -385,7 +385,7 @@ public final class k9 {
                if (var4.l >= 0) {
                   var4.l *= 1000;
                }
-            } catch (IOException var9) {
+            } catch (Exception var9) {
                throw a((Exception)var9);
             }
 
@@ -650,7 +650,7 @@ public final class k9 {
                      t(var5[1]);
                      return;
                   }
-               } catch (IOException var7) {
+               } catch (Exception var7) {
                   throw a((Exception)var7);
                }
 
@@ -928,7 +928,7 @@ public final class k9 {
       int var2 = 0;
 
       label49:
-      while(true) {
+      while (var2 < var5) {
          int var36 = var2;
          var2 += 8;
          byte[] var7 = var4.substring(var36, var2).getBytes(java.nio.charset.StandardCharsets.ISO_8859_1);
@@ -937,7 +937,7 @@ public final class k9 {
          long var46 = ((long)var7[0] & 255L) << 56 | ((long)var7[1] & 255L) << 48 | ((long)var7[2] & 255L) << 40 | ((long)var7[3] & 255L) << 32 | ((long)var7[4] & 255L) << 24 | ((long)var7[5] & 255L) << 16 | ((long)var7[6] & 255L) << 8 | (long)var7[7] & 255L;
          byte var55 = -1;
 
-         while(true) {
+         innerLoop: while(true) {
             long var66 = var46 ^ var0;
             switch (var55) {
                case 0:
@@ -954,6 +954,7 @@ public final class k9 {
                      J = new Hashtable();
                      T = new Hashtable();
                      k = new Vector();
+                     break innerLoop;
                   }
                   break;
                default:
